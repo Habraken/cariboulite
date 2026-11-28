@@ -1,0 +1,272 @@
+[
+  {
+    "cycle": 1,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3552539749944117,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 179,
+      "frames_read": 14400,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 2,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3526801389962202,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 176,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 3,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.36367792000237387,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 174,
+      "frames_read": 14400,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 4,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.3507427560107317,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 176,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 5,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.3519652760005556,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 175,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 6,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.35203312600788195,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 177,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 7,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.35236578799958806,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 179,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 8,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.3480948799988255,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 177,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 9,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.36389352500555106,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 172,
+      "frames_read": 13920,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 10,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.3684938890073681,
+    "periods": 9,
+    "underruns": 0,
+    "capture": {
+      "valid": true,
+      "read_calls": 178,
+      "frames_read": 14400,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  }
+]

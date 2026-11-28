@@ -1,0 +1,535 @@
+{
+  "cw": {
+    "available": true,
+    "enabled": false,
+    "connected": false,
+    "practice": false,
+    "busy": false,
+    "requested": false,
+    "key_type": "iambic",
+    "wpm": 12,
+    "swap": true,
+    "contacts": 0,
+    "hang_ms": 250,
+    "ramp_ms": 5.0,
+    "error": 0,
+    "rx_bandwidth_hz": 500,
+    "rx_pitch_hz": 600.0
+  },
+  "version": 1,
+  "session": "radio-30177-96736499761008",
+  "sequence": 126291,
+  "monotonic_s": 103143.944596668,
+  "realtime_s": 1795868423.863659,
+  "hardware_monotonic_s": 103143.944465355,
+  "source": {
+    "kind": "live",
+    "label": "C radio backend"
+  },
+  "owner_pid": 30177,
+  "channel": "RF24",
+  "state": "RX",
+  "rx_mode": "NBFM",
+  "config": {
+    "sample_rate_hz": 1000000,
+    "rx_frequency_hz": 430099999.739,
+    "requested_frequency_hz": 430100000.0,
+    "rx_bandwidth_hz": 160000,
+    "tx_bandwidth_hz": 80000,
+    "playback": "plughw:CARD=USB,DEV=0",
+    "pcm_gain": 2529.822,
+    "deemphasis_us": 50.0,
+    "am_offset_tuning_enabled": false,
+    "am_agc_enabled": false,
+    "am_rf_gain_db": 63,
+    "am_voice_low_hz": 300,
+    "am_voice_high_hz": 3000,
+    "rx_deviation_hz": 2500.0,
+    "tx_frequency_hz": 430100000.0,
+    "tx_actual_frequency_hz": 430099999.739,
+    "tx_power_dbm": -12,
+    "tx_actual_power_dbm": -11,
+    "tx_sample_rate_hz": 1000000,
+    "tx_source": "mic",
+    "tx_mode": "nbfm",
+    "tx_am_depth": 0.8,
+    "tx_am_backoff_db": 6.0,
+    "tx_am_dac_shaping": false,
+    "tx_am_carrier_fraction": 0.5,
+    "tx_tone_hz": 600.0,
+    "tx_tone_amp": 0.4,
+    "tx_deviation_hz": 2500.0,
+    "cdcss": {
+      "rx_code": "off",
+      "tx_code": "off",
+      "tx_deviation_hz": 250.0,
+      "rx_enabled": false,
+      "tx_enabled": false,
+      "valid": false,
+      "detected": null,
+      "turnoff": false,
+      "bit_errors": null
+    },
+    "ctcss": {
+      "rx_frequency_hz": 0.0,
+      "tx_frequency_hz": 0.0,
+      "tx_deviation_hz": 500.0,
+      "rx_enabled": false,
+      "tx_enabled": false,
+      "valid": false,
+      "detected": null,
+      "coherence": 0.0
+    },
+    "tx_compressor": {
+      "enabled": true,
+      "input_db": 0.0,
+      "threshold_dbfs": -24.0,
+      "ratio": 3.0,
+      "knee_db": 6.0,
+      "attack_ms": 5.0,
+      "release_ms": 200.0,
+      "makeup_db": 6.0,
+      "ceiling_dbfs": -1.0,
+      "lookahead_ms": 1,
+      "microphone_only": true
+    },
+    "profile": {
+      "rx": {
+        "sample_rate_hz": 1000000,
+        "analog_bandwidth_hz": 160000,
+        "digital_cutoff_hz": 125000
+      },
+      "tx": {
+        "sample_rate_hz": 1000000,
+        "analog_bandwidth_hz": 80000,
+        "digital_cutoff_hz": 125000,
+        "sample_gap": 3
+      }
+    },
+    "observed": {
+      "rx": {
+        "sample_rate_hz": 1000000.0,
+        "analog_bandwidth_hz": 160000.0,
+        "digital_cutoff_hz": 125000.0
+      },
+      "tx": {
+        "sample_rate_hz": 1000000.0,
+        "analog_bandwidth_hz": 80000.0,
+        "digital_cutoff_hz": 125000.0
+      }
+    }
+  },
+  "rx": {
+    "running": true,
+    "queue": {
+      "capacity": 64,
+      "depth": 0,
+      "puts": 216,
+      "gets": 216,
+      "drops": 0,
+      "timeouts_put": 0,
+      "timeouts_get": 0,
+      "min_depth": 0,
+      "max_depth": 3
+    },
+    "noise_enabled": true,
+    "carrier_enabled": false,
+    "carrier_open_dbm": -97,
+    "carrier_close_dbm": -102,
+    "gate_open": false,
+    "noise": {
+      "valid": true,
+      "detector_open": false,
+      "rms": 1.313,
+      "open_rms": 0.2,
+      "close_rms": 0.3
+    },
+    "alignment": {
+      "acquisitions": 23,
+      "failures": 0,
+      "ambiguous": 0,
+      "invalid_frames": 1,
+      "discarded_bytes": 46,
+      "emitted_samples": 6064406508,
+      "stream_resets": 600
+    },
+    "sinad": {
+      "enabled": false,
+      "db": null,
+      "tone_hz": 1000,
+      "low_hz": 300,
+      "high_hz": 3000
+    },
+    "audio_output": {
+      "calibrated": true,
+      "volume_db": 0.0,
+      "muted": false,
+      "valid": true,
+      "rms_dbfs": -120.0,
+      "peak_dbfs": -120.0,
+      "clipped_samples": 0,
+      "window_ms": 100,
+      "reference_hz": 1000,
+      "reference_modulation": 0.5,
+      "reference_rms_dbfs": -12
+    },
+    "audio_queue": {
+      "capacity": 24,
+      "depth": 0,
+      "puts": 216,
+      "gets": 216,
+      "drops": 0,
+      "timeouts_put": 0,
+      "timeouts_get": 0,
+      "min_depth": 0,
+      "max_depth": 1,
+      "shutdown_puts": 0,
+      "shutdown_gets": 0
+    },
+    "playback": {
+      "valid": true,
+      "write_calls": 1281351,
+      "frames_requested": 307524240,
+      "frames_written": 307524000,
+      "partial_writes": 0,
+      "would_block": 0,
+      "zero_writes": 0,
+      "underruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "write_errors": 0,
+      "last_error": 0
+    },
+    "reader": {
+      "calls": 273,
+      "samples": 2160000,
+      "short_reads": 14,
+      "zero_reads": 43,
+      "errors": 0,
+      "last_error": 0
+    },
+    "workers": {
+      "reader": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 70,
+          "requested_cpu": 2,
+          "applied_cpu": 2,
+          "policy": 1,
+          "policy_name": "SCHED_FIFO",
+          "priority": 70,
+          "affinity": "2",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": true,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      },
+      "demod": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 55,
+          "requested_cpu": 1,
+          "applied_cpu": 1,
+          "policy": 1,
+          "policy_name": "SCHED_FIFO",
+          "priority": 55,
+          "affinity": "1",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": true,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      },
+      "audio": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 46,
+          "requested_cpu": 0,
+          "applied_cpu": 0,
+          "policy": 1,
+          "policy_name": "SCHED_FIFO",
+          "priority": 46,
+          "affinity": "0",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": true,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      }
+    }
+  },
+  "tx": {
+    "running": false,
+    "requested": false,
+    "initialized": true,
+    "generation": 21,
+    "queue": {
+      "capacity": 4,
+      "depth": 0,
+      "puts": 477,
+      "gets": 477,
+      "drops": 0,
+      "timeouts_put": 0,
+      "timeouts_get": 0,
+      "min_depth": 0,
+      "max_depth": 4
+    },
+    "writer": {
+      "calls": 621,
+      "samples": 4770000,
+      "partial_writes": 144,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 477
+    },
+    "capture": {
+      "valid": true,
+      "read_calls": 2787,
+      "frames_read": 226080,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "hardware_paced": true,
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 2,
+      "flags": 1,
+      "bounded_fifo": true,
+      "dma_running": false,
+      "fifo_queued_bytes": 205632,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1932,
+      "completed_periods": 144,
+      "underrun_periods": 0,
+      "accepted_bytes": 19080000,
+      "fifo_dequeued_bytes": 18874368
+    },
+    "audio_buffer": {
+      "valid": true,
+      "created": true,
+      "alive": true,
+      "running": false,
+      "cue": true,
+      "primed": false,
+      "clock_valid": true,
+      "last_error": 0,
+      "queued_frames": 3360,
+      "capacity_frames": 8192,
+      "target_frames": 3360,
+      "minimum_frames": 0,
+      "maximum_frames": 4320,
+      "input_per_output": 1.0,
+      "correction_ppm": 0.0,
+      "occupancy_filtered_frames": 3360.0,
+      "captured_frames": 226080,
+      "consumed_frames": 183453,
+      "output_frames": 183360,
+      "capture_calls": 2787,
+      "again_calls": 2316,
+      "read_calls": 382,
+      "underflows": 0,
+      "overflows": 0,
+      "overflow_frames": 0,
+      "cue_discard_frames": 39267,
+      "resets": 1,
+      "clock_limit_frames": 0,
+      "clock_limit_faults": 0
+    },
+    "smi_timing": {
+      "valid": true,
+      "write_setup": 1,
+      "write_strobe": 5,
+      "write_hold": 1,
+      "write_pace": 1
+    },
+    "workers": {
+      "producer": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 40,
+          "requested_cpu": 1,
+          "applied_cpu": 1,
+          "policy": 1,
+          "policy_name": "SCHED_FIFO",
+          "priority": 40,
+          "affinity": "1",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": true,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      },
+      "writer": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 48,
+          "requested_cpu": 2,
+          "applied_cpu": 2,
+          "policy": 1,
+          "policy_name": "SCHED_FIFO",
+          "priority": 48,
+          "affinity": "2",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": true,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      },
+      "capture": {
+        "created": true,
+        "alive": true,
+        "last_error": 0,
+        "scheduling": {
+          "valid": true,
+          "requested_priority": 0,
+          "requested_cpu": 0,
+          "applied_cpu": 0,
+          "policy": 0,
+          "policy_name": "SCHED_OTHER",
+          "priority": 0,
+          "affinity": "0",
+          "affinity_truncated": false,
+          "rt_error": 0,
+          "fallback_error": 0,
+          "affinity_error": 0,
+          "mlock_attempted": false,
+          "mlock_error": 0,
+          "query_error": 0
+        }
+      }
+    },
+    "fault": null
+  },
+  "hardware": {
+    "common": {
+      "registers": {
+        "RST": 0,
+        "CFG": 8,
+        "CLKO": 26,
+        "BMDVC": 34,
+        "XOC": 16,
+        "IQIFC0": 50,
+        "IQIFC1": 18,
+        "IQIFC2": null,
+        "PN": 52,
+        "VN": 3
+      }
+    },
+    "rf24": {
+      "registers": {
+        "IRQS": null,
+        "IRQM": 63,
+        "AUXS": 14,
+        "STATE": 5,
+        "CMD": 5,
+        "CS": 1,
+        "CCF0L": 246,
+        "CCF0H": 4,
+        "CNL": 39,
+        "CNM": 192,
+        "RXBWC": 16,
+        "RXDFE": 4,
+        "AGCC": 1,
+        "AGCS": 21,
+        "RSSI": 142,
+        "EDC": 0,
+        "EDD": 65,
+        "EDV": 127,
+        "RNDV": 207,
+        "TXCUTC": 128,
+        "TXDFE": 4,
+        "PAC": 96,
+        "PADFE": 64,
+        "PLL": 10,
+        "PLLCF": 5,
+        "TXCI": 23,
+        "TXCQ": 35,
+        "TXDACI": 126,
+        "TXDACQ": 63
+      }
+    },
+    "rf09": {
+      "valid": false
+    },
+    "register_poll": {
+      "read_blocks": 6,
+      "failed_blocks": 0,
+      "polls": 125784,
+      "spi_transactions": 754704,
+      "spi_failures": 0,
+      "read_duration_s": 0.000165035
+    }
+  },
+  "loopback": {
+    "armed": false,
+    "active": false,
+    "samples": 0,
+    "timeouts": 0
+  },
+  "control": {
+    "config_generation": 109,
+    "pipeline_generation": 22,
+    "rx_requested": true,
+    "state": "RX",
+    "tx_pipeline_generation": 21,
+    "tx_requested": false,
+    "rx_resume": false,
+    "transition": false
+  },
+  "publisher": {
+    "status_hz": 20.0,
+    "spi_blocks": 6,
+    "spi_failed_blocks": 0,
+    "spi_read_ms": 0.165035,
+    "spi_transactions": 754704,
+    "spi_failures": 0,
+    "clients": 0,
+    "packets_sent": 6207,
+    "packets_skipped": 0,
+    "clients_rejected": 0
+  }
+}

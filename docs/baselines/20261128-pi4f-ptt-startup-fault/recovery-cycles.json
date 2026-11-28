@@ -1,0 +1,418 @@
+[
+  {
+    "cycle": 1,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 208,
+      "frames_read": 16800,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1923,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 2,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 206,
+      "frames_read": 16320,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1924,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 3,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 211,
+      "frames_read": 16800,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1925,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 4,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 203,
+      "frames_read": 16800,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1926,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 5,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 206,
+      "frames_read": 16320,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1927,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 6,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 207,
+      "frames_read": 16320,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1928,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 7,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 209,
+      "frames_read": 16800,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1929,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 6,
+      "samples": 60000,
+      "short_reads": 0,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  },
+  {
+    "cycle": 8,
+    "tx_writer": {
+      "calls": 50,
+      "samples": 393216,
+      "partial_writes": 11,
+      "zero_writes": 0,
+      "would_block": 0,
+      "errors": 0,
+      "last_error": 0,
+      "written_sequence": 39
+    },
+    "tx_capture": {
+      "valid": true,
+      "read_calls": 207,
+      "frames_read": 16320,
+      "overruns": 0,
+      "recovery_attempts": 0,
+      "recovery_successes": 0,
+      "recovery_failures": 0,
+      "read_errors": 0,
+      "last_error": 0
+    },
+    "driver": {
+      "valid": true,
+      "abi_version": 1,
+      "struct_size": 80,
+      "state": 3,
+      "flags": 3,
+      "bounded_fifo": true,
+      "dma_running": true,
+      "fifo_queued_bytes": 262144,
+      "fifo_capacity_bytes": 2097152,
+      "fifo_limit_bytes": 262144,
+      "period_bytes": 131072,
+      "ring_bytes": 524288,
+      "reserved": 0,
+      "session_generation": 1930,
+      "completed_periods": 10,
+      "underrun_periods": 0,
+      "accepted_bytes": 1572864,
+      "fifo_dequeued_bytes": 1310720
+    },
+    "rx_reader": {
+      "calls": 9,
+      "samples": 80000,
+      "short_reads": 1,
+      "zero_reads": 0,
+      "errors": 0,
+      "last_error": 0
+    }
+  }
+]

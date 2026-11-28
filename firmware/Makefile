@@ -21,14 +21,14 @@ build: top.blif top.bin $(HEADER) $(LIB_HEADER)
 # last successful artifacts and leave their prerequisites newer for retry.
 top.json top.blif &: $(HDL) Makefile
 	@tmp=$$(mktemp -d .synth.XXXXXX); trap 'rm -rf "$$tmp"' EXIT; \
-	$(YOSYS) -Q -T -p "synth_ice40 -top top -json $$tmp/top.json -blif $$tmp/top.blif" top.v > synthesis.log 2>&1 || { cat synthesis.log; exit 1; }; \
+	$(YOSYS) -Q -T -p "synth_ice40 -top top -dffe_min_ce_use 2 -json $$tmp/top.json -blif $$tmp/top.blif" top.v > synthesis.log 2>&1 || { cat synthesis.log; exit 1; }; \
 	test -s "$$tmp/top.json"; test -s "$$tmp/top.blif"; \
 	mv "$$tmp/top.json" top.json; mv "$$tmp/top.blif" top.blif
 
 top.asc nextpnr_timing.json &: top.json $(PCF) Makefile
 	@tmp=$$(mktemp -d .pnr.XXXXXX); trap 'rm -rf "$$tmp"' EXIT; \
 	$(NEXTPNR) --lp1k --package qn84 --json top.json --pcf $(PCF) \
-	  --asc "$$tmp/top.asc" --parallel-refine --opt-timing --seed 16 \
+	  --asc "$$tmp/top.asc" --opt-timing --seed 16 \
 	  --no-promote-globals --report "$$tmp/timing.json" > nextpnr.log 2>&1 || { cat nextpnr.log; exit 1; }; \
 	test -s "$$tmp/top.asc"; test -s "$$tmp/timing.json"; \
 	mv "$$tmp/top.asc" top.asc; mv "$$tmp/timing.json" nextpnr_timing.json

@@ -1,0 +1,17 @@
+{
+  "operator_feedback": "Buttons and voice work again",
+  "state": "RX",
+  "tx_requested": false,
+  "rx_running": true,
+  "fault": null,
+  "rx_reader": {
+    "calls": 6337,
+    "samples": 51380000,
+    "short_reads": 315,
+    "zero_reads": 884,
+    "errors": 0,
+    "last_error": 0
+  },
+  "controller_pid": 30599,
+  "usb_devices": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub\nBus 001 Device 004: ID 2886:802f Seeed Technology Co., Ltd. Seeed XIAO M0\nBus 001 Device 006: ID 0b0e:0420 GN Netcom Jabra SPEAK 510\nBus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub\n"
+}

@@ -5,27 +5,32 @@ Historical diagrams may describe intended features; implementation differences
 are called out explicitly. Physical timing/electrical validation remains in
 [DOC-03 and DOC-04](../ROADMAP.md#documentation-validation-backlog).
 
-Current-source review on 2026-10-16 confirmed that the RTL and packaged
-bitstream remain the September 16 loopback-capable baseline. `top.bin` SHA-256:
-`dcdf0733ef1ee8088b82381148475a6e4de87c6f00b8d14480a46d48621d31f6`.
-The October 15 [hardware-paced TX](../docs/tx-hardware-paced-design.md) changes
-are in the driver and userspace; they do not require new FPGA firmware.
-LVDS timing optimization and PMOD sequencer integration remain planned.
+Current packaged image (2026-11-28) fixes TX serializer state recovery and SPI
+transaction framing. `top.bin` and both embedded firmware arrays have SHA-256:
+`f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50`.
+The [startup investigation](../docs/baselines/20261128-pi4f-tx-startup-investigation/REPORT.md)
+records the raw all-zero one-hot state captured on repaired board #2, targeted
+simulation regressions, timing checks and repeated-start hardware validation.
+The production Makefile now uses the qualified CE2/serial seed-16 recipe.
+The prior September image hash was
+`dcdf0733ef1ee8088b82381148475a6e4de87c6f00b8d14480a46d48621d31f6`;
+historical baseline records retain that identity. FPGA register versions and
+the two-byte SPI command format remain compatible. The SPI command and partial
+byte state now reset at chip-select release, and the TX FSM keeps binary
+encoding so the captured invalid one-hot state cannot trap FIFO consumption.
 
-Development source update on 2026-10-17: seven reserved SMI/mixer/PMOD pads now
+The 2026-10-17 source cleanup, included in the current image, gives seven reserved SMI/mixer/PMOD pads
 have explicit input-only `SB_IO` cells with pull-ups disabled, and the duplicate
 TX FIFO backpressure assignment is removed. Their existing pin constraints are
-retained. This source cleanup does not replace the packaged image above or add
-PA control. The reserved ports retain their historical names (including `o_`
+retained. It does not add PA control. The reserved ports retain their historical names (including `o_`
 names) but are declared `inout` to connect the physical I/O cells.
 The [cleanup qualification](../docs/fpga-warning-cleanup-2026-10-17.md) passes
 three fresh CE2-serial builds; default serial fails placement for this source.
-Use the isolated experiment commands in that record when evaluating this
-candidate; the production Makefile's historical defaults are unchanged.
 The subsequent [A3 comparison](../docs/fpga-a3-build-options-2026-10-17.md) retains
 CE2 serial with the original device selection and global promotion disabled;
 timing-driven ripup adds no measured gain. Seed and physical qualification
-remain A5 work before this becomes the accepted PA-development baseline.
+remain part of the broader PA-development qualification; the startup repair
+does not qualify external PA hardware or add a sequencer.
 
 CaribouLite contains an FPGA device (ICE40 family) with 1280 LE. It has two designated roles:
 1. Step #1: Controlling and managing the RF front-end path, and other digital device control.

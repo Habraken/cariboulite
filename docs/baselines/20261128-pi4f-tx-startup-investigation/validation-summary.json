@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "firmware_sha256": "f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50",
+    "backend_pid": 40877,
+    "ptt_pid": 40994,
+    "state": "RX",
+    "cw": {
+      "available": true,
+      "enabled": false,
+      "connected": false,
+      "practice": false,
+      "busy": false,
+      "requested": false,
+      "key_type": "iambic",
+      "wpm": 12,
+      "swap": true,
+      "contacts": 0,
+      "hang_ms": 250,
+      "ramp_ms": 5.0,
+      "error": 0,
+      "rx_bandwidth_hz": 500,
+      "rx_pitch_hz": 600.0
+    },
+    "reader_errors": 0,
+    "startup-fix-s16": {
+      "starts": 200,
+      "failures": 0,
+      "writer_errors": 0,
+      "driver_underrun_periods": 0,
+      "fault_statuses": 0
+    },
+    "permanent-reload-smoke": {
+      "starts": 10,
+      "failures": 0,
+      "writer_errors": 0,
+      "driver_underrun_periods": 0,
+      "fault_statuses": 0
+    },
+    "smoke_capture_errors": 0,
+    "smoke_capture_overruns": 0
+  },
+  "stopped_loggers": [
+    31013
+  ]
+}

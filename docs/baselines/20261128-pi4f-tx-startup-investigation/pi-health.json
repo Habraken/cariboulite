@@ -1,0 +1,18 @@
+{
+  "vcgencmd get_throttled": {
+    "returncode": 0,
+    "stdout": "throttled=0x0",
+    "stderr": ""
+  },
+  "vcgencmd measure_temp": {
+    "returncode": 0,
+    "stdout": "temp=57.4'C",
+    "stderr": ""
+  },
+  "uptime": {
+    "returncode": 0,
+    "stdout": "14:06:55 up 1 day,  5:25,  6 users,  load average: 0.14, 0.23, 0.29",
+    "stderr": ""
+  },
+  "time": 1795871215.3373778
+}

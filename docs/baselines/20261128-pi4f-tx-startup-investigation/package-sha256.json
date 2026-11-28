@@ -1,0 +1,13 @@
+{
+  "firmware/top.bin": "f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50",
+  "firmware/top.json": "4bfd0cfaae275edd6513856aca7583f57c76d6a80ee2ed54c899a8821079d8d6",
+  "firmware/top.blif": "b1976f3cb81d91fc557b246659a8ac0a7a217b9ea510e7daa72e2420fd1ee2e6",
+  "firmware/top.asc": "a485c40e075362378bc0639d4bca98e2740bfb069825b037f8647d34abb62268",
+  "firmware/h-files/cariboulite_fpga_firmware.h": "871a6e009ec930945f9f8a6fa0b0f94b8080e1788a532facae494dc890d8f43d",
+  "software/libcariboulite/src/cariboulite_fpga_firmware.h": "871a6e009ec930945f9f8a6fa0b0f94b8080e1788a532facae494dc890d8f43d",
+  "firmware/lvds_tx.v": "396a557c8cd8d72b61c5b907593dc150341026d1b243689fbcb4369571860471",
+  "firmware/spi_if.v": "cde0ca1ef37f91c0ac2bfb98671ba913338beef672803d9a840abd53cdec7d51",
+  "firmware/spi_slave.v": "43689f0580f3171d2356cb3adb11b0f6204489162c1e3067525c6d7f6f60ca18",
+  "firmware/Makefile": "1fef05efed229e448d4dc998f33f24244f515fa2e5a198d79c9422de824d89d2",
+  "firmware/io.pcf": "cf1325997701b0c0d25dcaf4c79799f3b2105f72593c4c6fea97741dfb9358ac"
+}

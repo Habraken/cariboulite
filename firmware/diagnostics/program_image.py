@@ -14,7 +14,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-ORIGINAL_HASH = 'dcdf0733ef1ee8088b82381148475a6e4de87c6f00b8d14480a46d48621d31f6'
+ORIGINAL_HASH = 'f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50'
 ORIGINAL = ROOT / 'firmware/top.bin'
 OUTPUT = ROOT / 'build/u25-clock-probe-20261106'
 LOADER = OUTPUT / 'load_checked'

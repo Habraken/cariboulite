@@ -11,7 +11,19 @@ iverilog -g2012 -s tb -o /tmp/fifo-reset firmware/tests/tb_reset.v firmware/comp
 vvp /tmp/fifo-reset
 iverilog -g2012 -s tb -o /tmp/fpga-loopback firmware/tests/tb_loopback.v firmware/sys_ctrl.v firmware/lvds_tx.v
 vvp /tmp/fpga-loopback
+python3 firmware/tests/test_tx_fsm_recovery.py
+python3 firmware/tests/test_spi_framing.py
 ```
+
+The FSM recovery test also requires Yosys. It checks normal sending and a
+single state-bit fault after FSM synthesis. Automatic one-hot recoding is a
+negative control: clearing its IDLE bit reproduces a permanent no-pull state.
+The preserved binary encoding must recover and resume FIFO consumption.
+
+The SPI checks use actual serial pins. They cover interrupted commands,
+incomplete writes at every bit boundary at 1, 2 and 5 MHz, delivery of complete
+writes, and full-top register readback across modules. Incomplete transactions
+must not produce writes or leave subsequent reads permanently returning zero.
 
 Sequence and stop tests use a registered-output FIFO model. The reset test
 uses the real FIFO with a model of the free-running system-clock divider;

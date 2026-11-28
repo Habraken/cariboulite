@@ -27,7 +27,10 @@ module lvds_tx (
     // Internal Registers
     reg [3:0]  r_sync_count;  
     reg [3:0]  r_phase_count; 
-    reg [2:0]  r_state;         
+    // Keep recovery paths in binary encoding. A cleared one-hot state was
+    // observed on hardware with the clock running and a full TX FIFO; the
+    // automatically recoded machine cannot leave that all-zero state.
+    (* fsm_encoding = "none" *) reg [2:0] r_state;
     reg [31:0] r_fifo_data;   
     reg        r_pulled;      
     reg [3:0]  r_gap_frame_count;

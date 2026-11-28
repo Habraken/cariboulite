@@ -53,9 +53,29 @@ module spi_if (
       .i_spi_cs_b(i_spi_cs_b)
   );
 
+  // A command belongs to one chip-select assertion. Discard an incomplete
+  // command at the boundary instead of treating the next opcode as its data.
+  reg cs_q1, cs_q2;
   always @(posedge i_sys_clk) begin
-    if (i_rst_b == 1'b0) begin
+    if (!i_rst_b) begin
+      cs_q1 <= 1'b1;
+      cs_q2 <= 1'b1;
+    end else begin
+      cs_q1 <= i_spi_cs_b;
+      cs_q2 <= cs_q1;
+    end
+  end
+
+  always @(posedge i_sys_clk) begin
+    if (i_rst_b == 1'b0 || cs_q2) begin
       state_if <= state_idle;
+      o_cs <= 0;
+      o_ioc <= 0;
+      o_data_in <= 0;
+      o_fetch_cmd <= 0;
+      o_load_cmd <= 0;
+      r_tx_data_valid <= 0;
+      r_tx_byte <= 0;
     end else if (w_rx_data_valid == 1'b1) begin
       // whenever a new byte arrives
       case (state_if)

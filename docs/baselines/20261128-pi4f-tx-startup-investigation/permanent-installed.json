@@ -1,0 +1,472 @@
+{
+  "backend_pid": 40877,
+  "ptt_pid": 40882,
+  "state": "RX",
+  "checks": [
+    {
+      "name": "package-build-test",
+      "returncode": 0
+    },
+    {
+      "name": "sdk-build",
+      "returncode": 0
+    },
+    {
+      "name": "backend-build",
+      "returncode": 0
+    },
+    {
+      "name": "static-sdk-build",
+      "returncode": 0
+    },
+    {
+      "name": "asc-repack-and-embedded-images",
+      "returncode": 0
+    }
+  ],
+  "files": {
+    "firmware/lvds_tx.v": "396a557c8cd8d72b61c5b907593dc150341026d1b243689fbcb4369571860471",
+    "firmware/spi_if.v": "cde0ca1ef37f91c0ac2bfb98671ba913338beef672803d9a840abd53cdec7d51",
+    "firmware/spi_slave.v": "43689f0580f3171d2356cb3adb11b0f6204489162c1e3067525c6d7f6f60ca18",
+    "firmware/Makefile": "1fef05efed229e448d4dc998f33f24244f515fa2e5a198d79c9422de824d89d2",
+    "firmware/top.bin": "f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50",
+    "firmware/h-files/cariboulite_fpga_firmware.h": "871a6e009ec930945f9f8a6fa0b0f94b8080e1788a532facae494dc890d8f43d",
+    "software/libcariboulite/src/cariboulite_fpga_firmware.h": "871a6e009ec930945f9f8a6fa0b0f94b8080e1788a532facae494dc890d8f43d",
+    "firmware/diagnostics/program_image.py": "f062c006cfa64708e8af3f56f754ea92d95744452f4e55a57403e251ed1bca6f",
+    "firmware/diagnostics/README.md": "3da18b73f336d17127cfa2063d43b9bd906ac9bc9546e6654f380c1c865f4427",
+    "firmware/README.md": "a8cee4af2706ad7c9551a8443ab8ea6f4f9a70fc103c05affcd6e247bbb1b350",
+    "firmware/tests/README.md": "ef465ec8db2b2373d32d417731f10467ac3d5a530b59ebfcdb518fd8ad4b395b",
+    "firmware/tests/test_tx_fsm_recovery.py": "c82d8df3bbecc589e894ae78a906356827a51d46297e0e2bb298cd275064c694",
+    "firmware/tests/tb_fsm_recovery.v": "4a320f2b72cf4454b809ffc1cea9d26b236f0ea657579b9eab4e158cdfc58381",
+    "firmware/tests/test_spi_framing.py": "7c05771c36bb381d28b615396025d9be60cf06c66957634f8e91ee73f38ef948",
+    "firmware/tests/tb_spi_framing.v": "8c6164e661476e9d4ecf7af696dd846659ee21a644a12ad2de9988906f304942",
+    "firmware/tests/tb_spi_readback.v": "50318c869e7627418b2d22f5acc936a0c329685349a5ee5ba5fda35901dcd5fe",
+    "firmware/top.json": "4bfd0cfaae275edd6513856aca7583f57c76d6a80ee2ed54c899a8821079d8d6",
+    "firmware/top.blif": "b1976f3cb81d91fc557b246659a8ac0a7a217b9ea510e7daa72e2420fd1ee2e6",
+    "firmware/top.asc": "a485c40e075362378bc0639d4bca98e2740bfb069825b037f8647d34abb62268"
+  },
+  "binaries": {
+    "build/libcariboulite.so": "b65d041a9582c08c0d4691d75d961ca90f8d5565feaf5f4dd0742cd1579933d4",
+    "build/libcariboulite_static.a": "ce47999906c6f308af85b031ba1fc17c760b05d53bc294e35db5739d01624310",
+    "build/radio-backend/cariboulite_radio_backend": "52ccaa162ecc372f94742180ab8fd78b9f388bbef27bedfde786a61545addbe0",
+    "build/cariboulite_test_app": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be"
+  },
+  "snapshot": {
+    "cw": {
+      "available": true,
+      "enabled": false,
+      "connected": false,
+      "practice": false,
+      "busy": false,
+      "requested": false,
+      "key_type": "iambic",
+      "wpm": 12,
+      "swap": true,
+      "contacts": 0,
+      "hang_ms": 250,
+      "ramp_ms": 5.0,
+      "error": 0,
+      "rx_bandwidth_hz": 500,
+      "rx_pitch_hz": 600.0
+    },
+    "version": 1,
+    "session": "radio-40877-108868777269328",
+    "sequence": 43,
+    "monotonic_s": 108870.87888877,
+    "realtime_s": 1795874150.797951,
+    "hardware_monotonic_s": 108870.878803086,
+    "source": {
+      "kind": "live",
+      "label": "C radio backend"
+    },
+    "owner_pid": 40877,
+    "channel": "RF24",
+    "state": "RX",
+    "rx_mode": "NBFM",
+    "config": {
+      "sample_rate_hz": 1000000,
+      "rx_frequency_hz": 430099999.739,
+      "requested_frequency_hz": 430100000.0,
+      "rx_bandwidth_hz": 160000,
+      "tx_bandwidth_hz": 1000000,
+      "playback": "plughw:CARD=USB,DEV=0",
+      "pcm_gain": 2529.822,
+      "deemphasis_us": 50.0,
+      "am_offset_tuning_enabled": false,
+      "am_agc_enabled": false,
+      "am_rf_gain_db": 63,
+      "am_voice_low_hz": 300,
+      "am_voice_high_hz": 3000,
+      "rx_deviation_hz": 2500.0,
+      "tx_frequency_hz": 430100000.0,
+      "tx_actual_frequency_hz": null,
+      "tx_power_dbm": -12,
+      "tx_actual_power_dbm": null,
+      "tx_sample_rate_hz": 1000000,
+      "tx_source": "mic",
+      "tx_mode": "nbfm",
+      "tx_am_depth": 0.8,
+      "tx_am_backoff_db": 6.0,
+      "tx_am_dac_shaping": false,
+      "tx_am_carrier_fraction": 0.5,
+      "tx_tone_hz": 600.0,
+      "tx_tone_amp": 0.4,
+      "tx_deviation_hz": 2500.0,
+      "cdcss": {
+        "rx_code": "off",
+        "tx_code": "off",
+        "tx_deviation_hz": 250.0,
+        "rx_enabled": false,
+        "tx_enabled": false,
+        "valid": false,
+        "detected": null,
+        "turnoff": false,
+        "bit_errors": null
+      },
+      "ctcss": {
+        "rx_frequency_hz": 0.0,
+        "tx_frequency_hz": 0.0,
+        "tx_deviation_hz": 500.0,
+        "rx_enabled": false,
+        "tx_enabled": false,
+        "valid": false,
+        "detected": null,
+        "coherence": 0.0
+      },
+      "tx_compressor": {
+        "enabled": true,
+        "input_db": 0.0,
+        "threshold_dbfs": -24.0,
+        "ratio": 3.0,
+        "knee_db": 6.0,
+        "attack_ms": 5.0,
+        "release_ms": 200.0,
+        "makeup_db": 6.0,
+        "ceiling_dbfs": -1.0,
+        "lookahead_ms": 1,
+        "microphone_only": true
+      },
+      "profile": {
+        "rx": {
+          "sample_rate_hz": 1000000,
+          "analog_bandwidth_hz": 160000,
+          "digital_cutoff_hz": 125000
+        },
+        "tx": {
+          "sample_rate_hz": 1000000,
+          "analog_bandwidth_hz": 80000,
+          "digital_cutoff_hz": 125000,
+          "sample_gap": 3
+        }
+      },
+      "observed": {
+        "rx": {
+          "sample_rate_hz": 1000000.0,
+          "analog_bandwidth_hz": 160000.0,
+          "digital_cutoff_hz": 125000.0
+        },
+        "tx": {
+          "sample_rate_hz": 4000000.0,
+          "analog_bandwidth_hz": 1000000.0,
+          "digital_cutoff_hz": 2000000.0
+        }
+      }
+    },
+    "rx": {
+      "running": true,
+      "queue": {
+        "capacity": 64,
+        "depth": 0,
+        "puts": 203,
+        "gets": 203,
+        "drops": 0,
+        "timeouts_put": 0,
+        "timeouts_get": 0,
+        "min_depth": 0,
+        "max_depth": 3
+      },
+      "noise_enabled": true,
+      "carrier_enabled": false,
+      "carrier_open_dbm": -97,
+      "carrier_close_dbm": -102,
+      "gate_open": false,
+      "noise": {
+        "valid": true,
+        "detector_open": false,
+        "rms": 1.298,
+        "open_rms": 0.2,
+        "close_rms": 0.3
+      },
+      "alignment": {
+        "acquisitions": 1,
+        "failures": 0,
+        "ambiguous": 0,
+        "invalid_frames": 0,
+        "discarded_bytes": 2,
+        "emitted_samples": 2031615,
+        "stream_resets": 22
+      },
+      "sinad": {
+        "enabled": false,
+        "db": null,
+        "tone_hz": 1000,
+        "low_hz": 300,
+        "high_hz": 3000
+      },
+      "audio_output": {
+        "calibrated": true,
+        "volume_db": 0.0,
+        "muted": false,
+        "valid": true,
+        "rms_dbfs": -120.0,
+        "peak_dbfs": -120.0,
+        "clipped_samples": 0,
+        "window_ms": 100,
+        "reference_hz": 1000,
+        "reference_modulation": 0.5,
+        "reference_rms_dbfs": -12
+      },
+      "audio_queue": {
+        "capacity": 24,
+        "depth": 0,
+        "puts": 203,
+        "gets": 203,
+        "drops": 0,
+        "timeouts_put": 0,
+        "timeouts_get": 0,
+        "min_depth": 0,
+        "max_depth": 1,
+        "shutdown_puts": 0,
+        "shutdown_gets": 0
+      },
+      "playback": {
+        "valid": true,
+        "write_calls": 464,
+        "frames_requested": 111360,
+        "frames_written": 111120,
+        "partial_writes": 0,
+        "would_block": 0,
+        "zero_writes": 0,
+        "underruns": 0,
+        "recovery_attempts": 0,
+        "recovery_successes": 0,
+        "recovery_failures": 0,
+        "write_errors": 0,
+        "last_error": 0
+      },
+      "reader": {
+        "calls": 245,
+        "samples": 2030000,
+        "short_reads": 13,
+        "zero_reads": 29,
+        "errors": 0,
+        "last_error": 0
+      },
+      "workers": {
+        "reader": {
+          "created": true,
+          "alive": true,
+          "last_error": 0,
+          "scheduling": {
+            "valid": true,
+            "requested_priority": 70,
+            "requested_cpu": 2,
+            "applied_cpu": 2,
+            "policy": 1,
+            "policy_name": "SCHED_FIFO",
+            "priority": 70,
+            "affinity": "2",
+            "affinity_truncated": false,
+            "rt_error": 0,
+            "fallback_error": 0,
+            "affinity_error": 0,
+            "mlock_attempted": true,
+            "mlock_error": 0,
+            "query_error": 0
+          }
+        },
+        "demod": {
+          "created": true,
+          "alive": true,
+          "last_error": 0,
+          "scheduling": {
+            "valid": true,
+            "requested_priority": 55,
+            "requested_cpu": 1,
+            "applied_cpu": 1,
+            "policy": 1,
+            "policy_name": "SCHED_FIFO",
+            "priority": 55,
+            "affinity": "1",
+            "affinity_truncated": false,
+            "rt_error": 0,
+            "fallback_error": 0,
+            "affinity_error": 0,
+            "mlock_attempted": true,
+            "mlock_error": 0,
+            "query_error": 0
+          }
+        },
+        "audio": {
+          "created": true,
+          "alive": true,
+          "last_error": 0,
+          "scheduling": {
+            "valid": true,
+            "requested_priority": 46,
+            "requested_cpu": 0,
+            "applied_cpu": 0,
+            "policy": 1,
+            "policy_name": "SCHED_FIFO",
+            "priority": 46,
+            "affinity": "0",
+            "affinity_truncated": false,
+            "rt_error": 0,
+            "fallback_error": 0,
+            "affinity_error": 0,
+            "mlock_attempted": true,
+            "mlock_error": 0,
+            "query_error": 0
+          }
+        }
+      }
+    },
+    "tx": {
+      "running": false,
+      "requested": false,
+      "initialized": false,
+      "generation": 0,
+      "queue": null,
+      "writer": null,
+      "capture": {
+        "valid": false
+      },
+      "hardware_paced": null,
+      "driver": {
+        "valid": false
+      },
+      "audio_buffer": {
+        "valid": false
+      },
+      "smi_timing": {
+        "valid": false
+      },
+      "workers": {
+        "producer": {
+          "created": false,
+          "alive": false,
+          "last_error": 0,
+          "scheduling": {
+            "valid": false
+          }
+        },
+        "writer": {
+          "created": false,
+          "alive": false,
+          "last_error": 0,
+          "scheduling": {
+            "valid": false
+          }
+        },
+        "capture": {
+          "created": false,
+          "alive": false,
+          "last_error": 0,
+          "scheduling": {
+            "valid": false
+          }
+        }
+      },
+      "fault": null
+    },
+    "hardware": {
+      "common": {
+        "registers": {
+          "RST": 0,
+          "CFG": 8,
+          "CLKO": 26,
+          "BMDVC": 34,
+          "XOC": 16,
+          "IQIFC0": 50,
+          "IQIFC1": 18,
+          "IQIFC2": null,
+          "PN": 52,
+          "VN": 3
+        }
+      },
+      "rf24": {
+        "registers": {
+          "IRQS": null,
+          "IRQM": 63,
+          "AUXS": 14,
+          "STATE": 5,
+          "CMD": 5,
+          "CS": 1,
+          "CCF0L": 246,
+          "CCF0H": 4,
+          "CNL": 39,
+          "CNM": 192,
+          "RXBWC": 16,
+          "RXDFE": 4,
+          "AGCC": 1,
+          "AGCS": 21,
+          "RSSI": 137,
+          "EDC": 0,
+          "EDD": 65,
+          "EDV": 127,
+          "RNDV": 174,
+          "TXCUTC": 139,
+          "TXDFE": 129,
+          "PAC": 114,
+          "PADFE": 64,
+          "PLL": 10,
+          "PLLCF": 5,
+          "TXCI": 23,
+          "TXCQ": 35,
+          "TXDACI": 0,
+          "TXDACQ": 0
+        }
+      },
+      "rf09": {
+        "valid": false
+      },
+      "register_poll": {
+        "read_blocks": 6,
+        "failed_blocks": 0,
+        "polls": 43,
+        "spi_transactions": 258,
+        "spi_failures": 0,
+        "read_duration_s": 0.000208831
+      }
+    },
+    "loopback": {
+      "armed": false,
+      "active": false,
+      "samples": 0,
+      "timeouts": 0
+    },
+    "control": {
+      "config_generation": 4,
+      "pipeline_generation": 1,
+      "rx_requested": true,
+      "state": "RX",
+      "tx_pipeline_generation": 0,
+      "tx_requested": false,
+      "rx_resume": false,
+      "transition": false
+    },
+    "publisher": {
+      "status_hz": 20.0,
+      "spi_blocks": 6,
+      "spi_failed_blocks": 0,
+      "spi_read_ms": 0.208831,
+      "spi_transactions": 258,
+      "spi_failures": 0,
+      "clients": 0,
+      "packets_sent": 0,
+      "packets_skipped": 0,
+      "clients_rejected": 0
+    }
+  },
+  "test_app_uses_shared_library": true
+}

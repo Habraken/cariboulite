@@ -1,0 +1,17 @@
+[
+  {
+    "cycle": 1,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.35525369699462317,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 2,
+    "idle_s": 0.05,
+    "success": false,
+    "start_s": 0.04809068200120237,
+    "fault": "TX_INIT"
+  }
+]

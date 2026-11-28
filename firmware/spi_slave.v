@@ -24,7 +24,8 @@ module spi_slave (
 
   // Purpose: Recover SPI Byte in SPI Clock Domain
   // Samples line on correct edge of SPI Clock
-  always @(posedge i_spi_sck  /* or posedge i_spi_cs_b*/) begin
+  // Reset partial bytes even when SCK stops before chip select is released.
+  always @(posedge i_spi_sck or posedge i_spi_cs_b) begin
     if (i_spi_cs_b) begin
       r_rx_bit_count <= 0;
       r_rx_done <= 1'b0;

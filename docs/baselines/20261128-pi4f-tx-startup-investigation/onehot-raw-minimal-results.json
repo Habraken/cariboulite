@@ -1,0 +1,81 @@
+[
+  {
+    "cycle": 1,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3550402990076691,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 2,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.35217898699920624,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 3,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.3484520759957377,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 4,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.3557464559999062,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 5,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.35152097800164483,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 6,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.35192517600080464,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 7,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3523767989972839,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 8,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.3484495769953355,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 9,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.3505727510055294,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 10,
+    "idle_s": 2,
+    "success": false,
+    "start_s": 1.0801608589972602,
+    "fault": "TX_PIPELINE_START"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "pinctrl get 4": {
+    "returncode": 0,
+    "stdout": " 4: op -- pu | hi // GPIO4 = output\n",
+    "stderr": ""
+  },
+  "pinctrl get 26": {
+    "returncode": 0,
+    "stdout": "26: op -- pd | hi // GPIO26 = output\n",
+    "stderr": ""
+  },
+  "pinctrl get 27": {
+    "returncode": 0,
+    "stdout": "27: ip    pd | hi // GPIO27 = input\n",
+    "stderr": ""
+  },
+  "pinctrl get 16-25": {
+    "returncode": 0,
+    "stdout": "16: op -- pd | hi // GPIO16 = output\n17: op -- pd | hi // GPIO17 = output\n18: op -- pd | hi // GPIO18 = output\n19: a4    pd | lo // GPIO19 = SPI1_MISO\n20: a4    pd | lo // GPIO20 = SPI1_MOSI\n21: a4    pd | lo // GPIO21 = SPI1_SCLK\n22: ip    pu | hi // GPIO22 = input\n23: op -- pd | hi // GPIO23 = output\n24: a1    pn | hi // GPIO24 = SD16\n25: a1    pn | hi // GPIO25 = SD17\n",
+    "stderr": ""
+  },
+  "vcgencmd get_throttled": {
+    "returncode": 0,
+    "stdout": "throttled=0x0\n",
+    "stderr": ""
+  },
+  "pgrep -af icepack|nextpnr|yosys|load_checked": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": ""
+  }
+}

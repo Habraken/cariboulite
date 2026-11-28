@@ -1,0 +1,194 @@
+[
+  {
+    "command": [
+      "python3",
+      "/home/pi/src/cariboulite/build/tx-start-investigation-20261128/startup-fix/tests/test_tx_fsm_recovery.py",
+      "--rtl-dir",
+      "/home/pi/src/cariboulite/build/tx-start-investigation-20261128/startup-fix"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "python3",
+      "/home/pi/src/cariboulite/build/tx-start-investigation-20261128/startup-fix/tests/test_spi_framing.py",
+      "--rtl-dir",
+      "/home/pi/src/cariboulite/build/tx-start-investigation-20261128/startup-fix"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-DNO_ICE40_DEFAULT_ASSIGNMENTS",
+      "-s",
+      "tb",
+      "-I",
+      "/home/pi/src/cariboulite/build/tx-start-investigation-20261128/startup-fix",
+      "-o",
+      "pads.vvp",
+      "tests/tb_pads.v",
+      "top.v",
+      "/usr/local/share/yosys/ice40/cells_sim.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "pads.vvp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "sequence.vvp",
+      "/home/pi/src/cariboulite/firmware/tests/tb_sequence.v",
+      "lvds_tx.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "sequence.vvp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "stop.vvp",
+      "/home/pi/src/cariboulite/firmware/tests/tb_stop.v",
+      "lvds_tx.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "stop.vvp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "reset.vvp",
+      "/home/pi/src/cariboulite/firmware/tests/tb_reset.v",
+      "complex_fifo.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "reset.vvp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-o",
+      "loopback.vvp",
+      "/home/pi/src/cariboulite/firmware/tests/tb_loopback.v",
+      "sys_ctrl.v",
+      "lvds_tx.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "vvp",
+      "loopback.vvp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "yosys",
+      "-Q",
+      "-T",
+      "-p",
+      "synth_ice40 -top top -dffe_min_ce_use 2 -json candidate.json -blif candidate.blif",
+      "top.v"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "nextpnr-ice40",
+      "--lp1k",
+      "--package",
+      "qn84",
+      "--json",
+      "candidate.json",
+      "--pcf",
+      "io.pcf",
+      "--asc",
+      "candidate-s16.asc",
+      "--opt-timing",
+      "--seed",
+      "16",
+      "--no-promote-globals",
+      "--report",
+      "timing-s16.json"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "icepack",
+      "candidate-s16.asc",
+      "candidate-s16.bin"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "nextpnr-ice40",
+      "--lp1k",
+      "--package",
+      "qn84",
+      "--json",
+      "candidate.json",
+      "--pcf",
+      "io.pcf",
+      "--asc",
+      "candidate-s1.asc",
+      "--opt-timing",
+      "--seed",
+      "1",
+      "--no-promote-globals",
+      "--report",
+      "timing-s1.json"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "icepack",
+      "candidate-s1.asc",
+      "candidate-s1.bin"
+    ],
+    "returncode": 0
+  }
+]

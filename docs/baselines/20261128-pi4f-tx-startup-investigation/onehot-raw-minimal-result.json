@@ -1,0 +1,30 @@
+{
+  "name": "onehot-raw-minimal",
+  "sha256": "a9013196ad87faf7d44dd73f6aaf1b908a6db84cbe53fa54d90e02d48d020a02",
+  "fmax": {
+    "i_glob_clock$SB_IO_IN": {
+      "achieved": 463.6068420410156,
+      "constraint": 125
+    },
+    "i_sck$SB_IO_IN": {
+      "achieved": 251.76234436035156,
+      "constraint": 5
+    },
+    "lvds_clock_buf": {
+      "achieved": 64.31695556640625,
+      "constraint": 64
+    },
+    "r_counter": {
+      "achieved": 78.7525634765625,
+      "constraint": 62.5
+    },
+    "smi_ctrl_ins.soe_and_reset": {
+      "achieved": 146.5416259765625,
+      "constraint": 16
+    }
+  },
+  "fsm": [
+    "Recoding FSM `$fsm$\\lvds_tx_inst.r_state$2378' from module `\\top' using `auto' encoding:",
+    "Recoding FSM `$fsm$\\smi_ctrl_ins.byte_ix$2384' from module `\\top' using `auto' encoding:"
+  ]
+}

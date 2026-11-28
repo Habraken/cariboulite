@@ -1,0 +1,113 @@
+[
+  {
+    "cycle": 1,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.34311636599886697,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 2,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3527998300123727,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 3,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.34863990401208866,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 4,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.35079883800062817,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 5,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.35214531898964196,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 6,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3520107660006033,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 7,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3527149049914442,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 8,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.34858668100787327,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 9,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.3510270010010572,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 10,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.36548932699952275,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 11,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3524778330029221,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 12,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.35238438899978064,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 13,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.3482012229942484,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 14,
+    "idle_s": 0.5,
+    "success": false,
+    "start_s": 1.0760620090004522,
+    "fault": "TX_PIPELINE_START"
+  }
+]

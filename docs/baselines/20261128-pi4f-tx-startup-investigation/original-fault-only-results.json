@@ -1,0 +1,129 @@
+[
+  {
+    "cycle": 1,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3600271269970108,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 2,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.35285696599748917,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 3,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.34907396099879406,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 4,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.35698279800999444,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 5,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.3487495589943137,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 6,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3527166530111572,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 7,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3625177219946636,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 8,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.3483516939886613,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 9,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.35077297598763835,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 10,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.35020092900958844,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 11,
+    "idle_s": 0.02,
+    "success": true,
+    "start_s": 0.3521806230128277,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 12,
+    "idle_s": 0.05,
+    "success": true,
+    "start_s": 0.3573754969984293,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 13,
+    "idle_s": 0.2,
+    "success": true,
+    "start_s": 0.34861835799529217,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 14,
+    "idle_s": 0.5,
+    "success": true,
+    "start_s": 0.35542722800164483,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 15,
+    "idle_s": 2,
+    "success": true,
+    "start_s": 0.3486150989920134,
+    "periods": 9,
+    "underruns": 0
+  },
+  {
+    "cycle": 16,
+    "idle_s": 0.02,
+    "success": false,
+    "start_s": 1.0641262129938696,
+    "fault": "TX_PIPELINE_START"
+  }
+]

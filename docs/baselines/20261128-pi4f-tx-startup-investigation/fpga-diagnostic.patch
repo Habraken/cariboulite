@@ -1,0 +1,68 @@
+--- a/top.v
++++ b/top.v
+@@ -543,12 +543,32 @@
+   wire channel;
+   wire w_smi_data_direction;
+ 
++  // Observation-only request/acknowledgment through the LVDS clock domain.
++  wire diag_req;
++  reg diag_req_lvds_q1,diag_req_lvds_q2;
++  always @(posedge lvds_clock_buf or negedge i_rst_b) begin
++    if(!i_rst_b) begin diag_req_lvds_q1<=0;diag_req_lvds_q2<=0;end
++    else begin diag_req_lvds_q1<=diag_req;diag_req_lvds_q2<=diag_req_lvds_q1;end
++  end
++  reg diag_ack_q1,diag_ack_q2;
++  reg [3:0] diag_flags_q1,diag_flags_q2;
++  always @(posedge w_clock_sys or negedge i_rst_b) begin
++    if(!i_rst_b) begin
++      diag_ack_q1<=0;diag_ack_q2<=0;diag_flags_q1<=0;diag_flags_q2<=0;
++    end else begin
++      diag_ack_q1<=diag_req_lvds_q2;diag_ack_q2<=diag_ack_q1;
++      diag_flags_q1<={w_tx_fsm_state,w_tx_fifo_empty};diag_flags_q2<=diag_flags_q1;
++    end
++  end
++
+   smi_ctrl smi_ctrl_ins (
+       .i_rst_b(i_rst_b),
+       .i_sys_clk(w_clock_sys),
+       .i_ioc(w_ioc),
+       .i_data_in(w_rx_data),
+       .o_data_out(w_tx_data_smi),
++      .i_diag_ack(diag_ack_q2), .o_diag_req(diag_req),
++      .i_diag_flags({2'b0,w_smi_data_direction,w_tx_fifo_full,diag_flags_q2}),
+       .i_cs(w_cs[2]),
+       .i_fetch_cmd(w_fetch),
+       .i_load_cmd(w_load),
+--- a/smi_ctrl.v
++++ b/smi_ctrl.v
+@@ -3,6 +3,9 @@
+     input               i_rst_b,
+     input               i_sys_clk,        // FPGA Clock
+ 
++    input [7:0] i_diag_flags,
++    input i_diag_ack,
++    output reg o_diag_req,
+     input  [4:0]        i_ioc,
+     input  [7:0]        i_data_in,
+     output reg [7:0]    o_data_out,
+@@ -57,6 +60,7 @@
+     always @(posedge i_sys_clk or negedge i_rst_b) begin
+         if (!i_rst_b) begin
+             r_dir     <= 1'b0;
++            o_diag_req <= 1'b0;
+             r_channel <= 1'b0;
+             o_data_out <= 8'h00;
+         end else if (i_cs) begin
+@@ -72,6 +76,12 @@
+                         o_data_out[4]   <= r_dir;
+                         o_data_out[7:5] <= 3'b000;
+                     end
++                    5'd4: o_data_out <= 8'hD8;
++                    5'd5: begin
++                      o_data_out <= {6'b0,o_diag_req,i_diag_ack};
++                      o_diag_req <= !o_diag_req;
++                    end
++                    5'd6: o_data_out <= i_diag_flags;
+                     default: o_data_out <= 8'h00;
+                 endcase
+             end

@@ -2,6 +2,10 @@
 
 These helpers preserve the 2026-11-06 clock investigation. They require the
 repository's built `build/libcariboulite.so` and matching hardware permissions.
+The restore target is the current packaged image, including the November 28
+[startup repair](../../docs/baselines/20261128-pi4f-tx-startup-investigation/REPORT.md).
+Historical measurements below used the September image; their receipts retain
+that earlier hash.
 Compilation, simulation and `--check-only` do not access the board. Programming
 occurs only when `program_image.py` is explicitly invoked without that option.
 
