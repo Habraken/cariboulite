@@ -259,14 +259,16 @@ double at86rf215_radio_get_frequency( /*IN*/ at86rf215_radio_channel_mode_en mod
 
     if (mode == at86rf215_radio_channel_mode_ieee)
     {
-        float f_offset = (wanted_frequency_hz>1500e6)?1500e6:0.0f;
+        double f_offset = (wanted_frequency_hz>1500e6)?1500e6:0.0;
         *center_freq_25khz_res = (int)((wanted_frequency_hz - f_offset) / 25e3);
         *channel_number = 0;
         return f_offset + (*center_freq_25khz_res)*25e3;
     }
 
-    int nchannel = (int)((wanted_frequency_hz - _fine_freq_starts[mode]) * ((float)(1<<16)) / _fine_freq_pll_src[mode]);
-    float actual_freq = (nchannel*_fine_freq_pll_src[mode]) / ((float)(1<<16)) + _fine_freq_starts[mode];
+    int nchannel = (int)((wanted_frequency_hz - _fine_freq_starts[mode]) * (1<<16) / _fine_freq_pll_src[mode]);
+    /* The mixer needs the nominal frequency encoded by these registers.
+     * A float at 2.4 GHz loses up to 128 Hz before promotion back to double. */
+    double actual_freq = (nchannel*_fine_freq_pll_src[mode]) / (1<<16) + _fine_freq_starts[mode];
 
     *center_freq_25khz_res = (nchannel >> 8) & 0xFFFF;
     *channel_number = (nchannel >> 0) & 0xFF;

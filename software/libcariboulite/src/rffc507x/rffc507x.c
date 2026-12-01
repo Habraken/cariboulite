@@ -270,18 +270,15 @@ void rffc507x_enable(rffc507x_st* dev)
 void rffc507x_calculate_freq_params(double ref_freq_hz, uint8_t lodiv, double fvco, uint8_t fbkdiv, 
 									uint16_t *n, uint16_t *p1nmsb, uint8_t *p1nlsb, double* act_freq_hz)
 {
-	double n_div = fvco / fbkdiv / ref_freq_hz;
-	*n = (uint16_t)(n_div);
+	/* Round the entire fixed-point divider once, then split its fields.
+	 * Rounding the low byte separately can produce 256 and lose its carry.
+	 * Use the same encoded divider for the returned nominal frequency. */
+	uint64_t divider = (uint64_t)round(fvco / fbkdiv / ref_freq_hz * (1ULL<<24));
+	*n = (uint16_t)(divider >> 24);
+	*p1nmsb = (uint16_t)((divider >> 8) & 0xFFFF);
+	*p1nlsb = (uint8_t)(divider & 0xFF);
 
-	double temp_p1nmsb = ( (double)(1<<16) ) * ( n_div - (double)(*n) );
-	*p1nmsb = (uint16_t)(temp_p1nmsb) & 0xFFFF;
-	*p1nlsb = (uint8_t)( round(( temp_p1nmsb - *p1nmsb ) * ((double)(1<<8)))) & 0xFF;
-	//*p1nlsb = (uint8_t)( (( temp_p1nmsb - *p1nmsb ) * ((double)(1<<8)))) & 0xFF;
-
-	uint32_t n_div24_bit = (uint32_t)(round(n_div * (1<<24))) & 0xFFFFFFFF;
-	//uint32_t n_div24_bit = (uint32_t)((n_div * (1<<24))) & 0xFFFFFFFF;
-
-	if (act_freq_hz) *act_freq_hz = (ref_freq_hz * n_div24_bit * fbkdiv) / ((double)(lodiv) * (double)(1<<24));
+	if (act_freq_hz) *act_freq_hz = (ref_freq_hz * divider * fbkdiv) / ((double)lodiv * (1ULL<<24));
 }
 
 //===========================================================================

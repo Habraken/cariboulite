@@ -37,6 +37,8 @@ void at86rf215_setup_iq_radio_dac_value_override_no_freq (at86rf215_st* dev,
                                                           at86rf215_rf_channel_en ch,
                                                           uint8_t tx_power);
 int64_t at86rf215_setup_channel ( at86rf215_st* dev, at86rf215_rf_channel_en ch, uint64_t freq_hz );
+// Return the nominal register frequency, preserving fractional Hz for other PLLs.
+double at86rf215_setup_channel_exact ( at86rf215_st* dev, at86rf215_rf_channel_en ch, uint64_t freq_hz );
 double at86rf215_check_freq (at86rf215_st* dev, at86rf215_rf_channel_en ch, uint64_t freq_hz );
 
 // EVENTS

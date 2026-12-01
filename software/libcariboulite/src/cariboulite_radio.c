@@ -856,7 +856,7 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
         {
             if (break_before_make) cariboulite_radio_set_modem_state(radio, cariboulite_radio_state_cmd_trx_off);
 
-            modem_act_freq = at86rf215_setup_channel (&radio->sys->modem, 
+            modem_act_freq = at86rf215_setup_channel_exact (&radio->sys->modem,
                                                     at86rf215_rf_channel_900mhz, 
                                                     (uint32_t)f_rf);
 
@@ -887,7 +887,7 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
         {
             if (break_before_make) cariboulite_radio_set_modem_state(radio, cariboulite_radio_state_cmd_trx_off);
             
-            modem_act_freq = at86rf215_setup_channel (&radio->sys->modem, 
+            modem_act_freq = at86rf215_setup_channel_exact (&radio->sys->modem,
                                                     at86rf215_rf_channel_2400mhz, 
                                                     (uint32_t)f_rf);
 
@@ -934,7 +934,7 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
             
             // region #1 - UP CONVERSION
             uint32_t modem_freq = CARIBOULITE_2G4_MAX;
-            modem_act_freq = (double)at86rf215_setup_channel (&radio->sys->modem, 
+            modem_act_freq = at86rf215_setup_channel_exact (&radio->sys->modem,
 																at86rf215_rf_channel_2400mhz, 
 																modem_freq);
             
@@ -956,7 +956,7 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
 			cariboulite_radio_ext_ref (radio->sys, cariboulite_ext_ref_off);
             // region #2 - bypass mode
             // setup modem frequency <= f_rf
-            modem_act_freq = (double)at86rf215_setup_channel (&radio->sys->modem, 
+            modem_act_freq = at86rf215_setup_channel_exact (&radio->sys->modem,
                                                         at86rf215_rf_channel_2400mhz, 
                                                         (uint32_t)f_rf);
             lo_act_freq = 0;
@@ -974,7 +974,7 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
             
             // region #3 - DOWN-CONVERSION
             uint32_t modem_freq = CARIBOULITE_2G4_MIN;
-            modem_act_freq = (double)at86rf215_setup_channel (&radio->sys->modem, 
+            modem_act_freq = at86rf215_setup_channel_exact (&radio->sys->modem,
                                                                 at86rf215_rf_channel_2400mhz, 
                                                                 modem_freq);
 
