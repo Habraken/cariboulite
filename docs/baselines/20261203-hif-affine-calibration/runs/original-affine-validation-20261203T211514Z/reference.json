@@ -1,0 +1,509 @@
+{
+  "board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+  "reference_hz": 160700000.0,
+  "nominal_attenuation_db": 60,
+  "purpose": "Validate original board affine fit using corrected RX requests; production calibration unchanged",
+  "reference_quality": "User reports GPSDO ready; source 160.7 MHz; GNSS validity not independently logged during capture",
+  "software_commit": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+  "binary_sha256": {
+    "/home/pi/src/cariboulite/build/cariboulite_test_app": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+    "/home/pi/src/cariboulite/build/libcariboulite.so": "a5ee4912cb8b79cced432aeea90ceaa358bd0f7d27304ca977ef61ab58293c28"
+  },
+  "captures": [
+    {
+      "target_hz": 160710000,
+      "commanded_hz": 160710617.89297834,
+      "reference_hz": 160700000,
+      "harmonic_order": 1,
+      "sequence_index": 0,
+      "receiver_hz": 160710618,
+      "directory": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx0-h1-plus10000",
+      "metadata": {
+        "scheduled_start": "2026-12-03T21:16:29.579421+00:00",
+        "scheduled_stop": "2026-12-03T21:16:44.579421+00:00",
+        "timezone": "Europe/Brussels",
+        "frequency_hz": 160710618,
+        "radio": "hif",
+        "channel": "HiF/RF24",
+        "sample_rate": 1000000,
+        "rate_divider_key": "4",
+        "iq_file": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx0-h1-plus10000/rx_iq.cs16",
+        "nominal_bytes": 60000000,
+        "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
+        "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch",
+        "status": "complete",
+        "events": [
+          {
+            "event": "app_started",
+            "local_time": "2026-12-03T22:15:15.917586+01:00",
+            "pid": 12674
+          },
+          {
+            "event": "configured",
+            "local_time": "2026-12-03T22:15:17.410372+01:00",
+            "frequency_mhz": 160.71061789297835,
+            "sample_rate": 1000000,
+            "radio": "hif",
+            "channel": "HiF/RF24"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:15:17.412315+01:00",
+            "action_at": "2026-12-03T21:16:29.579421+00:00",
+            "seconds_remaining": 72.2
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:15:47.419502+01:00",
+            "action_at": "2026-12-03T21:16:29.579421+00:00",
+            "seconds_remaining": 42.2
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:16:17.474192+01:00",
+            "action_at": "2026-12-03T21:16:29.579421+00:00",
+            "seconds_remaining": 12.1
+          },
+          {
+            "event": "rx_start_key_sent",
+            "local_time": "2026-12-03T22:16:29.579851+01:00"
+          },
+          {
+            "event": "rx_started",
+            "local_time": "2026-12-03T22:16:29.624579+01:00"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:16:29.627283+01:00",
+            "action_at": "2026-12-03T21:16:44.579421+00:00",
+            "seconds_remaining": 15.0
+          },
+          {
+            "event": "rx_stop_key_sent",
+            "local_time": "2026-12-03T22:16:44.579921+01:00"
+          },
+          {
+            "event": "complete",
+            "local_time": "2026-12-03T22:16:47.291458+01:00",
+            "bytes": 59600000,
+            "iq_pairs": 14900000
+          }
+        ],
+        "revision": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+        "app_sha256": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+        "capture_script_sha256": "78e5e403efaaec538b3042dab5daafad1b56182dc20c1faeb8119945383386f6",
+        "hook_sha256": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74",
+        "observed_radio": "hif",
+        "rate_display_verified": true,
+        "app_returncode": 0,
+        "captured_radio": "hif",
+        "captured_channel": "HiF/RF24",
+        "bytes": 59600000,
+        "iq_pairs": 14900000,
+        "recorded_sample_seconds": 14.9,
+        "smi_read_timeout_messages": 214,
+        "continuity_verified": false
+      }
+    },
+    {
+      "target_hz": 482110000,
+      "commanded_hz": 482111309.29180235,
+      "reference_hz": 482100000,
+      "harmonic_order": 3,
+      "sequence_index": 1,
+      "receiver_hz": 482111309,
+      "directory": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx1-h3-plus10000",
+      "metadata": {
+        "scheduled_start": "2026-12-03T21:18:02.389034+00:00",
+        "scheduled_stop": "2026-12-03T21:18:17.389034+00:00",
+        "timezone": "Europe/Brussels",
+        "frequency_hz": 482111309,
+        "radio": "hif",
+        "channel": "HiF/RF24",
+        "sample_rate": 1000000,
+        "rate_divider_key": "4",
+        "iq_file": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx1-h3-plus10000/rx_iq.cs16",
+        "nominal_bytes": 60000000,
+        "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
+        "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch",
+        "status": "complete",
+        "events": [
+          {
+            "event": "app_started",
+            "local_time": "2026-12-03T22:16:50.284192+01:00",
+            "pid": 12700
+          },
+          {
+            "event": "configured",
+            "local_time": "2026-12-03T22:16:51.723774+01:00",
+            "frequency_mhz": 482.11130929180234,
+            "sample_rate": 1000000,
+            "radio": "hif",
+            "channel": "HiF/RF24"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:16:51.725318+01:00",
+            "action_at": "2026-12-03T21:18:02.389034+00:00",
+            "seconds_remaining": 70.7
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:17:21.753694+01:00",
+            "action_at": "2026-12-03T21:18:02.389034+00:00",
+            "seconds_remaining": 40.6
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:17:51.804402+01:00",
+            "action_at": "2026-12-03T21:18:02.389034+00:00",
+            "seconds_remaining": 10.6
+          },
+          {
+            "event": "rx_start_key_sent",
+            "local_time": "2026-12-03T22:18:02.390039+01:00"
+          },
+          {
+            "event": "rx_started",
+            "local_time": "2026-12-03T22:18:02.430257+01:00"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:18:02.432481+01:00",
+            "action_at": "2026-12-03T21:18:17.389034+00:00",
+            "seconds_remaining": 15.0
+          },
+          {
+            "event": "rx_stop_key_sent",
+            "local_time": "2026-12-03T22:18:17.389540+01:00"
+          },
+          {
+            "event": "complete",
+            "local_time": "2026-12-03T22:18:18.974766+01:00",
+            "bytes": 58560000,
+            "iq_pairs": 14640000
+          }
+        ],
+        "revision": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+        "app_sha256": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+        "capture_script_sha256": "78e5e403efaaec538b3042dab5daafad1b56182dc20c1faeb8119945383386f6",
+        "hook_sha256": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74",
+        "observed_radio": "hif",
+        "rate_display_verified": true,
+        "app_returncode": 0,
+        "captured_radio": "hif",
+        "captured_channel": "HiF/RF24",
+        "bytes": 58560000,
+        "iq_pairs": 14640000,
+        "recorded_sample_seconds": 14.64,
+        "smi_read_timeout_messages": 205,
+        "continuity_verified": false
+      }
+    },
+    {
+      "target_hz": 803510000,
+      "commanded_hz": 803512000.6906263,
+      "reference_hz": 803500000,
+      "harmonic_order": 5,
+      "sequence_index": 2,
+      "receiver_hz": 803512001,
+      "directory": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx2-h5-plus10000",
+      "metadata": {
+        "scheduled_start": "2026-12-03T21:19:34.069677+00:00",
+        "scheduled_stop": "2026-12-03T21:19:49.069677+00:00",
+        "timezone": "Europe/Brussels",
+        "frequency_hz": 803512001,
+        "radio": "hif",
+        "channel": "HiF/RF24",
+        "sample_rate": 1000000,
+        "rate_divider_key": "4",
+        "iq_file": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx2-h5-plus10000/rx_iq.cs16",
+        "nominal_bytes": 60000000,
+        "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
+        "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch",
+        "status": "complete",
+        "events": [
+          {
+            "event": "app_started",
+            "local_time": "2026-12-03T22:18:20.628983+01:00",
+            "pid": 12725
+          },
+          {
+            "event": "configured",
+            "local_time": "2026-12-03T22:18:22.070885+01:00",
+            "frequency_mhz": 803.5120006906262,
+            "sample_rate": 1000000,
+            "radio": "hif",
+            "channel": "HiF/RF24"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:18:22.072619+01:00",
+            "action_at": "2026-12-03T21:19:34.069677+00:00",
+            "seconds_remaining": 72.0
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:18:52.078698+01:00",
+            "action_at": "2026-12-03T21:19:34.069677+00:00",
+            "seconds_remaining": 42.0
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:19:22.124347+01:00",
+            "action_at": "2026-12-03T21:19:34.069677+00:00",
+            "seconds_remaining": 11.9
+          },
+          {
+            "event": "rx_start_key_sent",
+            "local_time": "2026-12-03T22:19:34.070854+01:00"
+          },
+          {
+            "event": "rx_started",
+            "local_time": "2026-12-03T22:19:34.112082+01:00"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:19:34.114448+01:00",
+            "action_at": "2026-12-03T21:19:49.069677+00:00",
+            "seconds_remaining": 15.0
+          },
+          {
+            "event": "rx_stop_key_sent",
+            "local_time": "2026-12-03T22:19:49.070112+01:00"
+          },
+          {
+            "event": "complete",
+            "local_time": "2026-12-03T22:19:51.137429+01:00",
+            "bytes": 59880000,
+            "iq_pairs": 14970000
+          }
+        ],
+        "revision": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+        "app_sha256": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+        "capture_script_sha256": "78e5e403efaaec538b3042dab5daafad1b56182dc20c1faeb8119945383386f6",
+        "hook_sha256": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74",
+        "observed_radio": "hif",
+        "rate_display_verified": true,
+        "app_returncode": 0,
+        "captured_radio": "hif",
+        "captured_channel": "HiF/RF24",
+        "bytes": 59880000,
+        "iq_pairs": 14970000,
+        "recorded_sample_seconds": 14.97,
+        "smi_read_timeout_messages": 217,
+        "continuity_verified": false
+      }
+    },
+    {
+      "target_hz": 1124910000,
+      "commanded_hz": 1124912692.0894504,
+      "reference_hz": 1124900000,
+      "harmonic_order": 7,
+      "sequence_index": 3,
+      "receiver_hz": 1124912692,
+      "directory": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx3-h7-plus10000",
+      "metadata": {
+        "scheduled_start": "2026-12-03T21:21:06.228540+00:00",
+        "scheduled_stop": "2026-12-03T21:21:21.228540+00:00",
+        "timezone": "Europe/Brussels",
+        "frequency_hz": 1124912692,
+        "radio": "hif",
+        "channel": "HiF/RF24",
+        "sample_rate": 1000000,
+        "rate_divider_key": "4",
+        "iq_file": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx3-h7-plus10000/rx_iq.cs16",
+        "nominal_bytes": 60000000,
+        "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
+        "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch",
+        "status": "complete",
+        "events": [
+          {
+            "event": "app_started",
+            "local_time": "2026-12-03T22:19:52.586977+01:00",
+            "pid": 12746
+          },
+          {
+            "event": "configured",
+            "local_time": "2026-12-03T22:19:54.014995+01:00",
+            "frequency_mhz": 1124.9126920894503,
+            "sample_rate": 1000000,
+            "radio": "hif",
+            "channel": "HiF/RF24"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:19:54.016644+01:00",
+            "action_at": "2026-12-03T21:21:06.228540+00:00",
+            "seconds_remaining": 72.2
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:20:24.019162+01:00",
+            "action_at": "2026-12-03T21:21:06.228540+00:00",
+            "seconds_remaining": 42.2
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:20:54.056783+01:00",
+            "action_at": "2026-12-03T21:21:06.228540+00:00",
+            "seconds_remaining": 12.2
+          },
+          {
+            "event": "rx_start_key_sent",
+            "local_time": "2026-12-03T22:21:06.229050+01:00"
+          },
+          {
+            "event": "rx_started",
+            "local_time": "2026-12-03T22:21:06.270848+01:00"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:21:06.273511+01:00",
+            "action_at": "2026-12-03T21:21:21.228540+00:00",
+            "seconds_remaining": 15.0
+          },
+          {
+            "event": "rx_stop_key_sent",
+            "local_time": "2026-12-03T22:21:21.228912+01:00"
+          },
+          {
+            "event": "complete",
+            "local_time": "2026-12-03T22:21:23.463177+01:00",
+            "bytes": 59880000,
+            "iq_pairs": 14970000
+          }
+        ],
+        "revision": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+        "app_sha256": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+        "capture_script_sha256": "78e5e403efaaec538b3042dab5daafad1b56182dc20c1faeb8119945383386f6",
+        "hook_sha256": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74",
+        "observed_radio": "hif",
+        "rate_display_verified": true,
+        "app_returncode": 0,
+        "captured_radio": "hif",
+        "captured_channel": "HiF/RF24",
+        "bytes": 59880000,
+        "iq_pairs": 14970000,
+        "recorded_sample_seconds": 14.97,
+        "smi_read_timeout_messages": 213,
+        "continuity_verified": false
+      }
+    },
+    {
+      "target_hz": 160710000,
+      "commanded_hz": 160710617.89297834,
+      "reference_hz": 160700000,
+      "harmonic_order": 1,
+      "sequence_index": 4,
+      "receiver_hz": 160710618,
+      "directory": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx4-h1-plus10000",
+      "metadata": {
+        "scheduled_start": "2026-12-03T21:22:38.559839+00:00",
+        "scheduled_stop": "2026-12-03T21:22:53.559839+00:00",
+        "timezone": "Europe/Brussels",
+        "frequency_hz": 160710618,
+        "radio": "hif",
+        "channel": "HiF/RF24",
+        "sample_rate": 1000000,
+        "rate_divider_key": "4",
+        "iq_file": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx4-h1-plus10000/rx_iq.cs16",
+        "nominal_bytes": 60000000,
+        "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
+        "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch",
+        "status": "complete",
+        "events": [
+          {
+            "event": "app_started",
+            "local_time": "2026-12-03T22:21:24.707971+01:00",
+            "pid": 12768
+          },
+          {
+            "event": "configured",
+            "local_time": "2026-12-03T22:21:26.131018+01:00",
+            "frequency_mhz": 160.71061789297835,
+            "sample_rate": 1000000,
+            "radio": "hif",
+            "channel": "HiF/RF24"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:21:26.132746+01:00",
+            "action_at": "2026-12-03T21:22:38.559839+00:00",
+            "seconds_remaining": 72.4
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:21:56.333262+01:00",
+            "action_at": "2026-12-03T21:22:38.559839+00:00",
+            "seconds_remaining": 42.2
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:22:26.383018+01:00",
+            "action_at": "2026-12-03T21:22:38.559839+00:00",
+            "seconds_remaining": 12.2
+          },
+          {
+            "event": "rx_start_key_sent",
+            "local_time": "2026-12-03T22:22:38.560871+01:00"
+          },
+          {
+            "event": "rx_started",
+            "local_time": "2026-12-03T22:22:38.615849+01:00"
+          },
+          {
+            "event": "waiting",
+            "local_time": "2026-12-03T22:22:38.623346+01:00",
+            "action_at": "2026-12-03T21:22:53.559839+00:00",
+            "seconds_remaining": 14.9
+          },
+          {
+            "event": "rx_stop_key_sent",
+            "local_time": "2026-12-03T22:22:53.560771+01:00"
+          },
+          {
+            "event": "complete",
+            "local_time": "2026-12-03T22:22:55.458712+01:00",
+            "bytes": 59840000,
+            "iq_pairs": 14960000
+          }
+        ],
+        "revision": "312a84c258fa1e63ff8692135e86f148b8826cc2",
+        "app_sha256": "9caf0859f1fb14e886e0d3903f53a0f906db309d91fb8388b569cd2aff14c6be",
+        "capture_script_sha256": "78e5e403efaaec538b3042dab5daafad1b56182dc20c1faeb8119945383386f6",
+        "hook_sha256": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74",
+        "observed_radio": "hif",
+        "rate_display_verified": true,
+        "app_returncode": 0,
+        "captured_radio": "hif",
+        "captured_channel": "HiF/RF24",
+        "bytes": 59840000,
+        "iq_pairs": 14960000,
+        "recorded_sample_seconds": 14.96,
+        "smi_read_timeout_messages": 223,
+        "continuity_verified": false
+      }
+    }
+  ],
+  "source_fundamental_hz": 160700000,
+  "source_state": "User confirmed cable transferred to original HiF; same frequency, level and 60 dB attenuator; GPSDO remains locked.",
+  "applied_indicated_error_fit": {
+    "intercept_hz": 272.17146877562885,
+    "slope_ppm": 2.151205154463067,
+    "rms_residual_hz": 7.621983566836787,
+    "max_abs_residual_hz": 22.147365035257735,
+    "residuals_hz": [
+      0.5660469131726131,
+      0.3362327967777219,
+      2.226403349669681,
+      3.09498567571859,
+      -22.147365035257735,
+      2.0029859029682484,
+      6.518307292797999,
+      5.137361956306904,
+      1.2141019897717342,
+      1.0509391580715146
+    ]
+  }
+}

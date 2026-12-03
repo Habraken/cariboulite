@@ -24,6 +24,15 @@ ROOT = Path(__file__).resolve().parents[3]
 ZONE = ZoneInfo("Europe/Brussels")
 ANSI = re.compile(rb"\x1b(?:\[[0-?]*[ -/]*[@-~]|\][^\x07]*(?:\x07|\x1b\\)|[()][A-Z0-9]|[=>])")
 RADIO_NAMES = {"hif": "HiF/RF24", "s1g": "S1G/RF09"}
+RATE_KEYS = {1000000: "4", 2000000: "2", 4000000: "1"}
+
+
+def select_rate(terminal, sample_rate):
+    # Current menu keys are hexadecimal divisors of 4 MS/s, not MS/s values.
+    terminal.send(RATE_KEYS[sample_rate])
+    terminal.expect("TX/RX rate selected", 30)
+    rate = sample_rate // 1000000
+    terminal.expect(f"TX {rate} / RX {rate} MS/s", 10)
 
 
 def monitor_radio(data):
@@ -167,7 +176,8 @@ def main():
     plan = {"scheduled_start": start.isoformat(), "scheduled_stop": stop.isoformat(),
             "timezone": "Europe/Brussels", "frequency_hz": round(args.frequency_mhz * 1000000),
             "radio": args.radio, "channel": RADIO_NAMES[args.radio],
-            "sample_rate": args.sample_rate, "iq_file": str(iq),
+            "sample_rate": args.sample_rate, "rate_divider_key": RATE_KEYS[args.sample_rate],
+            "iq_file": str(iq),
             "nominal_bytes": expected_bytes,
             "format": "little-endian interleaved signed int16 I,Q; native 13-bit amplitudes",
             "capture_point": "cariboulite_radio_read_samples, before software decimation and squelch"}
@@ -183,6 +193,7 @@ def main():
     metadata = dict(plan, status="preparing", events=[])
     metadata["revision"] = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     metadata["app_sha256"] = hashlib.sha256(args.app.read_bytes()).hexdigest()
+    metadata["capture_script_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
     def event(kind, **fields):
         row = {"event": kind, "local_time": datetime.now(ZONE).isoformat(), **fields}
@@ -216,8 +227,8 @@ def main():
             terminal.expect("RX MHz [")
             terminal.send(f"{args.frequency_mhz:.6f}\n")
             terminal.expect("Frequency saved")
-            terminal.send(str(args.sample_rate // 1000000))
-            terminal.expect("TX/RX rate selected", 30)
+            select_rate(terminal, args.sample_rate)
+            metadata["rate_display_verified"] = True
             # The prompt renders the saved frequency in full despite incremental ncurses updates.
             terminal.send("G")
             terminal.expect(f"RX MHz [{args.frequency_mhz:.6f}]")

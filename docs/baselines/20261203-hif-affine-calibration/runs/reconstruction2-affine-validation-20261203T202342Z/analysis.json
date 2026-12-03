@@ -1,0 +1,495 @@
+{
+  "board_uuid": "36b67ac4-b313-4369-99bd-4b3e09caabfa",
+  "reference_hz": 160700000.0,
+  "actual_sample_rate_hz": 1000000,
+  "captures": [
+    {
+      "receiver_requested_hz": 160710442,
+      "driver_nominal_readback_hz": 160710441.59,
+      "samples": 14970000,
+      "seconds_of_samples": 14.97,
+      "sample_rate_verified": true,
+      "capture_completed_cleanly": true,
+      "sha256": "740434e6ca967a063c2d66fbc8469f99c2730b6d3a597c233a9cf87a3507d08f",
+      "zero_read_timeout_messages": 219,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0,
+      "carrier_iq_median_hz": -10001.594310895016,
+      "carrier_iq_p05_p95_hz": [
+        -10008.106676371983,
+        -10000.356045623863
+      ],
+      "quantization_adjusted_indicated_error_hz": 439.9956890940666,
+      "fft_bin_hz": 0.95367431640625,
+      "phase_crosscheck": [
+        {
+          "carrier_hz": -9998.963871792419,
+          "residual_rms_rad": 0.27714123717875666
+        },
+        {
+          "carrier_hz": -10000.14189721501,
+          "residual_rms_rad": 1.7206126790778788
+        },
+        {
+          "carrier_hz": -10005.594281079522,
+          "residual_rms_rad": 1.0508599340096705
+        },
+        {
+          "carrier_hz": -10002.134481526698,
+          "residual_rms_rad": 2.4186661654859742
+        },
+        {
+          "carrier_hz": -10005.516328329397,
+          "residual_rms_rad": 2.056269145446741
+        },
+        {
+          "carrier_hz": -10001.245461677401,
+          "residual_rms_rad": 0.1986485063673393
+        },
+        {
+          "carrier_hz": -10001.258861145754,
+          "residual_rms_rad": 0.32568487533908597
+        },
+        {
+          "carrier_hz": -10001.484894467942,
+          "residual_rms_rad": 0.22982864043808762
+        },
+        {
+          "carrier_hz": -10001.649710899332,
+          "residual_rms_rad": 0.3347377011130931
+        },
+        {
+          "carrier_hz": -10002.086323593163,
+          "residual_rms_rad": 0.5798951748141343
+        },
+        {
+          "carrier_hz": -10001.904850829224,
+          "residual_rms_rad": 0.38260045302770324
+        },
+        {
+          "carrier_hz": -10007.600691586546,
+          "residual_rms_rad": 1.28507440472187
+        },
+        {
+          "carrier_hz": -10002.687418864221,
+          "residual_rms_rad": 1.560759836941701
+        }
+      ],
+      "window_estimates_hz": [
+        -9999.206571036484,
+        -10006.19267954491,
+        -10006.175780192483,
+        -10000.564788280288,
+        -10000.319208684494,
+        -10007.033126856782,
+        -10007.180487411446,
+        -10000.56917398423,
+        -10001.128723352915,
+        -10000.943262538058,
+        -10001.156185024534,
+        -10001.023942647269,
+        -10001.528917204705,
+        -10001.066897783661,
+        -10001.726898158202,
+        -10001.410575409187,
+        -10002.494085333194,
+        -10001.478576102643,
+        -10002.232559244381,
+        -10001.691514523234,
+        -10008.39346472139,
+        -10008.270121482667,
+        -10002.336651810678,
+        -10001.659704585327
+      ],
+      "directory": "rx0-h1-plus10000",
+      "reference_hz": 160700000,
+      "harmonic_order": 1,
+      "sequence_index": 0,
+      "target_hz": 160710000,
+      "commanded_hz": 160710442.09087422,
+      "nominal_minus_commanded_hz": -0.5008742213249207,
+      "corrected_indicated_error_hz": -1.5943109095096588,
+      "corrected_error_quantization_adjusted_hz": -2.095185101032257,
+      "adc_rail_fraction": 0.0,
+      "peak_above_noise_bin_db": 85.42912102518736,
+      "phase_carrier_min_max_hz": [
+        -10007.600691586546,
+        -9998.963871792419
+      ]
+    },
+    {
+      "receiver_requested_hz": 482110769,
+      "driver_nominal_readback_hz": 482110767.36,
+      "samples": 14970000,
+      "seconds_of_samples": 14.97,
+      "sample_rate_verified": true,
+      "capture_completed_cleanly": true,
+      "sha256": "92ff3fc4c81474db1d7993a56792c7bb850eeb2784960b3cd75a840fd54abeac",
+      "zero_read_timeout_messages": 217,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0,
+      "carrier_iq_median_hz": -9996.881231790467,
+      "carrier_iq_p05_p95_hz": [
+        -10015.197699278873,
+        -9992.593376197688
+      ],
+      "quantization_adjusted_indicated_error_hz": 770.4787682294846,
+      "fft_bin_hz": 0.95367431640625,
+      "phase_crosscheck": [
+        {
+          "carrier_hz": -9987.625991573355,
+          "residual_rms_rad": 1.7160834740913034
+        },
+        {
+          "carrier_hz": -9995.346797586328,
+          "residual_rms_rad": 7.4852839735806995
+        },
+        {
+          "carrier_hz": -10005.49602899305,
+          "residual_rms_rad": 5.387239738566313
+        },
+        {
+          "carrier_hz": -10002.008684136226,
+          "residual_rms_rad": 7.857578721207037
+        },
+        {
+          "carrier_hz": -10005.70421935508,
+          "residual_rms_rad": 6.908559549140773
+        },
+        {
+          "carrier_hz": -9994.725760715066,
+          "residual_rms_rad": 0.818588557671291
+        },
+        {
+          "carrier_hz": -9998.443054045878,
+          "residual_rms_rad": 1.2740696150659407
+        },
+        {
+          "carrier_hz": -9998.232530701127,
+          "residual_rms_rad": 1.4295985679730727
+        },
+        {
+          "carrier_hz": -9998.53061548611,
+          "residual_rms_rad": 1.1361632046415866
+        },
+        {
+          "carrier_hz": -9998.052374000948,
+          "residual_rms_rad": 1.3602675764569012
+        },
+        {
+          "carrier_hz": -9997.736282882286,
+          "residual_rms_rad": 1.263041823044418
+        },
+        {
+          "carrier_hz": -10015.955607788757,
+          "residual_rms_rad": 1.3456389861639235
+        },
+        {
+          "carrier_hz": -9996.970331441966,
+          "residual_rms_rad": 1.5045862384945874
+        }
+      ],
+      "window_estimates_hz": [
+        -9989.050989901996,
+        -10008.944281742792,
+        -10009.824703974766,
+        -9992.526283311658,
+        -9992.973569218535,
+        -10013.22445686406,
+        -10014.307929388597,
+        -9994.763122920296,
+        -9995.083630106063,
+        -9994.98241212673,
+        -9996.483762037009,
+        -9996.309721714235,
+        -9996.50253407564,
+        -9996.303616369492,
+        -9999.564667799743,
+        -9997.570404321072,
+        -9996.702125760377,
+        -9997.060337820556,
+        -9998.983578404994,
+        -9997.53465806041,
+        -10015.354717494803,
+        -10015.608896368532,
+        -9997.62617005012,
+        -9996.009557926795
+      ],
+      "directory": "rx1-h3-plus10000",
+      "reference_hz": 482100000,
+      "harmonic_order": 3,
+      "sequence_index": 1,
+      "target_hz": 482110000,
+      "commanded_hz": 482110769.45079106,
+      "nominal_minus_commanded_hz": -2.0907910466194153,
+      "corrected_indicated_error_hz": 3.1187682151794434,
+      "corrected_error_quantization_adjusted_hz": 1.027977168560028,
+      "adc_rail_fraction": 0.0,
+      "peak_above_noise_bin_db": 82.52145160028554,
+      "phase_carrier_min_max_hz": [
+        -10015.955607788757,
+        -9987.625991573355
+      ]
+    },
+    {
+      "receiver_requested_hz": 803511097,
+      "driver_nominal_readback_hz": 803511100.77,
+      "samples": 14680000,
+      "seconds_of_samples": 14.68,
+      "sample_rate_verified": true,
+      "capture_completed_cleanly": true,
+      "sha256": "b74455043cf2cd898a709dc53e5a95ace28f2c85a017fa0e668e56f0abaac943",
+      "zero_read_timeout_messages": 222,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0,
+      "carrier_iq_median_hz": -10002.611550561443,
+      "carrier_iq_p05_p95_hz": [
+        -10034.578447234118,
+        -9991.40216622263
+      ],
+      "quantization_adjusted_indicated_error_hz": 1098.1584494113922,
+      "fft_bin_hz": 0.95367431640625,
+      "phase_crosscheck": [
+        {
+          "carrier_hz": -9986.46185569168,
+          "residual_rms_rad": 2.06280029270325
+        },
+        {
+          "carrier_hz": -9988.7562339373,
+          "residual_rms_rad": 1.1220204578476374
+        },
+        {
+          "carrier_hz": -9995.02650104137,
+          "residual_rms_rad": 2.4169500302480453
+        },
+        {
+          "carrier_hz": -10028.402131128521,
+          "residual_rms_rad": 6.539338725469852
+        },
+        {
+          "carrier_hz": -10000.386352619686,
+          "residual_rms_rad": 7.576594465750386
+        },
+        {
+          "carrier_hz": -10032.161366157836,
+          "residual_rms_rad": 2.3860008863800855
+        },
+        {
+          "carrier_hz": -10001.113839715248,
+          "residual_rms_rad": 2.918000469056237
+        },
+        {
+          "carrier_hz": -10001.58440302433,
+          "residual_rms_rad": 2.6832447442458367
+        },
+        {
+          "carrier_hz": -10002.480817570498,
+          "residual_rms_rad": 0.7886362579855528
+        },
+        {
+          "carrier_hz": -10028.423626201393,
+          "residual_rms_rad": 6.744420396490846
+        },
+        {
+          "carrier_hz": -10014.863982194302,
+          "residual_rms_rad": 11.946509593887809
+        },
+        {
+          "carrier_hz": -10026.221822912568,
+          "residual_rms_rad": 11.53723280097737
+        },
+        {
+          "carrier_hz": -10017.361847669988,
+          "residual_rms_rad": 12.120510246261624
+        }
+      ],
+      "window_estimates_hz": [
+        -9989.108137562056,
+        -9991.382218770217,
+        -9991.5152017863,
+        -9996.968282128102,
+        -10030.804374070722,
+        -10030.90814732993,
+        -9995.849622800015,
+        -9995.130016403273,
+        -10032.817716186633,
+        -10032.612784055294,
+        -9999.74187756551,
+        -9999.579435635009,
+        -10006.02461141604,
+        -9999.29737329774,
+        -10002.73968057998,
+        -10002.483420542907,
+        -10031.919560288079,
+        -10034.060395263834,
+        -10001.710476284847,
+        -10005.825503759668,
+        -10034.66986817005,
+        -10037.210602350417,
+        -10004.002544780145,
+        -10001.609794365126
+      ],
+      "directory": "rx2-h5-plus10000",
+      "reference_hz": 803500000,
+      "harmonic_order": 5,
+      "sequence_index": 2,
+      "target_hz": 803510000,
+      "commanded_hz": 803511096.8107078,
+      "nominal_minus_commanded_hz": 3.95929217338562,
+      "corrected_indicated_error_hz": -2.6115505695343018,
+      "corrected_error_quantization_adjusted_hz": 1.3477416038513184,
+      "adc_rail_fraction": 0.0,
+      "peak_above_noise_bin_db": 66.17886848744986,
+      "phase_carrier_min_max_hz": [
+        -10032.161366157836,
+        -9986.46185569168
+      ]
+    },
+    {
+      "receiver_requested_hz": 1124911424,
+      "driver_nominal_readback_hz": 1124911422.73,
+      "samples": 14770000,
+      "seconds_of_samples": 14.77,
+      "sample_rate_verified": true,
+      "capture_completed_cleanly": true,
+      "sha256": "b48087b7724130b9f4249ad70dd2911056a26c3ca006ddbd67fbc052e63f1b06",
+      "zero_read_timeout_messages": 204,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0,
+      "carrier_iq_median_hz": -10003.379022097448,
+      "carrier_iq_p05_p95_hz": [
+        -10044.581799218333,
+        -9983.824938547617
+      ],
+      "quantization_adjusted_indicated_error_hz": 1419.350977897644,
+      "fft_bin_hz": 0.95367431640625,
+      "phase_crosscheck": [
+        {
+          "carrier_hz": -10012.335122191047,
+          "residual_rms_rad": 2.372268936087058
+        },
+        {
+          "carrier_hz": -9973.086466113484,
+          "residual_rms_rad": 2.1165453398211884
+        },
+        {
+          "carrier_hz": -10024.912706239118,
+          "residual_rms_rad": 1.1483569588085958
+        },
+        {
+          "carrier_hz": -9988.062576302758,
+          "residual_rms_rad": 7.127095538212964
+        },
+        {
+          "carrier_hz": -10029.848152832488,
+          "residual_rms_rad": 5.371466136920118
+        },
+        {
+          "carrier_hz": -10003.033782925026,
+          "residual_rms_rad": 13.269900675943186
+        },
+        {
+          "carrier_hz": -10032.113948632592,
+          "residual_rms_rad": 10.369393390100234
+        },
+        {
+          "carrier_hz": -10007.464633846184,
+          "residual_rms_rad": 18.570803310767324
+        },
+        {
+          "carrier_hz": -10024.128319468457,
+          "residual_rms_rad": 14.949091982119361
+        },
+        {
+          "carrier_hz": -10035.788535954607,
+          "residual_rms_rad": 12.47241523079844
+        },
+        {
+          "carrier_hz": -10006.583652908408,
+          "residual_rms_rad": 12.227181599698046
+        },
+        {
+          "carrier_hz": -10041.648915568207,
+          "residual_rms_rad": 6.374455046519568
+        },
+        {
+          "carrier_hz": -10003.820778638446,
+          "residual_rms_rad": 8.231137411227552
+        }
+      ],
+      "window_estimates_hz": [
+        -9973.941503882408,
+        -10030.260843754979,
+        -10024.28269333148,
+        -9984.182646591566,
+        -9983.761813598685,
+        -9987.748116740957,
+        -10031.50379540748,
+        -9986.755567545188,
+        -9988.406393687008,
+        -10033.52660757082,
+        -10039.15748534142,
+        -9994.69869458885,
+        -9990.598254370154,
+        -10037.386400283896,
+        -10037.175535261631,
+        -9994.231203416944,
+        -9996.984947019955,
+        -10042.256612055353,
+        -10045.28721137892,
+        -10003.07726682024,
+        -10003.680777374655,
+        -10042.379774744972,
+        -10044.970391772455,
+        -9998.516190479742
+      ],
+      "directory": "rx3-h7-plus10000",
+      "reference_hz": 1124900000,
+      "harmonic_order": 7,
+      "sequence_index": 3,
+      "target_hz": 1124910000,
+      "commanded_hz": 1124911424.1706247,
+      "nominal_minus_commanded_hz": -1.440624713897705,
+      "corrected_indicated_error_hz": -3.3790221214294434,
+      "corrected_error_quantization_adjusted_hz": -4.819646835327148,
+      "adc_rail_fraction": 0.0,
+      "peak_above_noise_bin_db": 67.43727201384446,
+      "phase_carrier_min_max_hz": [
+        -10041.648915568207,
+        -9973.086466113484
+      ]
+    }
+  ],
+  "eeprom_written": false,
+  "applied_fit": {
+    "intercept_hz": 278.4004468204509,
+    "slope_ppm": 1.018542574236873,
+    "rms_residual_hz": 6.54144259630494,
+    "max_abs_residual_hz": 16.615967818550075,
+    "residuals_hz": [
+      2.8904798914306298,
+      1.8980258599207218,
+      16.615967818550075,
+      -6.326567723662265,
+      -2.271630388525864,
+      1.6206109045449466,
+      1.8273792641816726,
+      -4.823025503386361,
+      -5.4840052436478,
+      -5.947234879405755
+    ]
+  },
+  "scope": "Corrected RX requests only; production configuration unchanged. Failed directories excluded using completed-capture manifest."
+}

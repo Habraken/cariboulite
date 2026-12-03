@@ -1,0 +1,137 @@
+{
+  "board_uuid": "36b67ac4-b313-4369-99bd-4b3e09caabfa",
+  "channel": "HiF",
+  "direction": "RX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    160700000,
+    1124900000
+  ],
+  "actual_tuner_model": {
+    "offset_hz": -278.4004468204509,
+    "error_ppm": -1.018542574236873,
+    "formula": "actual_hz = offset_hz + requested_hz * (1 + error_ppm * 1e-6)",
+    "application": "command_hz = (target_hz + indicated_intercept_hz) / (1 - indicated_slope_ppm * 1e-6)",
+    "scope": "Provisional RX HiF low converted region; nominal register readback used; source frequency and IQ sample clock uncertainty not independently measured"
+  },
+  "indicated_error_fit": {
+    "intercept_hz": 278.4004468204509,
+    "slope_ppm": 1.018542574236873,
+    "rms_residual_hz": 6.54144259630494,
+    "max_abs_residual_hz": 16.615967818550075,
+    "residuals_hz": [
+      2.8904798914306298,
+      1.8980258599207218,
+      16.615967818550075,
+      -6.326567723662265,
+      -2.271630388525864,
+      1.6206109045449466,
+      1.8273792641816726,
+      -4.823025503386361,
+      -5.4840052436478,
+      -5.947234879405755
+    ]
+  },
+  "validation": [
+    {
+      "capture_directory": "reconstruction2-affine-validation-20261203T202342Z/rx0-h1-plus10000",
+      "reference_hz": 160700000,
+      "corrected_median_error_hz": -1.5943109095096588,
+      "corrected_window_p05_p95_hz": [
+        -8.106676369905472,
+        -0.3560456335544586
+      ],
+      "quantization_adjusted_error_hz": -2.095185101032257,
+      "sha256": "740434e6ca967a063c2d66fbc8469f99c2730b6d3a597c233a9cf87a3507d08f",
+      "adc_rail_fraction": 0.0,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0
+    },
+    {
+      "capture_directory": "reconstruction2-affine-validation-20261203T202342Z/rx1-h3-plus10000",
+      "reference_hz": 482100000,
+      "corrected_median_error_hz": 3.1187682151794434,
+      "corrected_window_p05_p95_hz": [
+        -15.197699308395386,
+        7.4066237807273865
+      ],
+      "quantization_adjusted_error_hz": 1.027977168560028,
+      "sha256": "92ff3fc4c81474db1d7993a56792c7bb850eeb2784960b3cd75a840fd54abeac",
+      "adc_rail_fraction": 0.0,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0
+    },
+    {
+      "capture_directory": "reconstruction2-affine-validation-20261203T202342Z/rx2-h5-plus10000",
+      "reference_hz": 803500000,
+      "corrected_median_error_hz": -2.6115505695343018,
+      "corrected_window_p05_p95_hz": [
+        -34.578447222709656,
+        8.597833752632141
+      ],
+      "quantization_adjusted_error_hz": 1.3477416038513184,
+      "sha256": "b74455043cf2cd898a709dc53e5a95ace28f2c85a017fa0e668e56f0abaac943",
+      "adc_rail_fraction": 0.0,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0
+    },
+    {
+      "capture_directory": "reconstruction2-affine-validation-20261203T202342Z/rx3-h7-plus10000",
+      "reference_hz": 1124900000,
+      "corrected_median_error_hz": -3.3790221214294434,
+      "corrected_window_p05_p95_hz": [
+        -44.581799268722534,
+        16.175061464309692
+      ],
+      "quantization_adjusted_error_hz": -4.819646835327148,
+      "sha256": "b48087b7724130b9f4249ad70dd2911056a26c3ca006ddbd67fbc052e63f1b06",
+      "adc_rail_fraction": 0.0,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0
+    },
+    {
+      "capture_directory": "reconstruction2-affine-validation-repeat-20261203T203343Z/rx4-h1-plus10000",
+      "reference_hz": 160700000,
+      "corrected_median_error_hz": -2.6449093222618103,
+      "corrected_window_p05_p95_hz": [
+        -9.207509845495224,
+        -0.9604339003562927
+      ],
+      "quantization_adjusted_error_hz": -3.1457835137844086,
+      "sha256": "c6b8bb7ea6745a3f41e06b5b1b5e967452da81524498f694c4b5f9ceed80be70",
+      "adc_rail_fraction": 0.0,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0
+    }
+  ],
+  "validation_median_rms_hz": 2.7386885421137976,
+  "validation_max_abs_median_hz": 3.3790221214294434,
+  "fundamental_repeat_median_change_hz": -1.0505984127521515,
+  "status": "Correction direction and magnitude verified at four source frequencies; not an absolute accuracy certification.",
+  "limitations": [
+    "Source GNSS validity not independently logged",
+    "IQ sample clock accuracy not independently calibrated",
+    "Within-capture drift remains, especially at higher harmonics",
+    "No source-step identity control during this sweep",
+    "Final repeat delayed by disk recovery",
+    "No full sample-continuity certification",
+    "Does not validate TX, other boards or conversion regions"
+  ],
+  "production_calibration_installed": false,
+  "eeprom_written": false
+}

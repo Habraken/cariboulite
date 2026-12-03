@@ -4,6 +4,54 @@ Recorded 2026-09-16 from Jan's backlog. This is a proposed implementation
 order, not a claim that the features below are complete. Original item numbers
 are retained for tracking. Update this document as work is verified.
 
+## Frequency calibration to-do — 2026-11-29
+
+Update, **3 December 2026**: GPSDO harmonic sweeps and corrected validation
+now support per-board offset-plus-ppm models for the original board and
+reconstructed #2 over 160.7–1124.9 MHz in the low converted HiF RX region.
+Corrected capture medians have 3.623 Hz and 2.739 Hz RMS error respectively;
+within-capture movement remains larger. Coefficients, raw hashes, metadata,
+logs and reproduction scripts are in the
+[affine calibration baseline](docs/baselines/20261203-hif-affine-calibration/README.md).
+Production correction, UUID-associated persistence, TX, other conversion
+regions and temperature/restart validation remain pending. The checklist below
+retains the original backlog and relative-link starting point.
+
+Planned for the next session, **30 November 2026**. Start with manual RX
+correction and guided carrier alignment; develop absolute per-board calibration
+after a trusted frequency reference is available. These are pending tasks, not
+implemented commands or completed calibration.
+
+- [ ] Add a separate, visible manual RX frequency correction in Hz. Keep the
+  displayed operating frequency and CW listening pitch independent of the
+  correction, and expose the effective tuning in controller/monitor status.
+- [ ] Add guided carrier alignment: measure a steady carrier in IQ before the
+  narrow CW filter, report signal strength and estimate stability, and propose
+  a correction for operator acceptance. Handle weak signals, competing peaks
+  and drift without silently selecting an unreliable estimate.
+- [ ] Validate manual and guided correction on the nominal 90 dB HiF link,
+  including both directions, CW pitch/level, tuning and mode changes, and
+  rejection of unreliable measurements. Preserve the working listening gain.
+- [ ] Measure offsets at several RF frequencies and repeat after warm-up to
+  determine whether a single ppm correction adequately models each board.
+- [ ] With a trusted frequency reference, determine each board's absolute
+  frequency error and implement consistent RX/TX tuning correction. Do not
+  assign the current relative error to one board or split it equally without
+  independent measurements.
+- [ ] Save board calibration against the CaribouLite UUID, with provenance,
+  measurement conditions and validity information, so it follows the board
+  when moved between Pis. Keep relative link alignment distinct from absolute
+  board calibration.
+
+Working starting point confirmed by Jan: reconstructed board #2 on pi0b-trixie
+transmits at 430.100000 MHz; the original board on pi0a-trixie receives at
+430.100812 MHz. The +812 Hz relative correction restored clear CW at the
+correct pitch with a 500 Hz filter, 600 Hz listening pitch and the `matched`
+gain profile. It is approximately 1.89 ppm at this RF frequency, not an absolute
+calibration or evidence that this correction applies across all frequencies
+and temperatures. See the earlier same-board-pair
+[CW receive measurements](docs/baselines/20261128-cw-receive/README.md).
+
 ## Progress review — 2026-11-16
 
 This update preserves milestones A–I, the documentation backlog and their exit

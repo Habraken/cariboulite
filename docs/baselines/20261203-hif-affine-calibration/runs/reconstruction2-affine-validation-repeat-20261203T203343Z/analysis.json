@@ -1,0 +1,144 @@
+{
+  "board_uuid": "36b67ac4-b313-4369-99bd-4b3e09caabfa",
+  "reference_hz": 160700000.0,
+  "actual_sample_rate_hz": 1000000,
+  "captures": [
+    {
+      "receiver_requested_hz": 160710442,
+      "driver_nominal_readback_hz": 160710441.59,
+      "samples": 14970000,
+      "seconds_of_samples": 14.97,
+      "sample_rate_verified": true,
+      "capture_completed_cleanly": true,
+      "sha256": "c6b8bb7ea6745a3f41e06b5b1b5e967452da81524498f694c4b5f9ceed80be70",
+      "zero_read_timeout_messages": 217,
+      "fifo_drop_counts": [
+        0
+      ],
+      "failed_reads": 0,
+      "synchronization_errors": 0,
+      "carrier_iq_median_hz": -10002.644909311144,
+      "carrier_iq_p05_p95_hz": [
+        -10009.20750983266,
+        -10000.960433910857
+      ],
+      "quantization_adjusted_indicated_error_hz": 438.94509068131447,
+      "fft_bin_hz": 0.95367431640625,
+      "phase_crosscheck": [
+        {
+          "carrier_hz": -10004.309608866708,
+          "residual_rms_rad": 2.099500937612828
+        },
+        {
+          "carrier_hz": -10002.263545390788,
+          "residual_rms_rad": 1.9391308071085265
+        },
+        {
+          "carrier_hz": -10001.055516824195,
+          "residual_rms_rad": 0.37383775971767724
+        },
+        {
+          "carrier_hz": -10001.21645159038,
+          "residual_rms_rad": 0.42836459691663614
+        },
+        {
+          "carrier_hz": -10008.128805413848,
+          "residual_rms_rad": 0.7838556711815493
+        },
+        {
+          "carrier_hz": -10002.523910442527,
+          "residual_rms_rad": 0.7626320480140829
+        },
+        {
+          "carrier_hz": -10002.481723604937,
+          "residual_rms_rad": 0.42174086360354696
+        },
+        {
+          "carrier_hz": -10002.623323564965,
+          "residual_rms_rad": 0.23027720602912086
+        },
+        {
+          "carrier_hz": -10009.27737688665,
+          "residual_rms_rad": 0.11744891293134405
+        },
+        {
+          "carrier_hz": -10002.243531352466,
+          "residual_rms_rad": 0.25113067429014246
+        },
+        {
+          "carrier_hz": -10008.713035203438,
+          "residual_rms_rad": 0.19334556666062386
+        },
+        {
+          "carrier_hz": -10002.673602619416,
+          "residual_rms_rad": 0.4234007196076661
+        },
+        {
+          "carrier_hz": -10008.641176356326,
+          "residual_rms_rad": 0.4115795645201445
+        }
+      ],
+      "window_estimates_hz": [
+        -10001.020135035506,
+        -10000.064290541108,
+        -10001.276156092179,
+        -10001.05237866228,
+        -10001.361915256246,
+        -10000.949898418272,
+        -10008.521509476705,
+        -10008.075986049254,
+        -10002.468754085596,
+        -10002.173065640498,
+        -10002.620969549986,
+        -10002.676716874936,
+        -10002.668849072303,
+        -10002.805762164528,
+        -10009.285065186792,
+        -10009.30749661196,
+        -10002.470771546825,
+        -10002.293550953036,
+        -10008.625252150581,
+        -10008.768029492581,
+        -10002.54822589294,
+        -10002.819805420586,
+        -10008.65561164124,
+        -10008.764386297087
+      ],
+      "directory": "rx4-h1-plus10000",
+      "reference_hz": 160700000,
+      "harmonic_order": 1,
+      "sequence_index": 4,
+      "target_hz": 160710000,
+      "commanded_hz": 160710442.09087422,
+      "nominal_minus_commanded_hz": -0.5008742213249207,
+      "corrected_indicated_error_hz": -2.6449093222618103,
+      "corrected_error_quantization_adjusted_hz": -3.1457835137844086,
+      "adc_rail_fraction": 0.0,
+      "peak_above_noise_bin_db": 80.89635113360032,
+      "phase_carrier_min_max_hz": [
+        -10009.27737688665,
+        -10001.055516824195
+      ]
+    }
+  ],
+  "eeprom_written": false,
+  "applied_fit": {
+    "intercept_hz": 278.4004468204509,
+    "slope_ppm": 1.018542574236873,
+    "rms_residual_hz": 6.54144259630494,
+    "max_abs_residual_hz": 16.615967818550075,
+    "residuals_hz": [
+      2.8904798914306298,
+      1.8980258599207218,
+      16.615967818550075,
+      -6.326567723662265,
+      -2.271630388525864,
+      1.6206109045449466,
+      1.8273792641816726,
+      -4.823025503386361,
+      -5.4840052436478,
+      -5.947234879405755
+    ]
+  },
+  "scope": "Corrected RX requests only; production configuration unchanged. Failed directories excluded using completed-capture manifest."
+}

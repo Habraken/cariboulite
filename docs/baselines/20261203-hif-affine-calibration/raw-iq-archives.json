@@ -1,0 +1,293 @@
+{
+  "raw_iq_in_git": false,
+  "captures": [
+    {
+      "run": "original-affine-validation-20261203T211514Z",
+      "capture": "rx0-h1-plus10000",
+      "bytes": 59600000,
+      "sha256": "6ad1bc7f74e4a9d8c8b88079be2811d00c7ae994dd61c6bae2717792a54b65bd",
+      "local_archive_path": "build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-affine-validation-20261203T211514Z",
+      "capture": "rx1-h3-plus10000",
+      "bytes": 58560000,
+      "sha256": "6a7a72e3d05b747d4e567808af9f5b79e880bb1730350e0d4e86e5fcc7dea7d1",
+      "local_archive_path": "build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-affine-validation-20261203T211514Z",
+      "capture": "rx2-h5-plus10000",
+      "bytes": 59880000,
+      "sha256": "6dcf38d88c6efbc42d7bef255ff819db34d38597c5b8515e76146f965a816b08",
+      "local_archive_path": "build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-affine-validation-20261203T211514Z",
+      "capture": "rx3-h7-plus10000",
+      "bytes": 59880000,
+      "sha256": "c3b9d1e51777a0c875e1c90dc683ff54e4009d7fab3900a8bcdf20762a34f19d",
+      "local_archive_path": "build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-affine-validation-20261203T211514Z",
+      "capture": "rx4-h1-plus10000",
+      "bytes": 59840000,
+      "sha256": "cca10cd23b2292d72afa477dd368a5964e35bc93b561c2167646b199e96b3497",
+      "local_archive_path": "build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-affine-validation-20261203T211514Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx0-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "dc7eec5285534f3d0ad7e95af158924ea6dff99ae14bc5655b10de21f9a83410",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx0-h1-plus20000",
+      "bytes": 59880000,
+      "sha256": "83b7a8afabeb270aa81e4c8da738d4fd08f4dd15d886f9fba088e702b99f8c02",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx0-h1-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx0-h1-plus20000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx1-h3-plus10000",
+      "bytes": 59880000,
+      "sha256": "8f5ba4fb543d77d31f450e767a9a9d53e70dc3d140a029d07b8af8e5c4c1dec0",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx1-h3-plus20000",
+      "bytes": 59880000,
+      "sha256": "360be4c343099882c0defd55777bf257ba0aeca472f5801e6e7747ffcfc9d076",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx1-h3-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx1-h3-plus20000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx2-h5-plus10000",
+      "bytes": 58840000,
+      "sha256": "bdead9f94b7ca111be951190fb07a5e1e6d1a955a1132e204d3c348c405cc7c9",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx2-h5-plus20000",
+      "bytes": 59880000,
+      "sha256": "9ffe9ec371a80d862e939ab1ca4ffe848cc3e0eae44e88b276f317aca90bd32b",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx2-h5-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx2-h5-plus20000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx3-h7-plus10000",
+      "bytes": 59880000,
+      "sha256": "55c8d15874f4469f3b20502be65fbf4f774746e07986c6012cd0b5c5df8c7cd8",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx3-h7-plus20000",
+      "bytes": 59880000,
+      "sha256": "c4aaacd72487e0688e70a2873d1e1570d17dd1d03d40ee16017394b49a5710c0",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx3-h7-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx3-h7-plus20000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx4-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "cdeaeea112f6e51f30c8ef72b29bcc465e7416d01153e149220e1fe6107358ee",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "original-harmonic-sweep-20261203T204525Z",
+      "capture": "rx4-h1-plus20000",
+      "bytes": 59880000,
+      "sha256": "25f7e2ef31937449ee40464507c8b9a21fb833e0d9cfe1a747c9846ccc01aed3",
+      "local_archive_path": "build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx4-h1-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/original-harmonic-sweep-20261203T204525Z/rx4-h1-plus20000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-160.7mhz-20261203T194639Z",
+      "capture": "rx160700000.0",
+      "bytes": 59880000,
+      "sha256": "c6652bd95f196f2d96ec77189ada87b00a682533520323a8939b58913c3aa153",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-160.7mhz-20261203T194639Z/rx160700000.0/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-160.7mhz-20261203T194639Z/rx160700000.0/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-160.7mhz-20261203T194639Z",
+      "capture": "rx160710000.0",
+      "bytes": 59880000,
+      "sha256": "d90f95e63c2570956f3b3327409b7ce4b67b54214924f0a08a5009ed87d134aa",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-160.7mhz-20261203T194639Z/rx160710000.0/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-160.7mhz-20261203T194639Z/rx160710000.0/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-affine-validation-20261203T202342Z",
+      "capture": "rx0-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "740434e6ca967a063c2d66fbc8469f99c2730b6d3a597c233a9cf87a3507d08f",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-affine-validation-20261203T202342Z",
+      "capture": "rx1-h3-plus10000",
+      "bytes": 59880000,
+      "sha256": "92ff3fc4c81474db1d7993a56792c7bb850eeb2784960b3cd75a840fd54abeac",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-affine-validation-20261203T202342Z",
+      "capture": "rx2-h5-plus10000",
+      "bytes": 58720000,
+      "sha256": "b74455043cf2cd898a709dc53e5a95ace28f2c85a017fa0e668e56f0abaac943",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-affine-validation-20261203T202342Z",
+      "capture": "rx3-h7-plus10000",
+      "bytes": 59080000,
+      "sha256": "b48087b7724130b9f4249ad70dd2911056a26c3ca006ddbd67fbc052e63f1b06",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-affine-validation-20261203T202342Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-affine-validation-repeat-20261203T203343Z",
+      "capture": "rx4-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "c6b8bb7ea6745a3f41e06b5b1b5e967452da81524498f694c4b5f9ceed80be70",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-affine-validation-repeat-20261203T203343Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-affine-validation-repeat-20261203T203343Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_retained": true
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx0-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "04d603b4702426803444ac66ab6f528afcb322976acc1c2c0ab7b7deef1c9000",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx0-h1-plus10000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx0-h1-plus20000",
+      "bytes": 59880000,
+      "sha256": "836eddf7ff4796e80971f7f0b302f61b803c94b367edc95f9258442ca206e362",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx0-h1-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx0-h1-plus20000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx1-h3-plus10000",
+      "bytes": 59880000,
+      "sha256": "64951c2e03a47cd06b931402cfcdc18475c96634169badb8458f888228193b6e",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx1-h3-plus10000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx1-h3-plus20000",
+      "bytes": 59880000,
+      "sha256": "c105c841df03bc685bc7fc75f4af9167b0fbc28615bd60552edfe772f2756cc9",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx1-h3-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx1-h3-plus20000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx2-h5-plus10000",
+      "bytes": 59880000,
+      "sha256": "0fe3c4140e9b211b8f103e1d4796b0f9ed298665902d49b5efb5618be4ce3761",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx2-h5-plus10000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx2-h5-plus20000",
+      "bytes": 59880000,
+      "sha256": "9636bdaa1aa3853d05b5ba9d97462d2f1deaea2261e764bbf000ea184c5c70cc",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx2-h5-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx2-h5-plus20000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx3-h7-plus10000",
+      "bytes": 59880000,
+      "sha256": "2cd8353ccce9074cca1197cce5838e2e4cf188ec8188c6a6990ceb86a9feeec3",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx3-h7-plus10000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx3-h7-plus20000",
+      "bytes": 58320000,
+      "sha256": "6fd3465433452e206b6b2d7bc4c6088b4683d46f568d9ea65b0b45eddd5713a0",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx3-h7-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx3-h7-plus20000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx4-h1-plus10000",
+      "bytes": 59880000,
+      "sha256": "253f8d0347060a245f2fba0d1c380edbf583d1db1d9a53e8d4fde1e91d8658cd",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx4-h1-plus10000/rx_iq.cs16",
+      "remote_retained": false
+    },
+    {
+      "run": "reconstruction2-harmonic-sweep-20261203T195153Z",
+      "capture": "rx4-h1-plus20000",
+      "bytes": 58840000,
+      "sha256": "ce7a1893c04b96b809734996602d538b7e9cb772625d434294ac81446e61c06b",
+      "local_archive_path": "build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx4-h1-plus20000/rx_iq.cs16",
+      "remote_original_path": "/home/pi/src/cariboulite/build/frequency-calibration-20261203/reconstruction2-harmonic-sweep-20261203T195153Z/rx4-h1-plus20000/rx_iq.cs16",
+      "remote_retained": false
+    }
+  ]
+}
