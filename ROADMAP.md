@@ -42,6 +42,16 @@ implemented commands or completed calibration.
   measurement conditions and validity information, so it follows the board
   when moved between Pis. Keep relative link alignment distinct from absolute
   board calibration.
+- [ ] Implement EEPROM storage and loading of the measured per-board affine
+  calibration results (fixed offset in Hz and proportional error in ppm).
+  Define a versioned record with integrity checking, board UUID, channel,
+  RX/TX direction, conversion region, measured frequency range and provenance.
+  Seed the records from the 3 December calibration baseline; retain its HiF RX
+  scope rather than applying these coefficients to unvalidated paths. Preserve
+  existing HAT identity and unrelated EEPROM data, provide backup and readback
+  verification for writes, and handle absent, corrupt or incompatible records
+  with explicit calibration status and an uncorrected default. Verify that
+  calibration follows each board when moved between Pis.
 
 Working starting point confirmed by Jan: reconstructed board #2 on pi0b-trixie
 transmits at 430.100000 MHz; the original board on pi0a-trixie receives at
