@@ -189,6 +189,8 @@ typedef struct
     double                              actual_rf_frequency;
     double                              requested_rf_frequency;
     double                              rf_frequency_error;
+    bool                                rx_frequency_calibration_applied;
+    bool                                tx_frequency_calibration_applied;
 
     // SMI STREAMS
     int                                 smi_channel_id;
@@ -505,6 +507,8 @@ bool cariboulite_radio_wait_mixer_lock(cariboulite_radio_state_st* radio, int re
  * Setting the current frequency of the modem. The resulting frequency
  * may be slightly different according to the internal PLL granularity
  * and the resulting frequency is written back to the given pointer.
+ * For an eligible EEPROM-calibrated HiF RX target, this is the model-estimated
+ * physical RF centre after tuner quantization. LO/IF readback remains nominal.
  * The user may set the "break before make" to stich off the activation
  * bit (reset Rx or Tx) and change the frequency in a cold state
  *

@@ -322,9 +322,10 @@ void start_mmap(int access){
 			exit(1);
        		}
 	
-		/* Reset peripheral base register pointers back to 0 */
-		// Note: Disable this for SocketCan operation
-        	*base_pointer[i] = 0; 
+        /* Mapping is not a peripheral reset. In particular /dev/gpiomem maps
+         * GPIO regardless of the requested offset: writing here clears GPFSEL0
+         * and disconnects kernel-owned EEPROM/I2C pins GPIO0/1 on every init.
+         * Let each peripheral's explicit setup configure only its own pins. */
 	}
 
     	/* Close fd after memory-mapped operation */

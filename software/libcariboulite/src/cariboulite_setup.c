@@ -559,6 +559,8 @@ int cariboulite_init_system_production(sys_st *sys)
 		return 0;
 	}
 
+    memset(&sys->frequency_calibrations, 0, sizeof(sys->frequency_calibrations));
+
     if (cariboulite_claim_device(sys) < 0)
         return -cariboulite_submodules_init_failed;
 
@@ -624,6 +626,8 @@ int cariboulite_init_driver_minimal(sys_st *sys, hat_board_info_st *info, bool p
 		ZF_LOGE("System is already initialized! returning");
 		return 0;
 	}
+
+    memset(&sys->frequency_calibrations, 0, sizeof(sys->frequency_calibrations));
 
     if (cariboulite_claim_device(sys) < 0)
         return -cariboulite_submodules_init_failed;
@@ -701,6 +705,15 @@ int cariboulite_init_driver_minimal(sys_st *sys, hat_board_info_st *info, bool p
 		return cariboulite_ok;
 	}
 	
+    int calibration_status = frequency_calibrations_load(
+        sys->board_info.product_uuid, &sys->frequency_calibrations);
+    if (sys->frequency_calibrations.rx.valid)
+        ZF_LOGI("Loaded EEPROM HiF RX frequency calibration for %s", sys->board_info.product_uuid);
+    if (sys->frequency_calibrations.tx.valid)
+        ZF_LOGI("Loaded EEPROM HiF TX frequency calibration for %s", sys->board_info.product_uuid);
+    if (calibration_status != 1)
+        ZF_LOGI("No usable EEPROM frequency calibration; using nominal tuning");
+
     ZF_LOGD("Detected Board Information:");
     cariboulite_print_board_info(sys, true);
     

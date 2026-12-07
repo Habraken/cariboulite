@@ -835,12 +835,37 @@ cariboulite_ext_ref_freq_en cariboulite_radio_find_best_ref_freq(double f)
 #define FREQ_IN_ISM_S1G_RANGE(f)  (((f)>=CARIBOULITE_S1G_MIN1&&(f)<=CARIBOULITE_S1G_MAX1)||((f)>=CARIBOULITE_S1G_MIN2&&(f)<=CARIBOULITE_S1G_MAX2))
 #define FREQ_IN_ISM_24G_RANGE(f)  ((f)>=CARIBOULITE_2G4_MIN&&(f)<=CARIBOULITE_2G4_MAX)
 
+static const frequency_calibration_st *radio_frequency_calibration(
+    const cariboulite_radio_state_st *radio, cariboulite_channel_dir_en dir,
+    double target, double *command)
+{
+    *command = target;
+    if (radio->type != cariboulite_channel_hif ||
+        radio->sys->board_info.numeric_product_id != system_type_cariboulite_full)
+        return NULL;
+
+    const frequency_calibration_st *record;
+    if (dir == cariboulite_channel_dir_rx)
+        record = &radio->sys->frequency_calibrations.rx;
+    else if (dir == cariboulite_channel_dir_tx && !radio->lo_output)
+        record = &radio->sys->frequency_calibrations.tx;
+    else
+        return NULL;
+
+    uint32_t reference_hz = (uint32_t)cariboulite_radio_find_best_ref_freq(target) * 1000000U;
+    return frequency_calibration_command(record, target, CARIBOULITE_2G4_MAX,
+                                         reference_hz, command) ? record : NULL;
+}
+
 //=========================================================================
 int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio, 
 									bool break_before_make,
 									double *freq)
 {
-    double f_rf = *freq;
+    double target_rf = *freq;
+    double f_rf;
+    const frequency_calibration_st *calibration = radio_frequency_calibration(
+        radio, radio->channel_direction, target_rf, &f_rf);
     double modem_act_freq = 0.0;
     double lo_act_freq = 0.0;
     double act_freq = 0.0;
@@ -1040,11 +1065,16 @@ int cariboulite_radio_set_frequency(cariboulite_radio_state_st* radio,
         // Update the actual frequencies
         radio->lo_frequency = lo_act_freq;
         radio->if_frequency = modem_act_freq;
+        if (calibration)
+            act_freq = frequency_calibration_actual(calibration, act_freq);
         radio->actual_rf_frequency = act_freq;
-        radio->requested_rf_frequency = f_rf;
+        radio->requested_rf_frequency = target_rf;
         radio->rf_frequency_error = radio->actual_rf_frequency - radio->requested_rf_frequency;
         if (freq) *freq = act_freq;
     }
+
+    radio->rx_frequency_calibration_applied = calibration && radio->channel_direction == cariboulite_channel_dir_rx;
+    radio->tx_frequency_calibration_applied = calibration && radio->channel_direction == cariboulite_channel_dir_tx;
 
     ZF_LOGD("Frequency setting CH: %d, Wanted: %.2f Hz, Set: %.2f Hz (MOD: %.2f, MIX: %.2f)", 
                     radio->type, f_rf, act_freq, modem_act_freq, lo_act_freq);
@@ -1085,6 +1115,19 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
         return ret;
     }
     
+    /* Retune when activation needs a different correction from the last tune.
+       Keep the nested set_frequency activation inactive to avoid recursion. */
+    double command;
+    bool needs_calibration = radio_frequency_calibration(radio, dir, radio->requested_rf_frequency, &command) != NULL;
+    if (radio->rx_frequency_calibration_applied != (needs_calibration && dir == cariboulite_channel_dir_rx) ||
+        radio->tx_frequency_calibration_applied != (needs_calibration && dir == cariboulite_channel_dir_tx))
+    {
+        double target = radio->requested_rf_frequency;
+        radio->active = false;
+        if (cariboulite_radio_set_frequency(radio, true, &target) < 0) return -1;
+        radio->active = activate;
+    }
+
     // ACTIVATION STEPS
     if (radio->state != cariboulite_radio_state_cmd_tx_prep)
     {   

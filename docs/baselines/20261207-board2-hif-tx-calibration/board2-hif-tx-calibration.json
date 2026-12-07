@@ -1,0 +1,144 @@
+{
+  "board_uuid": "36b67ac4-b313-4369-99bd-4b3e09caabfa",
+  "board_label": "Reproduction #2",
+  "measured_date": "2026-12-07",
+  "channel": "HiF",
+  "direction": "TX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    30100000,
+    1900000000
+  ],
+  "actual_tuner_model": {
+    "offset_hz": 0.0,
+    "error_ppm": -1.1005241645771606,
+    "formula": "actual_hz = offset_hz + nominal_hz * (1 + error_ppm * 1e-6)",
+    "application": "nominal_command_hz = (target_hz - offset_hz) / (1 + error_ppm * 1e-6)",
+    "nominal_hz_meaning": "Register-derived frequency before calibration"
+  },
+  "fit": {
+    "method": "Least squares, with one median per requested frequency and error relative to the register-derived frequency",
+    "selected_model": "ppm_only",
+    "distinct_frequencies": 11,
+    "captures": 12,
+    "ppm_only": {
+      "offset_hz": 0.0,
+      "error_ppm": -1.1005241645771606,
+      "rms_residual_hz": 3.0463779114760294,
+      "max_abs_residual_hz": 6.615393250933721
+    },
+    "affine_comparison": {
+      "offset_hz": 0.44472581703829017,
+      "error_ppm": -1.100890452275374,
+      "rms_residual_hz": 3.030487988851224,
+      "max_abs_residual_hz": 6.720098981215642
+    }
+  },
+  "validation": {
+    "model": "ppm_only",
+    "uncorrected_rms_hz": 1089.1451241937573,
+    "corrected_rms_hz": 4.442717824398717,
+    "results": [
+      {
+        "target_hz": 145500000,
+        "corrected_command_hz": 145500160,
+        "command_adjustment_hz": 160,
+        "uncorrected_error_hz": -159.1415276825428,
+        "corrected_error_hz": 4.390093922615051,
+        "corrected_window_min_error_hz": 0.09935283660888672,
+        "corrected_window_max_error_hz": 5.5503509640693665
+      },
+      {
+        "target_hz": 433500000,
+        "corrected_command_hz": 433500477,
+        "command_adjustment_hz": 477,
+        "uncorrected_error_hz": -475.6217173933983,
+        "corrected_error_hz": 3.5823153853416443,
+        "corrected_window_min_error_hz": 1.7230632305145264,
+        "corrected_window_max_error_hz": 15.843076467514038
+      },
+      {
+        "target_hz": 915000000,
+        "corrected_command_hz": 915001007,
+        "command_adjustment_hz": 1007,
+        "uncorrected_error_hz": -1002.5300072431564,
+        "corrected_error_hz": 3.3495033979415894,
+        "corrected_window_min_error_hz": 1.4623500108718872,
+        "corrected_window_max_error_hz": 30.2789443731308
+      },
+      {
+        "target_hz": 1700000000,
+        "corrected_command_hz": 1700001871,
+        "command_adjustment_hz": 1871,
+        "uncorrected_error_hz": -1867.7098133563995,
+        "corrected_error_hz": 5.968742370605469,
+        "corrected_window_min_error_hz": -1.687915325164795,
+        "corrected_window_max_error_hz": 59.122435569763184
+      }
+    ]
+  },
+  "setup": {
+    "tx_host": "pi0b-trixie",
+    "modem_if_hz": 2495000000,
+    "mixer_reference_hz": 32000000,
+    "tx_mode": "NBFM, muted microphone, CTCSS and DCS off",
+    "tx_sample_rate_hz": 1000000,
+    "tx_power_dbm_requested": -12,
+    "tx_power_dbm_indicated": -11,
+    "tx_backend_sha256": "4664d471a9b8fc2a6e748c061c78d616ceeb59995c32476b6740424ede0f92f8",
+    "tx_checkout_library_sha256": "d82c523cb08db6d3a9c199c8750500dd2f31c6ee66da21c1931ef838560ed6b6",
+    "link_attenuation_db_nominal": 80,
+    "receiver": "SDRplay RSP2pro, antenna A",
+    "receiver_host": "pi5a-bookworm",
+    "receiver_capture_driver": "SDRplay via SoapySDR",
+    "receiver_software_ppm": 0,
+    "receiver_sample_rate_hz": 2000000,
+    "receiver_external_reference": "24 MHz, QRP Labs VFO/SigGen with GPS correction, operator verified",
+    "capture_duration_s": 6,
+    "fft_bins": 1048576
+  },
+  "status": "Validated through temporary TX frequency commands at four additional frequencies during the bench session.",
+  "limitations": [
+    "Calibration covers the measured low converted HiF TX range and the recorded IF and reference configuration.",
+    "The RX calibration is independent. Mixer bypass and high conversion need their own TX coefficients.",
+    "The worst corrected FFT window at 1.7 GHz was +59.1 Hz. The validation summary describes capture medians.",
+    "Absolute uncertainty and temperature or restart repeatability were not established."
+  ],
+  "related_rx_calibration": "../20261203-hif-affine-calibration/board2-hif-rx-affine-calibration.json",
+  "evidence": {
+    "pilot": "pilot.jsonl",
+    "sweep": "sweep.jsonl",
+    "sweep_summary": "measurements.csv",
+    "validation": "validation.jsonl"
+  },
+  "production_calibration_installed": true,
+  "eeprom_written": true,
+  "deployment": {
+    "date": "2026-12-07",
+    "host": "pi0b-trixie",
+    "eeprom_sha256_before": "2f0b56c46a996782224457e8ecb90796f517dc13aa44735e4b1db7cc2a8a5776",
+    "eeprom_sha256_after": "c91be70dfffd2dda0c9ef247bf11b9c58853369f0d67ae205337156b54ff3eb2",
+    "backup_directory_on_pi": "/home/pi/src/cariboulite/build/tx-calibration-20261207.73mM1J/activation-backup",
+    "verified_readbacks": 2,
+    "existing_rx_atom_preserved": true,
+    "sdk_verified_directions": [
+      "RX",
+      "TX"
+    ],
+    "unprivileged_sdk_verification": true,
+    "rf_validation_after_activation_performed": true,
+    "conducted_cw_check": {
+      "date": "2026-12-07",
+      "nominal_tx_hz": 430100000,
+      "mode": "native CW",
+      "link_attenuation_db_nominal": 80,
+      "receiver": "RSP2pro with 24 MHz external reference",
+      "receiver_software_ppm_before": -0.755,
+      "displayed_carrier_hz_before_approximate": 430099690,
+      "receiver_software_ppm_after": 0,
+      "displayed_carrier_hz_after_approximate": 430100020,
+      "receiver_cw_passband_hz": 100,
+      "method": "SDRconnect spectrum and waterfall inspection at key-down. One frequency, approximate visual reading."
+    }
+  }
+}

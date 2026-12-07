@@ -1,0 +1,78 @@
+{
+  "formula": "indicated_error_hz = offset_hz + requested_frequency_hz * error_ppm * 1e-6",
+  "fit_method": "Unweighted least squares; seven new readings only",
+  "fitted_frequency_range_hz": [
+    50000000.0,
+    500000000.0
+  ],
+  "affine": {
+    "offset_hz": 7.45270270270268,
+    "error_ppm": -1.117072072072072,
+    "rms_residual_hz": 3.4948482032792154,
+    "max_abs_residual_hz": 7.891891891891902,
+    "residuals_hz": [
+      2.400900900900915,
+      1.25450450450451,
+      -7.891891891891902,
+      0.9617117117117004,
+      3.8153153153152743,
+      -0.6238738738739471,
+      0.08333333333325754
+    ],
+    "earlier_observation_predicted_error_hz": -472.99999549549545,
+    "earlier_observation_minus_prediction_hz": 24.999995495495455,
+    "repeat_comparisons": [
+      {
+        "requested_frequency_hz": 430100000,
+        "reported_error_hz": -485,
+        "predicted_error_hz": -472.99999549549545,
+        "reading_minus_prediction_hz": -12.000004504504545,
+        "change_from_earlier_observation_hz": -37
+      }
+    ]
+  },
+  "ppm_only": {
+    "offset_hz": 0,
+    "error_ppm": -1.0946118721461187,
+    "rms_residual_hz": 5.319841872395541,
+    "max_abs_residual_hz": 8.730593607305934,
+    "residuals_hz": [
+      8.730593607305934,
+      6.4611872146118685,
+      -3.8082191780821972,
+      3.922374429223737,
+      5.652968036529671,
+      -2.155251141552526,
+      -3.6940639269406574
+    ],
+    "earlier_observation_predicted_error_hz": -470.79256621004566,
+    "earlier_observation_minus_prediction_hz": 22.792566210045663,
+    "repeat_comparisons": [
+      {
+        "requested_frequency_hz": 430100000,
+        "reported_error_hz": -485,
+        "predicted_error_hz": -470.79256621004566,
+        "reading_minus_prediction_hz": -14.207433789954337,
+        "change_from_earlier_observation_hz": -37
+      }
+    ]
+  },
+  "status": "Provisional; no independent post-correction validation or absolute uncertainty estimate",
+  "limitations": [
+    "Warm-up state, measurement times, acquisition order and receiver resolution were not reported.",
+    "No raw IQ, register-derived tuner centre or simultaneous reference check supplied.",
+    "Reported errors include any residual receiver error and tuner quantization.",
+    "Fit residuals describe agreement with these readings, not certified absolute accuracy."
+  ],
+  "reported_slow_drift": {
+    "requested_frequency_hz": 430100000,
+    "reported_half_span_hz": 10,
+    "implied_peak_to_peak_span_hz": 20,
+    "relative_half_span_ppm": 0.023250406882120437,
+    "observation": "User reports some slow drift of approximately +/-10 Hz during the 430.1 MHz follow-up.",
+    "duration_seconds": null,
+    "attribution": "Not isolated between transmitter and receiver.",
+    "interpretation": "Descriptive observed movement, not an absolute uncertainty bound or a cause attribution."
+  },
+  "eeprom_changed": false
+}

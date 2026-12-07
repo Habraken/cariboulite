@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "board_label": "Reproduction #2",
+  "board_uuid": "36b67ac4-b313-4369-99bd-4b3e09caabfa",
+  "direction": "TX",
+  "channel": "HiF, inferred from the preceding conversation",
+  "measurement_type": "User-reported clean-carrier frequency errors",
+  "receiver": "RSP2pro, previously calibrated against the same GPSDO used for the RX measurements",
+  "receiver_calibration_context": {
+    "last_recorded_server_correction_ppm": -0.885,
+    "last_recorded_check": "150 MHz indicated approximately 3 Hz high on 29 November 2026",
+    "current_setting_independently_rechecked": false
+  },
+  "error_definition": "indicated_carrier_hz minus requested_frequency_hz",
+  "measurements": [
+    {
+      "requested_frequency_hz": 50000000,
+      "reported_error_hz": -46,
+      "implied_indicated_carrier_hz": 49999954
+    },
+    {
+      "requested_frequency_hz": 100000000,
+      "reported_error_hz": -103,
+      "implied_indicated_carrier_hz": 99999897
+    },
+    {
+      "requested_frequency_hz": 150000000,
+      "reported_error_hz": -168,
+      "implied_indicated_carrier_hz": 149999832
+    },
+    {
+      "requested_frequency_hz": 200000000,
+      "reported_error_hz": -215,
+      "implied_indicated_carrier_hz": 199999785
+    },
+    {
+      "requested_frequency_hz": 250000000,
+      "reported_error_hz": -268,
+      "implied_indicated_carrier_hz": 249999732
+    },
+    {
+      "requested_frequency_hz": 400000000,
+      "reported_error_hz": -440,
+      "implied_indicated_carrier_hz": 399999560
+    },
+    {
+      "requested_frequency_hz": 500000000,
+      "reported_error_hz": -551,
+      "implied_indicated_carrier_hz": 499999449
+    }
+  ],
+  "earlier_observation": {
+    "requested_frequency_hz": 430100000,
+    "indicated_carrier_hz": 430099552,
+    "reported_error_hz": -448,
+    "note": "Earlier conversation observation, held out from fitting the seven-point series"
+  },
+  "limitations": [
+    "Warm-up state, measurement times, acquisition order and receiver resolution were not reported.",
+    "No raw IQ, register-derived tuner centre or simultaneous reference check supplied.",
+    "Reported errors include any residual receiver error and tuner quantization.",
+    "Fit residuals describe agreement with these readings, not certified absolute accuracy."
+  ],
+  "status": "Provisional observational TX data; no TX calibration installed",
+  "eeprom_changed": false,
+  "repeat_observations": [
+    {
+      "requested_frequency_hz": 430100000,
+      "reported_error_hz": -485,
+      "implied_indicated_carrier_hz": 430099515,
+      "note": "User repeated 430.1 MHz after reporting the seven-point series; excluded from fitting to test repeatability"
+    }
+  ],
+  "reported_slow_drift": {
+    "requested_frequency_hz": 430100000,
+    "reported_half_span_hz": 10,
+    "implied_peak_to_peak_span_hz": 20,
+    "relative_half_span_ppm": 0.023250406882120437,
+    "observation": "User reports some slow drift of approximately +/-10 Hz during the 430.1 MHz follow-up.",
+    "duration_seconds": null,
+    "attribution": "Not isolated between transmitter and receiver.",
+    "interpretation": "Descriptive observed movement, not an absolute uncertainty bound or a cause attribution."
+  }
+}

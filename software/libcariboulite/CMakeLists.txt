@@ -21,7 +21,8 @@ add_compile_options(-Wall -Wextra -Wno-unused-variable -Wno-missing-braces)
 # ------------------------------------
 # MAIN - Source files for main library
 # ------------------------------------
-set(SOURCES_LIB src/cariboulite.c 
+set(SOURCES_LIB src/rx_frequency_calibration.c
+                src/cariboulite.c
                 src/cariboulite_setup.c 
                 src/cariboulite_events.c 
                 src/cariboulite_radio.c

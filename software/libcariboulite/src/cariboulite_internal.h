@@ -11,6 +11,7 @@ extern "C" {
 #include <linux/limits.h>						// for file system path max length
 
 #include "hat/hat.h"
+#include "rx_frequency_calibration.h"
 #include "io_utils/io_utils.h"
 #include "io_utils/io_utils_spi.h"
 #include "io_utils/io_utils_sys_info.h"
@@ -78,6 +79,7 @@ typedef struct sys_st_t
 {
 	// board information
     hat_board_info_st board_info;
+    frequency_calibrations_st frequency_calibrations;
 	system_type_en sys_type;
 
     // SoC level

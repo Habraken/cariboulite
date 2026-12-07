@@ -32,6 +32,8 @@ calibration. They do not identify a shared physical cause for the fixed term.
 Full precision coefficients and provenance are in
 [original-hif-rx-affine-calibration.json](original-hif-rx-affine-calibration.json)
 and [board2-hif-rx-affine-calibration.json](board2-hif-rx-affine-calibration.json).
+Reproduction #2 also has a [separate HiF TX calibration record](../20261207-board2-hif-tx-calibration/board2-hif-tx-calibration.json),
+measured on 7 December 2026 over 30.1–1900 MHz for the same UUID.
 
 ## Measurement procedure
 

@@ -13,9 +13,8 @@ Corrected capture medians have 3.623 Hz and 2.739 Hz RMS error respectively;
 within-capture movement remains larger. Coefficients, raw hashes, metadata,
 logs and reproduction scripts are in the
 [affine calibration baseline](docs/baselines/20261203-hif-affine-calibration/README.md).
-Production correction, UUID-associated persistence, TX, other conversion
-regions and temperature/restart validation remain pending. The checklist below
-retains the original backlog and relative-link starting point.
+The RX deployment and reproduction #2's TX calibration are recorded below.
+Other conversion regions and temperature/restart validation remain pending.
 
 Planned for the next session, **30 November 2026**. Start with manual RX
 correction and guided carrier alignment; develop absolute per-board calibration
@@ -42,16 +41,50 @@ implemented commands or completed calibration.
   measurement conditions and validity information, so it follows the board
   when moved between Pis. Keep relative link alignment distinct from absolute
   board calibration.
-- [ ] Implement EEPROM storage and loading of the measured per-board affine
-  calibration results (fixed offset in Hz and proportional error in ppm).
-  Define a versioned record with integrity checking, board UUID, channel,
-  RX/TX direction, conversion region, measured frequency range and provenance.
-  Seed the records from the 3 December calibration baseline; retain its HiF RX
-  scope rather than applying these coefficients to unvalidated paths. Preserve
-  existing HAT identity and unrelated EEPROM data, provide backup and readback
-  verification for writes, and handle absent, corrupt or incompatible records
-  with explicit calibration status and an uncorrected default. Verify that
-  calibration follows each board when moved between Pis.
+- [x] Implement UUID-bound EEPROM storage and runtime correction for low
+  converted HiF RX and TX. The write procedure backs up the full EEPROM and
+  verifies readback. The 3 December RX and 7 December TX records retain their
+  own measured bounds. Verify separately that calibration follows each board
+  when it moves between Pis.
+- [ ] **Full-range frequency calibration — agreed 4 December 2026.** Extend
+  validated per-board correction toward operation across **30 MHz–6 GHz**.
+  The deployed RX bounds are 160.7–1124.9 MHz. Reproduction #2's deployed TX
+  bounds are 30.1–1900 MHz. Both ranges reflect the bench measurements.
+  Review earlier 50 MHz and 15th-harmonic measurements, collect missing evidence,
+  and validate the low converted, native mixer-bypass and high converted paths
+  and their boundaries. Qualify RX and TX separately and update the applicable
+  EEPROM records after validation. Leave the deployed calibration range as it
+  is until this follow-up work is undertaken.
+
+TX follow-up evidence, **4 December 2026**: [board #2's user-reported
+50–500 MHz carrier measurements](docs/baselines/20261204-board2-tx-frequency/analysis.json)
+support provisional ppm-only and offset-plus-ppm fits. The initial 430.1 MHz
+reading was 448 Hz low; a follow-up was 485 Hz low, a 37 Hz change. The latter
+is approximately 12 Hz below the seven-point affine prediction. Slow drift of
+approximately ±10 Hz was also reported at 430.1 MHz; fit scatter is not an absolute
+accuracy estimate. Investigate warm-up and transmitter/receiver repeatability
+before installing TX calibration.
+These observations have not been installed as TX calibration.
+
+TX calibration, **7 December 2026**: [reproduction #2's GPS-referenced
+record](docs/baselines/20261207-board2-hif-tx-calibration/board2-hif-tx-calibration.json)
+records −1.100524 ppm physical TX error with a zero fixed offset for low
+converted HiF from 30.1 to 1900 MHz. At four frequencies outside the fit, the
+corrected capture medians had 4.44 Hz RMS error. Board #2's TX record is now
+programmed alongside its RX record. Two full readbacks matched the reviewed
+image, and the installed SDK loaded both records as the `pi` user. A conducted
+430.100 MHz native-CW check put the carrier inside the ±50 Hz passband after
+the externally referenced SDRconnect server was returned to 0 ppm.
+
+Next bench sessions, agreed **7 December 2026**:
+
+- [ ] Test RX and TX frequency accuracy on the three remaining reproduction
+  boards and calibrate each direction against that board's verified UUID.
+- [ ] Test and calibrate TX frequency accuracy on the original CaribouLite,
+  retaining its existing RX calibration record.
+- [ ] For each result, record the RF path and measured bounds, validate the
+  correction at frequencies outside the fit, then program and verify the
+  corresponding EEPROM record.
 
 Working starting point confirmed by Jan: reconstructed board #2 on pi0b-trixie
 transmits at 430.100000 MHz; the original board on pi0a-trixie receives at
