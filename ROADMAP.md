@@ -74,19 +74,40 @@ corrected capture medians had 4.44 Hz RMS error. Board #2's TX record is now
 programmed alongside its RX record. Two full readbacks matched the reviewed
 image, and the installed SDK loaded both records as the `pi` user. A conducted
 430.100 MHz native-CW check put the carrier inside the ±50 Hz passband after
-the externally referenced SDRconnect server was returned to 0 ppm.
+the externally referenced SDRconnect server was returned to 0 ppm. Jan then
+confirmed clear native CW at 430.100 MHz with reproduction #2 transmitting and
+the original CaribouLite receiving, both tuned to the same nominal frequency.
 
-Next bench sessions, agreed **7 December 2026**:
+Original board TX calibration, **9 December 2026**: the [GPS-referenced
+record](docs/baselines/20261209-original-hif-tx-calibration/original-hif-tx-calibration.json)
+covers low converted HiF from 30.1 to 1900 MHz. The measured TX model has a
++3.763 Hz offset and −2.164551 ppm proportional error. Corrected capture
+medians at the four frequencies outside the fit and the 430.100 MHz checkpoint
+had 3.77 Hz RMS error. At 430.100 MHz the median error went from −927.34 Hz
+to −1.90 Hz. The TX record is programmed alongside the existing RX record.
+Two full readbacks matched the reviewed EEPROM image, and the installed SDK
+loaded both records as the `pi` user.
+
+Next bench steps:
+
+- [ ] Check the reverse 430.100 MHz CW path with the original transmitting
+  and reproduction #2 receiving, using the activated calibration records.
+- [ ] Once both directions are aligned, repeat the [audio level measurements](docs/rx-audio-levels.md)
+  and compare them with the current `matched` trims. Start with CW. Confirm the
+  carrier centre in IQ and hold TX power, attenuation, sample rate, RX filter,
+  listening pitch and playback volume fixed. Compare steady key-down RMS and
+  peak levels with the previous centred replay, then recheck the other modes
+  with their test tones and filter settings held fixed.
+
+Subsequent bench sessions:
 
 - [ ] Test RX and TX frequency accuracy on the three remaining reproduction
   boards and calibrate each direction against that board's verified UUID.
-- [ ] Test and calibrate TX frequency accuracy on the original CaribouLite,
-  retaining its existing RX calibration record.
 - [ ] For each result, record the RF path and measured bounds, validate the
   correction at frequencies outside the fit, then program and verify the
   corresponding EEPROM record.
 
-Working starting point confirmed by Jan: reconstructed board #2 on pi0b-trixie
+Earlier relative alignment reported by Jan: reconstructed board #2 on pi0b-trixie
 transmits at 430.100000 MHz; the original board on pi0a-trixie receives at
 430.100812 MHz. The +812 Hz relative correction restored clear CW at the
 correct pitch with a 500 Hz filter, 600 Hz listening pitch and the `matched`
