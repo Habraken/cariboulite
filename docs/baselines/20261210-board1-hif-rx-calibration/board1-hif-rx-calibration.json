@@ -1,0 +1,63 @@
+{
+  "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+  "board_label": "Reconstruction #1",
+  "measured_date": "2026-12-10",
+  "channel": "HiF",
+  "direction": "RX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    160700000,
+    1124900000
+  ],
+  "setup": {
+    "host": "pi0b-trixie",
+    "source_hz": 160700000,
+    "source_type": "GPSDO square wave",
+    "gps_lock": "Confirmed by operator",
+    "attenuation_db_nominal": 60,
+    "sample_rate_hz": 1000000,
+    "modem_if_hz": 2495000000,
+    "mixer_reference_hz": 32000000,
+    "binary_sha256": {
+      "backend": "accb1ef3888ae867c3c54982b3dddc9ce74cdd2c0daceaae7c289fd5a3eb6088",
+      "library": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7",
+      "hook": "7878693e691a2ce5722da13380c2501c6cf3a2ab0aef6cb65e44ca22223bdd74"
+    },
+    "initial_eeprom_sha256": "508c2ee1ae08119e3f006cc563da8391bb598505bb2b4771d7f5b93a6513aa3c"
+  },
+  "production_calibration_installed": true,
+  "eeprom_written": true,
+  "deployment_receipt": "../20261210-board1-hif-tx-calibration/eeprom-verification.json",
+  "actual_tuner_model": {
+    "offset_hz": -264.3563584979958,
+    "error_ppm": -1.6213621573573611
+  },
+  "status": "Later candidate passed fresh validation and source-off control. Earlier fit failed independent validation.",
+  "limitations": [
+    "Calibration validation covers this bench session. The change between fits is unexplained.",
+    "Confirm correction after a restart and through the normal application before closing qualification."
+  ],
+  "evidence": "measurement-summary.json",
+  "post_reboot_verification": {
+    "passed": false,
+    "application_loaded_both_records": true,
+    "rf_evidence": "postreboot-rx-validation.json",
+    "nominal_tuning_comparison": "postreboot-rx-comparison.json",
+    "excluded_capture": {
+      "label": "rx45-h5-plus10000",
+      "reason": "One ADC rail component at startup sample index 186"
+    },
+    "interpretation": "The nominal control confirmed the expected direction and approximate size of the correction. The residual error exceeded the bench limits."
+  },
+  "drift_follow_up": {
+    "evidence": "rx-drift-30min-20261210.json",
+    "capture_rounds": 4,
+    "interval_seconds": 1800,
+    "frequency_errors_same_sign": true,
+    "change_from_first_hz": {
+      "160700000": 4.384401381015778,
+      "803500000": 33.7053918838501
+    },
+    "interpretation": "The operator observed the same two frequency levels on the RSP2pro and on reconstruction #1. The 803.5 MHz time series is inconclusive as a measurement of board-specific drift."
+  }
+}

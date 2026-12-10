@@ -1,0 +1,261 @@
+{
+  "state": "complete",
+  "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+  "host": "pi0b-trixie",
+  "interval_seconds": 1800,
+  "eeprom_correction": "installed RX calibration",
+  "rounds": [
+    {
+      "round": 1,
+      "scheduled_for": "2026-12-10T20:07:24.495408+01:00",
+      "started_at": "2026-12-10T19:07:24.500681+00:00",
+      "start_offset_seconds": 0.005293279999932565,
+      "measurements": [
+        {
+          "reference_hz": 160700000,
+          "requested_rx_hz": 160710000,
+          "started_at": "2026-12-10T19:07:24.502084+00:00",
+          "capture_completed_at": "2026-12-10T19:07:44.795704+00:00",
+          "pi_temperature": "temp=51.0'C",
+          "indicated_error_hz": 16.799073189496994,
+          "iq_window_p05_p95_hz": [
+            11.025123119354248,
+            20.707616716623306
+          ],
+          "capture_label": "rx102-h1-plus10000",
+          "evidence": {
+            "raw_sha256": "740a12e611cc6c576ddc5e42366f79529b044035ae9d148b36842c3926d3dac9",
+            "archived_bytes": 36980783,
+            "archive": "rx102-h1-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        },
+        {
+          "reference_hz": 803500000,
+          "requested_rx_hz": 803510000,
+          "started_at": "2026-12-10T19:08:29.179311+00:00",
+          "capture_completed_at": "2026-12-10T19:08:49.141477+00:00",
+          "pi_temperature": "temp=54.8'C",
+          "indicated_error_hz": 54.706806659698486,
+          "iq_window_p05_p95_hz": [
+            17.552171230316162,
+            68.78479206562042
+          ],
+          "capture_label": "rx110-h5-plus10000",
+          "evidence": {
+            "raw_sha256": "0c4b0df6905c1d1b0aa4959d2630d8799f72cd5a0c6ee51d76028bdc7a0d7bd6",
+            "archived_bytes": 41429423,
+            "archive": "rx110-h5-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        }
+      ],
+      "finished_at": "2026-12-10T19:09:36.341853+00:00"
+    },
+    {
+      "round": 2,
+      "scheduled_for": "2026-12-10T20:37:24.495408+01:00",
+      "started_at": "2026-12-10T19:37:24.495658+00:00",
+      "start_offset_seconds": 0.0003398059998289682,
+      "measurements": [
+        {
+          "reference_hz": 160700000,
+          "requested_rx_hz": 160710000,
+          "started_at": "2026-12-10T19:37:24.499193+00:00",
+          "capture_completed_at": "2026-12-10T19:37:44.419264+00:00",
+          "pi_temperature": "temp=47.2'C",
+          "indicated_error_hz": 19.53785476088524,
+          "iq_window_p05_p95_hz": [
+            14.800332903862,
+            24.735699117183685
+          ],
+          "capture_label": "rx112-h1-plus10000",
+          "evidence": {
+            "raw_sha256": "eb68f91e3ddbca72c8048fbad8c354e6cec8d00f588d30c09b44079eb811ac36",
+            "archived_bytes": 37011842,
+            "archive": "rx112-h1-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        },
+        {
+          "reference_hz": 803500000,
+          "requested_rx_hz": 803510000,
+          "started_at": "2026-12-10T19:38:25.702280+00:00",
+          "capture_completed_at": "2026-12-10T19:38:46.005398+00:00",
+          "pi_temperature": "temp=53.2'C",
+          "indicated_error_hz": 74.44404423236847,
+          "iq_window_p05_p95_hz": [
+            40.593056082725525,
+            91.66316068172455
+          ],
+          "capture_label": "rx120-h5-plus10000",
+          "evidence": {
+            "raw_sha256": "62121e1f8c32b698967b41e24c1ccf1e0bd6e9529b453f4e4f4bcad847485e3b",
+            "archived_bytes": 41498062,
+            "archive": "rx120-h5-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        }
+      ],
+      "finished_at": "2026-12-10T19:39:30.321819+00:00"
+    },
+    {
+      "round": 3,
+      "scheduled_for": "2026-12-10T21:07:24.495408+01:00",
+      "started_at": "2026-12-10T20:07:24.495639+00:00",
+      "start_offset_seconds": 0.0003157030005240813,
+      "measurements": [
+        {
+          "reference_hz": 160700000,
+          "requested_rx_hz": 160710000,
+          "started_at": "2026-12-10T20:07:24.499129+00:00",
+          "capture_completed_at": "2026-12-10T20:07:44.514483+00:00",
+          "pi_temperature": "temp=47.2'C",
+          "indicated_error_hz": 22.359200596809387,
+          "iq_window_p05_p95_hz": [
+            17.308848977088928,
+            27.218537122011185
+          ],
+          "capture_label": "rx122-h1-plus10000",
+          "evidence": {
+            "raw_sha256": "3ce5da4febf676ad47b43a7bdcef76ed609fe7934aa63f262c1fbb21bb11defc",
+            "archived_bytes": 36856777,
+            "archive": "rx122-h1-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        },
+        {
+          "reference_hz": 803500000,
+          "requested_rx_hz": 803510000,
+          "started_at": "2026-12-10T20:08:27.980230+00:00",
+          "capture_completed_at": "2026-12-10T20:08:48.174830+00:00",
+          "pi_temperature": "temp=53.2'C",
+          "indicated_error_hz": 74.84483671188354,
+          "iq_window_p05_p95_hz": [
+            48.91871130466461,
+            94.02706515789032
+          ],
+          "capture_label": "rx130-h5-plus10000",
+          "evidence": {
+            "raw_sha256": "7a7654751fa261cbaed828d389627e4f77afc5fbb5ae31e23551feaf47d12992",
+            "archived_bytes": 40760503,
+            "archive": "rx130-h5-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        }
+      ],
+      "finished_at": "2026-12-10T20:09:29.363053+00:00"
+    },
+    {
+      "round": 4,
+      "scheduled_for": "2026-12-10T21:37:24.495408+01:00",
+      "started_at": "2026-12-10T20:37:24.495629+00:00",
+      "start_offset_seconds": 0.00030655599948659074,
+      "measurements": [
+        {
+          "reference_hz": 160700000,
+          "requested_rx_hz": 160710000,
+          "started_at": "2026-12-10T20:37:24.498929+00:00",
+          "capture_completed_at": "2026-12-10T20:37:46.306480+00:00",
+          "pi_temperature": "temp=47.2'C",
+          "indicated_error_hz": 21.18347457051277,
+          "iq_window_p05_p95_hz": [
+            17.262078166007996,
+            27.595122903585434
+          ],
+          "capture_label": "rx132-h1-plus10000",
+          "evidence": {
+            "raw_sha256": "54e4fe47bc4723f78aad7640de881d318d2d1a65ae76f9bc06f95113967b9c19",
+            "archived_bytes": 37035630,
+            "archive": "rx132-h1-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        },
+        {
+          "reference_hz": 803500000,
+          "requested_rx_hz": 803510000,
+          "started_at": "2026-12-10T20:38:30.880188+00:00",
+          "capture_completed_at": "2026-12-10T20:38:50.736725+00:00",
+          "pi_temperature": "temp=53.7'C",
+          "indicated_error_hz": 88.41219854354858,
+          "iq_window_p05_p95_hz": [
+            51.20278060436249,
+            102.95562064647675
+          ],
+          "capture_label": "rx140-h5-plus10000",
+          "evidence": {
+            "raw_sha256": "363d2b5189ac1bf83064f60e90c851569db0efa017ba9e8982990e10f1d658ee",
+            "archived_bytes": 41325843,
+            "archive": "rx140-h5-plus10000/rx_iq.cs16.gz"
+          },
+          "earlier_attempts": []
+        }
+      ],
+      "finished_at": "2026-12-10T20:39:34.086836+00:00"
+    }
+  ],
+  "planned_rounds": [
+    "2026-12-10T20:07:24.495408+01:00",
+    "2026-12-10T20:37:24.495408+01:00",
+    "2026-12-10T21:07:24.495408+01:00",
+    "2026-12-10T21:37:24.495408+01:00"
+  ],
+  "finished_at": "2026-12-10T20:39:34.092772+00:00",
+  "drift_summary": {
+    "160700000": {
+      "valid_rounds": 4,
+      "errors_hz": [
+        {
+          "round": 1,
+          "error_hz": 16.799073189496994
+        },
+        {
+          "round": 2,
+          "error_hz": 19.53785476088524
+        },
+        {
+          "round": 3,
+          "error_hz": 22.359200596809387
+        },
+        {
+          "round": 4,
+          "error_hz": 21.18347457051277
+        }
+      ],
+      "change_from_first_hz": 4.384401381015778,
+      "peak_to_peak_hz": 5.560127407312393
+    },
+    "803500000": {
+      "valid_rounds": 4,
+      "errors_hz": [
+        {
+          "round": 1,
+          "error_hz": 54.706806659698486
+        },
+        {
+          "round": 2,
+          "error_hz": 74.44404423236847
+        },
+        {
+          "round": 3,
+          "error_hz": 74.84483671188354
+        },
+        {
+          "round": 4,
+          "error_hz": 88.41219854354858
+        }
+      ],
+      "change_from_first_hz": 33.7053918838501,
+      "peak_to_peak_hz": 33.7053918838501
+    }
+  },
+  "archive_host_directory": "/home/pi/src/cariboulite/build/board1-rx-calibration-20261210/drift-30min",
+  "operator_reference_crosscheck": {
+    "source": "Operator observation after the timed series",
+    "reference_hz": 803500000,
+    "receiver": "RSP2pro with SDRconnect configured to -0.755 ppm",
+    "reported_indicated_errors_hz": [54, 88],
+    "observation": "The GPSDO harmonic reading switched between these two levels on the RSP2pro. The operator reported the same behavior on reconstruction #1.",
+    "interpretation": "The two receiver observations support a common measurement-path shift. The archived time series alone cannot isolate reconstruction #1 oscillator drift. No synchronized differential capture was archived."
+  }
+}

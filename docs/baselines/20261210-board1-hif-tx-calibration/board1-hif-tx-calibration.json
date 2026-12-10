@@ -1,0 +1,305 @@
+{
+  "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+  "board_label": "Reconstruction #1",
+  "measured_date": "2026-12-10",
+  "channel": "HiF",
+  "direction": "TX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    30100000,
+    1900000000
+  ],
+  "actual_tuner_model": {
+    "offset_hz": 0.0,
+    "error_ppm": -1.4766799039334424
+  },
+  "fit": {
+    "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+    "channel": "HiF (RF24)",
+    "direction": "TX",
+    "conversion_region": "low converted",
+    "formula": "indicated_hz = offset_hz + register_hz * (1 + error_ppm * 1e-6)",
+    "fit_method": "Least squares, with one median per requested frequency and error relative to the register-derived frequency",
+    "measured_span_hz": [
+      30100000,
+      1900000000
+    ],
+    "affine": {
+      "offset_hz": 2.545555486988803,
+      "error_ppm": -1.4787764893446789,
+      "rms_residual_hz": 4.4700908458357835,
+      "max_abs_residual_hz": 9.504864781110996
+    },
+    "ppm_only": {
+      "offset_hz": 0.0,
+      "error_ppm": -1.4766799039334424,
+      "rms_residual_hz": 4.810957753836522,
+      "max_abs_residual_hz": 11.002127562481519
+    },
+    "points": [
+      {
+        "requested_hz": 30100000,
+        "register_hz": 30099998.474121094,
+        "indicated_hz": 30099955.842804633,
+        "error_vs_requested_hz": -44.15719536691904,
+        "error_vs_register_hz": -42.63131646066904,
+        "window_min_error_hz": -44.333406399935484,
+        "window_max_error_hz": -43.937345776706934,
+        "captures": 1,
+        "affine_residual_hz": -0.665701874816861,
+        "ppm_only_residual_hz": 1.81674639449286
+      },
+      {
+        "requested_hz": 50000000,
+        "register_hz": 50000000.0,
+        "indicated_hz": 49999928.122836456,
+        "error_vs_requested_hz": -71.87716354429722,
+        "error_vs_register_hz": -71.87716354429722,
+        "window_min_error_hz": -72.11983811855316,
+        "window_max_error_hz": -71.55445786565542,
+        "captures": 1,
+        "affine_residual_hz": -0.4838945640520791,
+        "ppm_only_residual_hz": 1.9568316523749019
+      },
+      {
+        "requested_hz": 100000000,
+        "register_hz": 100000000.0,
+        "indicated_hz": 99999854.29258473,
+        "error_vs_requested_hz": -145.70741526782513,
+        "error_vs_register_hz": -145.70741526782513,
+        "window_min_error_hz": -146.03865805268288,
+        "window_max_error_hz": -145.07777452468872,
+        "captures": 1,
+        "affine_residual_hz": -0.3753218203460449,
+        "ppm_only_residual_hz": 1.9605751255191137
+      },
+      {
+        "requested_hz": 150000000,
+        "register_hz": 150000000.0,
+        "indicated_hz": 149999781.69316643,
+        "error_vs_requested_hz": -218.30683356523514,
+        "error_vs_register_hz": -218.30683356523514,
+        "window_min_error_hz": -218.811302870512,
+        "window_max_error_hz": -217.59059411287308,
+        "captures": 1,
+        "affine_residual_hz": 0.9640843494779006,
+        "ppm_only_residual_hz": 3.1951520247812084
+      },
+      {
+        "requested_hz": 250000000,
+        "register_hz": 250000000.0,
+        "indicated_hz": 249999636.1989692,
+        "error_vs_requested_hz": -363.8010308146477,
+        "error_vs_register_hz": -363.8010308146477,
+        "window_min_error_hz": -364.3147334754467,
+        "window_max_error_hz": -363.04244726896286,
+        "captures": 1,
+        "affine_residual_hz": 3.3475360345332206,
+        "ppm_only_residual_hz": 5.368945168712912
+      },
+      {
+        "requested_hz": 430100000,
+        "register_hz": 430099998.4741211,
+        "indicated_hz": 430099360.2985657,
+        "error_vs_requested_hz": -639.701434314251,
+        "error_vs_register_hz": -638.175555408001,
+        "window_min_error_hz": -652.5939559936523,
+        "window_max_error_hz": -630.019612789154,
+        "captures": 2,
+        "affine_residual_hz": -4.699345084277184,
+        "ppm_only_residual_hz": -3.0555309794621053
+      },
+      {
+        "requested_hz": 500000000,
+        "register_hz": 500000000.0,
+        "indicated_hz": 499999272.6621756,
+        "error_vs_requested_hz": -727.3378244042397,
+        "error_vs_register_hz": -727.3378244042397,
+        "window_min_error_hz": -741.2413539886475,
+        "window_max_error_hz": -725.9640768170357,
+        "captures": 1,
+        "affine_residual_hz": 9.504864781110996,
+        "ppm_only_residual_hz": 11.002127562481519
+      },
+      {
+        "requested_hz": 800000000,
+        "register_hz": 800000000.0,
+        "indicated_hz": 799998812.6352824,
+        "error_vs_requested_hz": -1187.3647176027298,
+        "error_vs_register_hz": -1187.3647176027298,
+        "window_min_error_hz": -1191.2542009353638,
+        "window_max_error_hz": -1184.6169618368149,
+        "captures": 1,
+        "affine_residual_hz": -6.889081613975577,
+        "ppm_only_residual_hz": -6.020794455975874
+      },
+      {
+        "requested_hz": 1124900000,
+        "register_hz": 1124900001.525879,
+        "indicated_hz": 1124898338.3972225,
+        "error_vs_requested_hz": -1661.602777481079,
+        "error_vs_register_hz": -1663.128656387329,
+        "window_min_error_hz": -1665.8286609649658,
+        "window_max_error_hz": -1658.1663882732391,
+        "captures": 1,
+        "affine_residual_hz": -2.198536754054885,
+        "ppm_only_residual_hz": -2.0114301993651225
+      },
+      {
+        "requested_hz": 1500000000,
+        "register_hz": 1500000000.0,
+        "indicated_hz": 1499997780.6003973,
+        "error_vs_requested_hz": -2219.399602651596,
+        "error_vs_register_hz": -2219.399602651596,
+        "window_min_error_hz": -2226.417914867401,
+        "window_max_error_hz": -2212.487617492676,
+        "captures": 1,
+        "affine_residual_hz": -3.780424121566284,
+        "ppm_only_residual_hz": -4.379746751432322
+      },
+      {
+        "requested_hz": 1900000000,
+        "register_hz": 1900000000.0,
+        "indicated_hz": 1899997198.1460464,
+        "error_vs_requested_hz": -2801.85395359993,
+        "error_vs_register_hz": -2801.85395359993,
+        "window_min_error_hz": -2807.4109420776367,
+        "window_max_error_hz": -2795.782623529434,
+        "captures": 1,
+        "affine_residual_hz": 5.275820667971402,
+        "ppm_only_residual_hz": 3.837863873610786
+      }
+    ]
+  },
+  "validation": {
+    "model": "ppm_only",
+    "uncorrected_rms_hz": 1340.934714623757,
+    "corrected_rms_hz": 2.819214968518079,
+    "results": [
+      {
+        "target_hz": 145500000,
+        "corrected_command_hz": 145500215,
+        "command_adjustment_hz": 215,
+        "uncorrected_error_hz": -212.96478882431984,
+        "corrected_error_hz": 1.9527985453605652,
+        "corrected_window_min_error_hz": 1.607021152973175,
+        "corrected_window_max_error_hz": 2.344523698091507
+      },
+      {
+        "target_hz": 430100000,
+        "corrected_command_hz": 430100635,
+        "command_adjustment_hz": 635,
+        "uncorrected_error_hz": -628.6833781599998,
+        "corrected_error_hz": -2.8135953545570374,
+        "corrected_window_min_error_hz": -5.7757227420806885,
+        "corrected_window_max_error_hz": 8.823433876037598
+      },
+      {
+        "target_hz": 433500000,
+        "corrected_command_hz": 433500640,
+        "command_adjustment_hz": 640,
+        "uncorrected_error_hz": -642.7038730978966,
+        "corrected_error_hz": 0.1361207365989685,
+        "corrected_window_min_error_hz": -2.128995716571808,
+        "corrected_window_max_error_hz": 0.9598899483680725
+      },
+      {
+        "target_hz": 915000000,
+        "corrected_command_hz": 915001351,
+        "command_adjustment_hz": 1351,
+        "uncorrected_error_hz": -1353.1792546510696,
+        "corrected_error_hz": -1.9580328464508057,
+        "corrected_window_min_error_hz": -5.48554003238678,
+        "corrected_window_max_error_hz": 8.431256532669067
+      },
+      {
+        "target_hz": 1700000000,
+        "corrected_command_hz": 1700002510,
+        "command_adjustment_hz": 2510,
+        "uncorrected_error_hz": -2511.12930560112,
+        "corrected_error_hz": 4.915048599243164,
+        "corrected_window_min_error_hz": -6.049914360046387,
+        "corrected_window_max_error_hz": 24.45078754425049
+      }
+    ]
+  },
+  "pilot_verification": {
+    "operator_confirmed_24_mhz_gps_lock": true,
+    "center_hz": 430225000,
+    "carrier_hz": 430099356.14337695,
+    "carrier_step_hz": 513.9410340189934,
+    "register_step_hz": 499.725341796875,
+    "repeat_change_hz": -4.325469493865967,
+    "off_control": {
+      "on_median_db": -34.082317962128165,
+      "off_p95_db": -80.20255096688678,
+      "reduction_db": 46.12023300475861,
+      "passed": true
+    },
+    "passed": true,
+    "capture_label": "pilot-repeat"
+  },
+  "setup": {
+    "tx_host": "pi0b-trixie",
+    "rx_host": "pi5a-bookworm",
+    "modem_if_hz": 2495000000,
+    "mixer_reference_hz": 32000000,
+    "receiver": "SDRplay RSP2pro antenna A",
+    "receiver_reference_hz": 24000000,
+    "gps_lock_confirmed_by_operator": true,
+    "link_attenuation_db_nominal": 80,
+    "receiver_ppm": 0,
+    "receiver_sample_rate_hz": 2000000,
+    "tx_sample_rate_hz": 1000000,
+    "tx_power_dbm_requested": -12,
+    "tx_mode": "NBFM, near-zero synthetic 600 Hz tone, no CTCSS or DCS",
+    "tx_power_dbm_indicated": -11
+  },
+  "eeprom_written": true,
+  "production_calibration_installed": true,
+  "deployment_receipt": "eeprom-verification.json",
+  "raw_capture_archive": "/home/pi/build/board1-tx-calibration-20261210-iq on pi5a-bookworm",
+  "raw_capture_index": "raw-capture-index.json",
+  "repeat_430100000_error_hz": [
+    -648.2098165750504,
+    -631.1930520534515
+  ],
+  "post_write_rf_verification": {
+    "evidence": "postwrite-tx.jsonl",
+    "passed": false,
+    "application_loaded_both_records": true,
+    "results": [
+      {
+        "target_hz": 145500000,
+        "median_error_hz": -18.03251439332962
+      },
+      {
+        "target_hz": 915000000,
+        "median_error_hz": -90.96923172473907
+      }
+    ],
+    "limitation": "Measured errors exceeded the 15 Hz bench limit after activation. Repeat after reboot before accepting RF performance."
+  },
+  "post_reboot_verification": {
+    "eeprom_receipt": "eeprom-post-reboot-verification.json",
+    "eeprom_and_sdk_passed": true,
+    "tx_rf_evidence": "postreboot-tx.jsonl",
+    "tx_rf_passed": false,
+    "tx_results": [
+      {
+        "target_hz": 145500000,
+        "median_error_hz": -44.06930169463158
+      },
+      {
+        "target_hz": 915000000,
+        "median_error_hz": -216.4622573852539
+      }
+    ],
+    "rx_rf": {
+      "passed": false,
+      "evidence": "../20261210-board1-hif-rx-calibration/postreboot-rx-validation.json"
+    },
+    "nominal_tuning_comparison": "postreboot-paired-comparison.json",
+    "interpretation": "The application produces the expected direction and approximate size of the TX correction. The residual frequency error changed over the session. These measurements do not separate DUT drift from receiver or reference drift."
+  }
+}

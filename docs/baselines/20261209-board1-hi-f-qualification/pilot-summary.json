@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-09",
+  "test": "Reciprocal HiF 430.100 MHz qualification pilots",
+  "dut": {
+    "label": "Reconstruction #1",
+    "host": "pi0b-trixie",
+    "uuid": "d8810044-c444-46f4-a548-703412cbf971",
+    "initial_eeprom_sha256": "508c2ee1ae08119e3f006cc563da8391bb598505bb2b4771d7f5b93a6513aa3c",
+    "initial_eeprom_size": 4096,
+    "calibration_directions_found": [],
+    "u25_mhz": 125,
+    "u25_evidence": "Operator confirmed fitted replacement"
+  },
+  "reference": {
+    "label": "Original CaribouLite",
+    "host": "pi0a-trixie",
+    "uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+    "initial_eeprom_sha256": "c2b7252a6a4bb0ec72f0cbd7b900cc07c2171874c926275ac08ccd208a39eae9"
+  },
+  "setup": {
+    "cable": "HiF to HiF, conducted",
+    "attenuation_db_nominal": 80,
+    "frequency_hz": 430100000,
+    "tx_requested_and_reported_dbm": 0,
+    "mode": "NBFM",
+    "tone_hz": 1000,
+    "tone_amplitude": 0.4,
+    "tx_deviation_setting_hz": 2500,
+    "settle_s": 2,
+    "measurement_s": 5
+  },
+  "directions": {
+    "rx": {
+      "run": "pi0-board1-rx-pilot-20261209T172343Z",
+      "raw_paired_snapshots": 192,
+      "receiver_tx_commands": 0,
+      "tx_off_control_samples": 10,
+      "tx_off_control_valid_sinad": 0,
+      "radio_release_verified": true,
+      "rate_results": [
+        {
+          "rate_hz": 1000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -81.95833333333333,
+          "sinad_mean_db": 26.399041666666665,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 4000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.08333333333333,
+          "sinad_mean_db": 24.582833333333333,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 2000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.41666666666667,
+          "sinad_mean_db": 26.414791666666666,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 1333333,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.33333333333333,
+          "sinad_mean_db": 27.093541666666667,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 800000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.625,
+          "sinad_mean_db": 27.466083333333334,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 666667,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.58333333333333,
+          "sinad_mean_db": 27.53,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 500000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.83333333333333,
+          "sinad_mean_db": 27.053916666666666,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 400000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -82.625,
+          "sinad_mean_db": 27.95329166666667,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        }
+      ],
+      "evidence_directory": "build/board1-qualification-20261209/board1-rx-pilot/pi0-board1-rx-pilot-20261209T172343Z",
+      "evidence_sha256": {
+        "results.csv": "ca6f0232b7e23d0a37cbcbd74fd995ba7301938c8172168e0be474b36207bf86",
+        "paired-snapshots.jsonl.gz": "56eb78f33f78344b82645d2c9308929cb34124fba862c49db94a2278987d0757",
+        "tx-off-control.json": "53bdeec2184ea87f700d7c6b60ce5ef1af62abb24695bf063b5af6c1b928b315",
+        "verification.json": "6eecbde8cf31561877e7d6f3fe6b3757d4ca4a0f27a5ba3df4cddb3264884c02",
+        "tx-host-artifacts.tar.gz": "d4792db26114b2c42c23e3a8e14f6058b6ce17affa232b881c88d589e61ba70d",
+        "rx-host-artifacts.tar.gz": "85389de227562d82380383c2fa09786149fce401d2f0a8595e7fb8f185138ada"
+      }
+    },
+    "tx": {
+      "run": "pi0-board1-tx-pilot-20261209T172507Z",
+      "raw_paired_snapshots": 188,
+      "receiver_tx_commands": 0,
+      "tx_off_control_samples": 10,
+      "tx_off_control_valid_sinad": 0,
+      "radio_release_verified": true,
+      "rate_results": [
+        {
+          "rate_hz": 1000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.08333333333333,
+          "sinad_mean_db": 26.932458333333333,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 4000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.125,
+          "sinad_mean_db": 21.758791666666667,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 2000000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.20833333333333,
+          "sinad_mean_db": 24.099666666666668,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 1333333,
+          "paired_samples": 21,
+          "rssi_mean_dbm": -83.38095238095238,
+          "sinad_mean_db": 26.502428571428574,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 800000,
+          "paired_samples": 23,
+          "rssi_mean_dbm": -83.1304347826087,
+          "sinad_mean_db": 27.26513043478261,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 666667,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.33333333333333,
+          "sinad_mean_db": 27.226666666666667,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 500000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.625,
+          "sinad_mean_db": 26.993541666666665,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        },
+        {
+          "rate_hz": 400000,
+          "paired_samples": 24,
+          "rssi_mean_dbm": -83.83333333333333,
+          "sinad_mean_db": 27.783041666666666,
+          "sinad_valid_fraction": 1.0,
+          "transport_clean": true
+        }
+      ],
+      "evidence_directory": "build/board1-qualification-20261209/board1-tx-pilot/pi0-board1-tx-pilot-20261209T172507Z",
+      "evidence_sha256": {
+        "results.csv": "3113af04b6a3a4ccc215542fa38fe7f3c61a45c33a13c0a9c37932e56ff16867",
+        "paired-snapshots.jsonl.gz": "383ad973e4d3316c24659cb93264f02f7ea263d616f8a03857822eb97dfc8c22",
+        "tx-off-control.json": "54b6016673c51685c1d0a9ad3992490e49ffcda5b0a8af5ccf895e67c7090990",
+        "verification.json": "f2c9df46b25755528ff7b2b022ecf6bcc5f8f7c3390b888f0e132ed3a189828d",
+        "tx-host-artifacts.tar.gz": "89164ccf75511e13f71fbdfbf3dada3829b20a70abeedb8c39543d0b85c97817",
+        "rx-host-artifacts.tar.gz": "79bb2177c474676739ffe57827c432be33d81d9f838b7e081057abd2df0118df"
+      }
+    }
+  }
+}

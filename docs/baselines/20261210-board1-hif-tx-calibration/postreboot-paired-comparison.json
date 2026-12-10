@@ -1,0 +1,24 @@
+[
+  {
+    "target_hz": 145500000,
+    "nominal_error_hz": -235.14236080646515,
+    "calibrated_errors_hz": [
+      -28.129707157611847,
+      -20.081711620092392
+    ],
+    "observed_change_hz": 211.03665141761303,
+    "predicted_command_change_hz": 214.85724329948425,
+    "observed_minus_predicted_hz": -3.8205918818712234
+  },
+  {
+    "target_hz": 915000000,
+    "nominal_error_hz": -1473.6959301233292,
+    "calibrated_errors_hz": [
+      -148.43396282196045,
+      -143.2524950504303
+    ],
+    "observed_change_hz": 1327.8527011871338,
+    "predicted_command_change_hz": 1351.1641073226929,
+    "observed_minus_predicted_hz": -23.311406135559082
+  }
+]

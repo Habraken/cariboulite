@@ -54,6 +54,8 @@ retain their original revision and test conditions. See the
 - [SMI interface](smi/README.md)
 - [Userspace SMI API](../software/libcariboulite/src/caribou_smi/README.md)
 - [EEPROM notes](flashing/README.md)
+- [Reconstructed board qualification and frequency calibration runbook](board-qualification-and-calibration.md)
+- [Device and frequency calibration registry](device-calibration-registry.md)
 - [FPGA build and registers](../firmware/README.md)
 - [FPGA simulation coverage](../firmware/tests/README.md)
 - [Next FPGA test: LVDS Fmax before sequencer integration](lvds-fmax-next-test-2026-10-08.md)

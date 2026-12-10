@@ -1,0 +1,205 @@
+{
+  "receiver_host": "pi5a-bookworm",
+  "files": [
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/internal-reference-rx-only-verified.cf32",
+      "bytes": 96000000,
+      "sha256": "d8274d4ce5dd201bede295a4486d8bef6ed7e24aae8d10a59712b0acd4700b4d"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-01-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "26f77587b28532bc787db65260e7a097bf560772df0223bb2b87ecf3af29aa33"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-02-430100500.cf32",
+      "bytes": 96000000,
+      "sha256": "f2f5c25cd271f4f931ed1a0be6de077f340ab04562bd6863b7d4b42ed47fb1c2"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-off.cf32",
+      "bytes": 96000000,
+      "sha256": "9f3e1e3acf1894eebe449e632567285b109c9b4b0a8aa15ac3f52ea7e25112de"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-repeat-01-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "3a39f87cfb40b574e369d05e312d8b2140bf458cc6df8aec23264bc3692e5a43"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-repeat-02-430100500.cf32",
+      "bytes": 96000000,
+      "sha256": "64e557f92572ca7f901bd686a4aab087a3adc07bf830f6b00a4841907bc76fee"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-repeat-03-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "b51d37b64ca22192865eeec9a4a2130ef31da4a2a4d4d35af65796427a125e31"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/pilot-repeat-off.cf32",
+      "bytes": 96000000,
+      "sha256": "99f530ba74761a0948a0ac2126f7260d3005febf6c3107b48049ca7d332f2629"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-active-after-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "eba8a3c5335054ccb01bc6d02521a82867ee77e6d75b493fb5f105ba4cc1ef96"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-active-after-02-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "763f23af90a898695a4d0d58c239e16576ffcda2f22fe153c615563cff34d9a6"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-active-before-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "03a831be8d0855363fc695eba09f047b3cebf890867b4a6fe6b3be587d9afa6a"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-active-before-02-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "39d7a7fe1c6766ee1f20d8571fce3faf4c3a65a403185819ad55237fbd191368"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-nominal-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "8888f04212f7a75cfb6ea8d6261b81563bd894e85b41ca544e61b9b9adf09b6d"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-paired-nominal-02-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "bd44175030dd04d530d3cd4aacc7660372b7dcf68d0b475077f58d86dba0ec60"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-tx-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "723d2db802437a7bc510c8c37204e4bbba66f2218ce3d85475a5ab6acfa20efd"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postreboot-tx-02-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "267c861752e4782e2718241c12c8c9f70bf207b78e86f78a9da6ca28333ec5c5"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postwrite-tx-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "fb3f2a57392a5bfddae7932b405ba55d40ff75669c0b30e3ea41783a68a70fe6"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/postwrite-tx-02-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "2741a810b30ab0ce0213c9958b69a3dd0bbdcae8652532f06518014130c79ff0"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-01-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "f7df76e2a8f82cce7413a84bd8eacfb429c7d517600b348fb056b5e716e280ad"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-02-30100000.cf32",
+      "bytes": 96000000,
+      "sha256": "9baba1d06ae4abc417b21af3f60036366f9b99ca592c52a9fa47993728059619"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-03-50000000.cf32",
+      "bytes": 96000000,
+      "sha256": "8df667ffa18794a24c74e1ea41cb71270b6fdefb9dc23f27ec16c1eecb21a0c3"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-04-100000000.cf32",
+      "bytes": 96000000,
+      "sha256": "bc7ea37c6cd77f3974ef6876b669396cd411c385d80932ffaec30ddc09716038"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-05-150000000.cf32",
+      "bytes": 96000000,
+      "sha256": "50594b47496d8f00219693050b831066eb8964e6c85d82d929713396b88af5db"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-06-250000000.cf32",
+      "bytes": 96000000,
+      "sha256": "fd049f0ef4ec4d93860e2276607d2bc14bfb842137f816ee7976cead2b5a861b"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-07-500000000.cf32",
+      "bytes": 96000000,
+      "sha256": "0b80fc70bb51ce77a58feaf26a5d4ce9df5f3121d83944e79fd2c78dbcda8f25"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-08-800000000.cf32",
+      "bytes": 96000000,
+      "sha256": "362b1328487db9a8be52d29a7fde078ec7eb0bf7fdf82add3e76646c03032192"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-09-1124900000.cf32",
+      "bytes": 96000000,
+      "sha256": "882f9f652e826007a91e82edea0a2c9387f2d40292404a9d5ba671310318408e"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-10-1500000000.cf32",
+      "bytes": 96000000,
+      "sha256": "2d647f624a4a8d32333d5b40cd92737bbe2dbaa19b73c2717200a3583a195153"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-11-1900000000.cf32",
+      "bytes": 96000000,
+      "sha256": "5c1ca34699725d0380165f7fbe7a36ecf6459a40993a52015933969a03962579"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/sweep-12-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "7c7824d4901774521e6218e2fbf9434c01e69aa40383a06c91df7ffe7832ac2c"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-01-145500000.cf32",
+      "bytes": 96000000,
+      "sha256": "0769901c5a22848b9167ca4d7c694c8aef1d265405ed72f6a2f8efee6cfc586d"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-02-145500215.cf32",
+      "bytes": 96000000,
+      "sha256": "f2c651df8dc5fdd7bb2ec807b87ec61ee97ae5e060d1f0ebc83e6c7b86a2fc5c"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-03-430100000.cf32",
+      "bytes": 96000000,
+      "sha256": "10963067756e6111c2538b3317570aac4c3926393685316aaaf27b582ca5573b"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-04-430100635.cf32",
+      "bytes": 96000000,
+      "sha256": "a19133dfd68ed10c8d1a33249d4f91dc0610856d58d55783b6dba95e87c1f3fc"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-05-433500000.cf32",
+      "bytes": 96000000,
+      "sha256": "02799fd24b2ede7d744bbbfaa01b7cf7707eeb823e9d6ec8bc6882168c05a8d1"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-06-433500640.cf32",
+      "bytes": 96000000,
+      "sha256": "e107f1963e61e9d79a681cb802e516460de143cf287bd0f6c80b9f2ecd076eca"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-07-915000000.cf32",
+      "bytes": 96000000,
+      "sha256": "1f46edf97f80d480f586d505ce5c5f51645b9810d5ea7d78f061eb0d11f775d3"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-08-915001351.cf32",
+      "bytes": 96000000,
+      "sha256": "8f1eb21e6ed45e0efb664ecdc10aa31a9d26a191ffcbc3d7693167ab1e5f0af4"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-09-1700000000.cf32",
+      "bytes": 96000000,
+      "sha256": "28b11add536ca214238fcdad97feedc271bebc5d85dbac6bd4f4ed9ac2e65919"
+    },
+    {
+      "path": "/home/pi/build/board1-tx-calibration-20261210-iq/validation-10-1700002510.cf32",
+      "bytes": 96000000,
+      "sha256": "a065729791bba5ac1f6c2aa495ce4b67b4d129959a809941bbb76a6e95c8091d"
+    }
+  ]
+}

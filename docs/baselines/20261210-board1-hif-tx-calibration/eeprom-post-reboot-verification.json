@@ -1,0 +1,40 @@
+{
+  "status": "verified",
+  "host": "pi0b-trixie",
+  "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+  "boot_id": "df6d63d1-e203-455d-a69a-89974c0163d4",
+  "uid": 1000,
+  "eeprom_sha256": "9c9f8a06db12455b95c0b6f25010e701377c084200ebd9fa758d3fd1cf2aa205",
+  "readbacks": 2,
+  "decoded": {
+    "RX": {
+      "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+      "channel": "HiF",
+      "direction": "RX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        160700000,
+        1124900000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": -264.3563584979958,
+        "error_ppm": -1.6213621573573611
+      }
+    },
+    "TX": {
+      "board_uuid": "d8810044-c444-46f4-a548-703412cbf971",
+      "channel": "HiF",
+      "direction": "TX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        30100000,
+        1900000000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": 0.0,
+        "error_ppm": -1.4766799039334424
+      }
+    }
+  },
+  "sdk_sha256": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7"
+}
