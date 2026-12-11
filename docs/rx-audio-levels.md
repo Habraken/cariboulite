@@ -85,7 +85,7 @@ each mode you want to trim. For example,
 `--rx-gain-profile matched --rx-mode-gain usb=20` uses the bench preset
 with a +20 dB USB trim. Put overrides after the preset. Each trim can range
 from −60 to +30 dB; the measured CW/SSB presets exceed that custom-option
-limit. With neither option, every trim defaults to 0 dB.
+limit. With neither option, HiF uses the defaults below. RF09 uses 0 dB per mode.
 
 The selected trim multiplies the base `--rx-gain` and follows `rx mode`
 automatically. Status JSON reports the resulting linear trim in
@@ -94,6 +94,26 @@ live and carries across mode changes. These fixed gains also affect
 open-channel noise. To match idle noise, measure its RMS with squelch bypassed
 and set custom trims from those readings. Check clipping when using large
 positive trims with stronger signals.
+
+### Shared HiF defaults — 2026-12-11
+
+The backend uses a single set of RF24 trims for all boards. Each trim is the
+mean of the two receiver trims measured on the nominal −80 dB link at
+430.100 MHz, 1 MS/s and 0 dBm TX power. The bench used a 600 Hz tone at
+amplitude 0.4 for voice modes and a steady carrier with a nominal 600 Hz RX
+pitch for CW. WBFM uses 0 dB.
+
+| Mode | Default playback trim |
+| --- | ---: |
+| NBFM | −10.45 dB |
+| AM | −0.55 dB |
+| USB | +15.6 dB |
+| LSB | +15.5 dB |
+| CW | +12.95 dB |
+| WBFM | 0 dB |
+
+An explicit `--rx-mode-gain` overrides the corresponding default. An explicit
+`--rx-gain-profile matched` selects the older preset for all modes.
 
 ### Current listening override — 2026-11-22
 

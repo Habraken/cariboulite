@@ -39,6 +39,8 @@ typedef struct {
     rx_params_t rx;
     float rx_base_gain;
     float rx_mode_gain_db[AUDIO_DEMOD_CW + 1];
+    bool rx_mode_gain_explicit[AUDIO_DEMOD_CW + 1];
+    bool rx_gain_profile_explicit;
     tx_params_t tx;
     bool dry_run, start_stopped;
     bool rx_requested, control_fault, fpga_needs_programming;
@@ -68,6 +70,24 @@ static void apply_rx_mode_gain(options_t *o)
 {
     o->rx.pcm_gain = (float)(o->rx_base_gain *
         pow(10.0, o->rx_mode_gain_db[o->rx.mode] / 20.0));
+}
+
+/* Mean of the reciprocal HiF bench trims at 430.100 MHz on 2026-12-11. */
+static const float hif_rx_gain_db[AUDIO_DEMOD_CW + 1] = {
+    [AUDIO_DEMOD_NBFM] = -10.45f, [AUDIO_DEMOD_AM] = -0.55f,
+    [AUDIO_DEMOD_USB] = 15.6f, [AUDIO_DEMOD_LSB] = 15.5f,
+    [AUDIO_DEMOD_CW] = 12.95f,
+};
+
+static void apply_rx_gain_defaults(options_t *o)
+{
+    if (o->rx_gain_profile_explicit || o->dry_run || strcmp(o->channel, "RF24"))
+        return;
+
+    for (size_t mode = 0; mode <= AUDIO_DEMOD_CW; ++mode) {
+        if (!o->rx_mode_gain_explicit[mode])
+            o->rx_mode_gain_db[mode] = hif_rx_gain_db[mode];
+    }
 }
 
 static cariboulite_channel_en options_channel(const options_t *o)
@@ -406,6 +426,7 @@ static int parse_options(int argc, char **argv, options_t *o)
         case RX_GAIN_PROFILE:
             if (strcmp(optarg, "matched")) return -1;
             memcpy(o->rx_mode_gain_db, matched_rx_gain_db, sizeof(o->rx_mode_gain_db));
+            o->rx_gain_profile_explicit = true;
             break;
         case RX_MODE_GAIN: {
             const char *separator = strchr(optarg, '=');
@@ -418,6 +439,7 @@ static int parse_options(int argc, char **argv, options_t *o)
             if (!audio_demod_mode_parse(name, &mode) ||
                 number(separator + 1, &value, -60, 30)) return -1;
             o->rx_mode_gain_db[mode] = (float)value;
+            o->rx_mode_gain_explicit[mode] = true;
             break;
         }
         case AM_RX_OFFSET:
@@ -465,6 +487,7 @@ static int parse_options(int argc, char **argv, options_t *o)
         radio_profile_tx(o->tx.rf_fs, &profile))
         return -1;
     o->rx.freq_hz = o->frequency;
+    apply_rx_gain_defaults(o);
     apply_rx_mode_gain(o);
     o->rx.pcm_dev = o->playback;
     o->tx.mic_dev = o->tx.tone_mode ? NULL : o->microphone;
