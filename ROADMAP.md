@@ -33,6 +33,10 @@ covers RF measurements, EEPROM backup, programming and verification.
 calibration, including resets and RX/TX transitions. Reload that image after
 power loss or FPGA reprogramming. The current image is loaded in volatile
 FPGA memory. Full-sweep completion and verification precede calibration.
+The [packaged #4 variant](firmware/variants/board4-led1-off/README.md) has its
+own image, build manifest and embedded SDK array. Updated SDK builds select it
+by #4's UUID, force programming and verify LED1 is off before initialization.
+Installed SDK deployment and a cold-start hardware check remain pending.
 Compact reports, EEPROM records and the dedicated image are preserved in the
 [December qualification archive](docs/baselines/20261213-qualification-evidence.md).
 

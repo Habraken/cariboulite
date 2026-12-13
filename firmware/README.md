@@ -1,5 +1,10 @@
 # Overview
 
+Reconstruction #4 requires the separate
+[board4-led1-off variant](variants/board4-led1-off/README.md). The SDK selects
+that embedded image by its EEPROM UUID and verifies LED1 is low before radio
+initialization. Rebuild and install the updated SDK to enable that selection.
+
 Register notes below were checked against the current RTL on 2026-09-16.
 Historical diagrams may describe intended features; implementation differences
 are called out explicitly. Physical timing/electrical validation remains in

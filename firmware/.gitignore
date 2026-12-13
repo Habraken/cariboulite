@@ -60,3 +60,8 @@ h-files
 *.blif
 *.json
 *.nix
+
+# Packaged, reviewed reconstruction #4 firmware and build provenance.
+!variants/board4-led1-off/cariboulite-board4-led1-off.bin
+!variants/board4-led1-off/manifest.json
+!variants/board4-led1-off/timing.json
