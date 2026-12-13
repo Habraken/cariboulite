@@ -1,0 +1,48 @@
+2026-12-13T17:21:38Z ARTIFACTS /Users/janhabraken/src/cariboulite/build/board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z
+2026-12-13T17:21:41Z READY tx session1
+2026-12-13T17:21:43Z READY rx session1
+2026-12-13T17:21:55Z RESULT {"phase":"matrix","point":1,"frequency_hz":430100000,"sample_rate_hz":1000000,"tx_power_dbm":0,"snapshots":21,"rssi_mean_dbm":-92.42857142857143,"rssi_min_dbm":-93,"rssi_max_dbm":-92,"sinad_mean_db":null,"sinad_min_db":null,"sinad_max_db":null,"sinad_valid_fraction":0.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:22:05Z RESULT {"phase":"matrix","point":2,"frequency_hz":430100000,"sample_rate_hz":1000000,"tx_power_dbm":0,"snapshots":24,"rssi_mean_dbm":-92.20833333333333,"rssi_min_dbm":-93,"rssi_max_dbm":-91,"sinad_mean_db":26.35125,"sinad_min_db":26.283,"sinad_max_db":26.47,"sinad_valid_fraction":1.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:22:05Z RELEASED complete
+Pi Zero / reconstruction #4 RX conducted S1G (RF09) check
+Run: pi0-board4-rx-s1g-20261213T172138Z
+State: complete
+TX: pi0a-trixie, original reference; RX only: pi0b-trixie, reconstruction #4.
+Nominal link attenuation: 80 dB; requested TX power: 0 dBm (uncalibrated).
+Signal: TX off, near-zero modulation carrier and 1 kHz tone; NBFM deviation setting 2500 Hz.
+Matched TX/RX sample rates; 2 s settling, 5 s measurement per point.
+Matrix points planned: 2 (zero for a pilot-only run).
+SINAD is the backend estimate over 300-3000 Hz; unavailable values remain blank.
+Transport-clean flags mean no counter increases/resets within the measurement window.
+Measurements describe the complete TX / attenuator / RX link, not calibrated receiver sensitivity.
+
+Completed matrix points: 2 / 2
+Independent raw-snapshot verification: PASS
+Receiver TX commands found: 0
+
+Rate Hz | points | points with numeric SINAD | transport flagged | RSSI mean range dBm | SINAD mean range dB
+1000000 | 2 | 1 | 0 | -92.43 to -92.21 | 26.35 to 26.35
+2026-12-13T17:22:10Z ARTIFACTS /Users/janhabraken/src/cariboulite/build/board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z
+2026-12-13T17:22:12Z READY tx session1
+2026-12-13T17:22:14Z READY rx session1
+2026-12-13T17:22:27Z RESULT {"phase":"matrix","point":1,"frequency_hz":430100000,"sample_rate_hz":1000000,"tx_power_dbm":0,"snapshots":24,"rssi_mean_dbm":-92,"rssi_min_dbm":-92,"rssi_max_dbm":-92,"sinad_mean_db":null,"sinad_min_db":null,"sinad_max_db":null,"sinad_valid_fraction":0.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:22:36Z RESULT {"phase":"matrix","point":2,"frequency_hz":430100000,"sample_rate_hz":1000000,"tx_power_dbm":0,"snapshots":24,"rssi_mean_dbm":-92.125,"rssi_min_dbm":-93,"rssi_max_dbm":-91,"sinad_mean_db":27.240000000000002,"sinad_min_db":27.171,"sinad_max_db":27.347,"sinad_valid_fraction":1.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:22:37Z RELEASED complete
+Pi Zero / reconstruction #4 TX conducted S1G (RF09) check
+Run: pi0-board4-tx-s1g-20261213T172210Z
+State: complete
+TX: pi0b-trixie, reconstruction #4; RX only: pi0a-trixie, original reference.
+Nominal link attenuation: 80 dB; requested TX power: 0 dBm (uncalibrated).
+Signal: TX off, near-zero modulation carrier and 1 kHz tone; NBFM deviation setting 2500 Hz.
+Matched TX/RX sample rates; 2 s settling, 5 s measurement per point.
+Matrix points planned: 2 (zero for a pilot-only run).
+SINAD is the backend estimate over 300-3000 Hz; unavailable values remain blank.
+Transport-clean flags mean no counter increases/resets within the measurement window.
+Measurements describe the complete TX / attenuator / RX link, not calibrated receiver sensitivity.
+
+Completed matrix points: 2 / 2
+Independent raw-snapshot verification: PASS
+Receiver TX commands found: 0
+
+Rate Hz | points | points with numeric SINAD | transport flagged | RSSI mean range dBm | SINAD mean range dB
+1000000 | 2 | 1 | 0 | -92.12 to -92.00 | 27.24 to 27.24

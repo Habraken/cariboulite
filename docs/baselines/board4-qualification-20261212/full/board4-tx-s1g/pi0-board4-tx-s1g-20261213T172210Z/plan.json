@@ -1,0 +1,88 @@
+{
+  "tx_host": "pi0b-trixie",
+  "tx_ip": "192.168.6.69",
+  "tx_board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "rx_host": "pi0a-trixie",
+  "rx_ip": "192.168.6.37",
+  "rx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+  "rx_tx_forbidden": true,
+  "frequencies": [
+    {
+      "frequency_hz": 430100000,
+      "reason": "S1G check",
+      "bands": [
+        "amateur-70cm"
+      ]
+    }
+  ],
+  "sample_rates_hz": [
+    4000000,
+    2000000,
+    1333333,
+    1000000,
+    800000,
+    666667,
+    500000,
+    400000
+  ],
+  "rate_pairing": "matched TX/RX rates",
+  "power_endpoints_dbm": [
+    -12,
+    9
+  ],
+  "mode": "nbfm",
+  "tone_hz": 1000,
+  "tone_amplitude": 0.4,
+  "tx_deviation_hz": 2500,
+  "settle_seconds": 2,
+  "measure_seconds": 5,
+  "upper_frequency_exclusive_hz": 6000000000,
+  "rx_squelch": "disabled",
+  "record": [
+    "RSSI",
+    "SINAD",
+    "SINAD validity",
+    "RX and TX transport counters",
+    "actual configuration",
+    "board identity",
+    "software hashes"
+  ],
+  "tx_board_label": "repaired device #2",
+  "rx_board_label": "original reference",
+  "oscillator_repair": "Operator reports replacement with correct 125 MHz U25; no timing workaround",
+  "diagnostic_preload": false,
+  "tx_power_dbm": 0,
+  "attenuation_db_nominal": 80,
+  "power_levels_dbm": [
+    0
+  ],
+  "dut_u25_mhz": 125,
+  "dut_u25_evidence": "Operator confirmed 125 MHz part fitted on 2026-12-09",
+  "conducted_connectors": "S1G to S1G",
+  "channel": "RF09",
+  "status": "authorized",
+  "run": "pi0-board4-tx-s1g-20261213T172210Z",
+  "maximum_measure_seconds": 12,
+  "points": [
+    {
+      "point": 1,
+      "frequency_hz": 430100000,
+      "sample_rate_hz": 1000000,
+      "frequency_reason": "carrier",
+      "bands": [
+        "amateur-70cm"
+      ],
+      "tone_amplitude": 1e-06
+    },
+    {
+      "point": 2,
+      "frequency_hz": 430100000,
+      "sample_rate_hz": 1000000,
+      "frequency_reason": "tone",
+      "bands": [
+        "amateur-70cm"
+      ],
+      "tone_amplitude": 0.4
+    }
+  ]
+}

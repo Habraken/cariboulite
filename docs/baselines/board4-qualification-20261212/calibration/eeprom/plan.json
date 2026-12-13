@@ -1,0 +1,43 @@
+{
+  "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "host": "pi0b-trixie",
+  "eeprom": "/sys/bus/i2c/devices/0-0050/eeprom",
+  "image_sha256": {
+    "before.bin": "a191dd25f1cb569fe3315132346fb334869edc88c4061f8d3ab7e59d528646e4",
+    "with-rx.bin": "93e5b25db339bffa81a3e76c9328f4928c158d3537c481f0ff80037b06bc3b20",
+    "with-rx-tx.bin": "62d588973104ac224334a429285e4f139a7d9d05fcadca26422f17a6c744606a"
+  },
+  "decoded": {
+    "RX": {
+      "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+      "channel": "HiF",
+      "direction": "RX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        160700000,
+        1124900000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": -301.1978120495326,
+        "error_ppm": -0.8373578706251816
+      }
+    },
+    "TX": {
+      "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+      "channel": "HiF",
+      "direction": "TX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        30100000,
+        1900000000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": -19.1904314999175,
+        "error_ppm": -0.8638068595446318
+      }
+    }
+  },
+  "write_performed": false,
+  "selection_reason": "Initial RX affine fit had lower fresh-validation error than later refit; TX affine selected by measured fit improvement.",
+  "provisional_acceptance": "Operator authorized programming despite recorded bench-limit exceptions."
+}

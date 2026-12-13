@@ -1,0 +1,26 @@
+2026-12-13T17:27:19Z ARTIFACTS /Users/janhabraken/src/cariboulite/build/board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z
+2026-12-13T17:27:21Z READY tx session1
+2026-12-13T17:27:23Z READY rx session1
+2026-12-13T17:27:36Z RESULT {"phase":"preflight","point":-1,"frequency_hz":430100000,"sample_rate_hz":666667,"tx_power_dbm":0,"snapshots":24,"rssi_mean_dbm":-79,"rssi_min_dbm":-80,"rssi_max_dbm":-78,"sinad_mean_db":27.153458333333333,"sinad_min_db":27.017,"sinad_max_db":27.251,"sinad_valid_fraction":1.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:27:36Z PREFLIGHT_COMPLETE
+2026-12-13T17:27:45Z RESULT {"phase":"matrix","point":1,"frequency_hz":300000000,"sample_rate_hz":666667,"tx_power_dbm":0,"snapshots":24,"rssi_mean_dbm":-77.125,"rssi_min_dbm":-78,"rssi_max_dbm":-77,"sinad_mean_db":27.417833333333334,"sinad_min_db":27.331,"sinad_max_db":27.472,"sinad_valid_fraction":1.0,"transport_clean":true,"rx_new_errors":0,"tx_new_errors":0}
+2026-12-13T17:27:46Z RELEASED complete
+Pi Zero / reconstruction #4 TX conducted NBFM frequency and sample-rate sweep
+Run: pi0-board4-tx-300-recheck-20261213T172719Z
+State: complete
+TX: pi0b-trixie, reconstruction #4; RX only: pi0a-trixie, original reference.
+Nominal link attenuation: 80 dB; requested TX power: 0 dBm (uncalibrated).
+Signal: 1 kHz tone, amplitude 0.4; NBFM deviation setting 2500 Hz.
+Matched TX/RX sample rates; 2 s settling, 5 to 12 s measurement per point.
+At least 15 fresh paired snapshots required in every retained window.
+Matrix points planned: 1 (zero for a pilot-only run).
+SINAD is the backend estimate over 300-3000 Hz; unavailable values remain blank.
+Transport-clean flags mean no counter increases/resets within the measurement window.
+Measurements describe the complete TX / attenuator / RX link, not calibrated receiver sensitivity.
+
+Completed matrix points: 1 / 1
+Independent raw-snapshot verification: PASS
+Receiver TX commands found: 0
+
+Rate Hz | points | points with numeric SINAD | transport flagged | RSSI mean range dBm | SINAD mean range dB
+666667 | 1 | 1 | 0 | -77.12 to -77.12 | 27.42 to 27.42

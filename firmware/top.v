@@ -6,7 +6,9 @@
 `include "lvds_tx.v"
 `include "complex_fifo.v"
 
-module top (
+module top #(
+    parameter FORCE_LED1_OFF = 1'b0
+) (
     input i_glob_clock,
     input i_rst_b,
 
@@ -232,7 +234,7 @@ module top (
   wire [3:0] tx_sample_gap;
 
   // IO CTRL
-  io_ctrl io_ctrl_ins (
+  io_ctrl #(.FORCE_LED1_OFF(FORCE_LED1_OFF)) io_ctrl_ins (
       .i_rst_b(i_rst_b),
       .i_sys_clk(w_clock_sys),
       .i_ioc(w_ioc),

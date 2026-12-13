@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "errors": [],
+  "matrix_points": 1376,
+  "host_audits": {
+    "rx": [
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/resume1033-2/rx/metadata.json",
+        "binary_sha256": "e7619295d0f6c5847ed6d01a4fe5317cfefd01af0b0a836ff2b80b1953cf0778",
+        "library_sha256": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7",
+        "led1_off_verified": true
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/session1/rx/metadata.json",
+        "binary_sha256": "e7619295d0f6c5847ed6d01a4fe5317cfefd01af0b0a836ff2b80b1953cf0778",
+        "library_sha256": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7",
+        "led1_off_verified": true
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/resume1030-2/rx/metadata.json",
+        "binary_sha256": "e7619295d0f6c5847ed6d01a4fe5317cfefd01af0b0a836ff2b80b1953cf0778",
+        "library_sha256": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7",
+        "led1_off_verified": true
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T124234Z/session1/rx/metadata.json",
+        "binary_sha256": "e7619295d0f6c5847ed6d01a4fe5317cfefd01af0b0a836ff2b80b1953cf0778",
+        "library_sha256": "337f795fba874217c2a817d49bfd1bf579c4af9f7a9829094b11f5cca2f537c7",
+        "led1_off_verified": true
+      }
+    ],
+    "tx": [
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/resume1033-2/tx/metadata.json",
+        "binary_sha256": "1550fc9175968ee72289041a6ec85fe08e3781e49dab78fce5ec50dc8473e9a4",
+        "library_sha256": "f0a1f8dbfdf8a2b7c3c4408661fa47fbfca78fb7f20b1783619e32b2070e2abb"
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/session1/tx/metadata.json",
+        "binary_sha256": "1550fc9175968ee72289041a6ec85fe08e3781e49dab78fce5ec50dc8473e9a4",
+        "library_sha256": "f0a1f8dbfdf8a2b7c3c4408661fa47fbfca78fb7f20b1783619e32b2070e2abb"
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T094643Z/resume1030-2/tx/metadata.json",
+        "binary_sha256": "1550fc9175968ee72289041a6ec85fe08e3781e49dab78fce5ec50dc8473e9a4",
+        "library_sha256": "f0a1f8dbfdf8a2b7c3c4408661fa47fbfca78fb7f20b1783619e32b2070e2abb"
+      },
+      {
+        "path": "pi0-board4-rx-matrix-20261213T124234Z/session1/tx/metadata.json",
+        "binary_sha256": "1550fc9175968ee72289041a6ec85fe08e3781e49dab78fce5ec50dc8473e9a4",
+        "library_sha256": "f0a1f8dbfdf8a2b7c3c4408661fa47fbfca78fb7f20b1783619e32b2070e2abb"
+      }
+    ]
+  },
+  "planned_points": 1376,
+  "total_result_rows": 1386,
+  "raw_paired_snapshots": 31731,
+  "transport_flagged": [],
+  "recovered_setup_failures": [
+    {
+      "point": 1030,
+      "frequency_hz": 5900000000,
+      "sample_rate_hz": 666667,
+      "frequency_reason": "base-grid",
+      "bands": [],
+      "attempt": 1,
+      "error": "Too few fresh paired snapshots: 14"
+    },
+    {
+      "point": 1033,
+      "frequency_hz": 30000000,
+      "sample_rate_hz": 500000,
+      "frequency_reason": "endpoint",
+      "bands": [],
+      "attempt": 1,
+      "error": "Too few fresh paired snapshots: 13"
+    },
+    {
+      "point": 1033,
+      "frequency_hz": 30000000,
+      "sample_rate_hz": 500000,
+      "frequency_reason": "endpoint",
+      "bands": [],
+      "attempt": 2,
+      "error": "Too few fresh paired snapshots: 14"
+    }
+  ]
+}

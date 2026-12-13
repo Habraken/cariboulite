@@ -1,0 +1,10 @@
+Status socket: /tmp/cl-e80657016de6-rx/status.sock
+Control socket: /tmp/cl-e80657016de6-rx/control.sock
+12-13 19:39:22.549 15763 15763 I [0;36mFPGA caribou_fpga_program_to_fpga@caribou_fpga.c:224 FPGA already operational - not programming (use 'force_prog=true' to force update)[0;37m
+12-13 19:39:23.316 15763 15763 I [0;36mCARIBOULITE Setup cariboulite_init_driver_minimal@cariboulite_setup.c:711 Loaded EEPROM HiF RX frequency calibration for c2440a8d-3852-4c44-b96f-1b64a962e7dc[0;37m
+12-13 19:39:23.316 15763 15763 I [0;36mCARIBOULITE Setup cariboulite_init_driver_minimal@cariboulite_setup.c:713 Loaded EEPROM HiF TX frequency calibration for c2440a8d-3852-4c44-b96f-1b64a962e7dc[0;37m
+RX idle: RF24 430.100000 MHz, 1000000 S/s, NBFM. Ctrl+C stops the backend.
+ALSA: opened null, 1ch, S16_LE, 48000 Hz, period 480, buffer 4586 frames
+[scheduling] th=547760079200 actual=SCHED_OTHER/0 affinity=0 requested=FIFO/46 cpu=0 selected=0 rt_error=1 fallback_error=0 affinity_error=0 mlock=attempted mlock_error=0 query_error=0
+[scheduling] th=547751625056 actual=SCHED_OTHER/0 affinity=1 requested=FIFO/55 cpu=1 selected=1 rt_error=1 fallback_error=0 affinity_error=0 mlock=attempted mlock_error=0 query_error=0
+[scheduling] th=547743170912 actual=SCHED_OTHER/0 affinity=2 requested=FIFO/70 cpu=2 selected=2 rt_error=1 fallback_error=0 affinity_error=0 mlock=attempted mlock_error=0 query_error=0

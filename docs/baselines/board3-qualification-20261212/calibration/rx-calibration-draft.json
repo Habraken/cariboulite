@@ -1,0 +1,16 @@
+{
+  "board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+  "channel": "HiF",
+  "direction": "RX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    160700000,
+    1124900000
+  ],
+  "actual_tuner_model": {
+    "offset_hz": -272.3639140506375,
+    "error_ppm": -0.8476474397844882
+  },
+  "status": "provisional",
+  "validation": "repeat-validation.json"
+}

@@ -1,0 +1,41 @@
+{
+  "board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+  "host": "pi0b-trixie",
+  "eeprom": "/sys/bus/i2c/devices/0-0050/eeprom",
+  "image_sha256": {
+    "before.bin": "7543f5c481f0680f5e46a2b2bf0fd4c5fcf096731eac4b2705ab8bf567e400fe",
+    "with-rx.bin": "5532f5f8912e811306d9583a9647ee5ef36d576ed59287f00882462d8ab065aa",
+    "with-rx-tx.bin": "e555537f5264a2e35292ba6da90002bb1dc7f14c6dbd159e87dc19a8fbf84f4a"
+  },
+  "decoded": {
+    "RX": {
+      "board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+      "channel": "HiF",
+      "direction": "RX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        160700000,
+        1124900000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": -272.3639140506375,
+        "error_ppm": -0.8476474397844882
+      }
+    },
+    "TX": {
+      "board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+      "channel": "HiF",
+      "direction": "TX",
+      "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+      "measured_reference_range_hz": [
+        30100000,
+        1900000000
+      ],
+      "actual_tuner_model": {
+        "offset_hz": 0.0,
+        "error_ppm": -0.8537516857128088
+      }
+    }
+  },
+  "write_performed": false
+}

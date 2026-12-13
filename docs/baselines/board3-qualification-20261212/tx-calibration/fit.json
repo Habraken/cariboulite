@@ -1,0 +1,158 @@
+{
+  "board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+  "channel": "HiF (RF24)",
+  "direction": "TX",
+  "conversion_region": "low converted",
+  "formula": "indicated_hz = offset_hz + register_hz * (1 + error_ppm * 1e-6)",
+  "fit_method": "Least squares, with one median per requested frequency and error relative to the register-derived frequency",
+  "measured_span_hz": [
+    30100000,
+    1900000000
+  ],
+  "affine": {
+    "offset_hz": -5.676275543388777,
+    "error_ppm": -0.8490765581992843,
+    "rms_residual_hz": 6.675276429376208,
+    "max_abs_residual_hz": 12.393091874474294
+  },
+  "ppm_only": {
+    "offset_hz": 0.0,
+    "error_ppm": -0.8537516857128088,
+    "rms_residual_hz": 7.764654373838353,
+    "max_abs_residual_hz": 16.05859508142987
+  },
+  "points": [
+    {
+      "requested_hz": 30100000,
+      "register_hz": 30099998.474121094,
+      "indicated_hz": 30099973.311118558,
+      "error_vs_requested_hz": -26.688881441950798,
+      "error_vs_register_hz": -25.163002535700798,
+      "window_min_error_hz": -27.472087904810905,
+      "window_max_error_hz": -26.185189951211214,
+      "captures": 1,
+      "affine_residual_hz": 6.070476113898426,
+      "ppm_only_residual_hz": 0.5349219015330569
+    },
+    {
+      "requested_hz": 50000000,
+      "register_hz": 50000000.0,
+      "indicated_hz": 49999957.66259418,
+      "error_vs_requested_hz": -42.33740582317114,
+      "error_vs_register_hz": -42.33740582317114,
+      "window_min_error_hz": -44.15335027128458,
+      "window_max_error_hz": -41.557115241885185,
+      "captures": 1,
+      "affine_residual_hz": 5.792697630181856,
+      "ppm_only_residual_hz": 0.3501784624693016
+    },
+    {
+      "requested_hz": 100000000,
+      "register_hz": 100000000.0,
+      "indicated_hz": 99999913.77459693,
+      "error_vs_requested_hz": -86.22540307044983,
+      "error_vs_register_hz": -86.22540307044983,
+      "window_min_error_hz": -89.6966710537672,
+      "window_max_error_hz": -85.18088963627815,
+      "captures": 1,
+      "affine_residual_hz": 4.3585282928673905,
+      "ppm_only_residual_hz": -0.8502344991689483
+    },
+    {
+      "requested_hz": 150000000,
+      "register_hz": 150000000.0,
+      "indicated_hz": 149999868.98200032,
+      "error_vs_requested_hz": -131.01799967885017,
+      "error_vs_register_hz": -131.01799967885017,
+      "window_min_error_hz": -133.97484490275383,
+      "window_max_error_hz": -126.30864065885544,
+      "captures": 1,
+      "affine_residual_hz": 2.0197595944312354,
+      "ppm_only_residual_hz": -2.955246821928853
+    },
+    {
+      "requested_hz": 250000000,
+      "register_hz": 250000000.0,
+      "indicated_hz": 249999780.6859987,
+      "error_vs_requested_hz": -219.31400129199028,
+      "error_vs_register_hz": -219.31400129199028,
+      "window_min_error_hz": -222.06701403856277,
+      "window_max_error_hz": -211.2093427479267,
+      "captures": 1,
+      "affine_residual_hz": -1.3685861987804344,
+      "ppm_only_residual_hz": -5.876079863788078
+    },
+    {
+      "requested_hz": 430100000,
+      "register_hz": 430099998.4741211,
+      "indicated_hz": 430099615.2169273,
+      "error_vs_requested_hz": -384.7830726802349,
+      "error_vs_register_hz": -383.25719380378723,
+      "window_min_error_hz": -428.8343027830124,
+      "window_max_error_hz": -352.7296016216278,
+      "captures": 2,
+      "affine_residual_hz": -12.393091874474294,
+      "ppm_only_residual_hz": -16.05859508142987
+    },
+    {
+      "requested_hz": 500000000,
+      "register_hz": 500000000.0,
+      "indicated_hz": 499999564.009637,
+      "error_vs_requested_hz": -435.9903630018234,
+      "error_vs_register_hz": -435.9903630018234,
+      "window_min_error_hz": -442.7439720630646,
+      "window_max_error_hz": -420.0216666460037,
+      "captures": 1,
+      "affine_residual_hz": -5.775808358792517,
+      "ppm_only_residual_hz": -9.114520145419021
+    },
+    {
+      "requested_hz": 800000000,
+      "register_hz": 800000000.0,
+      "indicated_hz": 799999307.0821748,
+      "error_vs_requested_hz": -692.9178252220154,
+      "error_vs_register_hz": -692.9178252220154,
+      "window_min_error_hz": -705.8734593391418,
+      "window_max_error_hz": -668.7539808750153,
+      "captures": 1,
+      "affine_residual_hz": -7.980303119199107,
+      "ppm_only_residual_hz": -9.916476651768335
+    },
+    {
+      "requested_hz": 1124900000,
+      "register_hz": 1124900001.525879,
+      "indicated_hz": 1124899048.6677055,
+      "error_vs_requested_hz": -951.3322944641113,
+      "error_vs_register_hz": -952.8581733703613,
+      "window_min_error_hz": -984.7737789154053,
+      "window_max_error_hz": -931.7078745365143,
+      "captures": 1,
+      "affine_residual_hz": 7.944323786990367,
+      "ppm_only_residual_hz": 7.527099190699005
+    },
+    {
+      "requested_hz": 1500000000,
+      "register_hz": 1500000000.0,
+      "indicated_hz": 1499998715.0438588,
+      "error_vs_requested_hz": -1284.9561412334442,
+      "error_vs_register_hz": -1284.9561412334442,
+      "window_min_error_hz": -1307.025302886963,
+      "window_max_error_hz": -1231.578846693039,
+      "captures": 1,
+      "affine_residual_hz": -5.665028391128999,
+      "ppm_only_residual_hz": -4.328612664231059
+    },
+    {
+      "requested_hz": 1900000000,
+      "register_hz": 1900000000.0,
+      "indicated_hz": 1899998388.0752964,
+      "error_vs_requested_hz": -1611.9247035980225,
+      "error_vs_register_hz": -1611.9247035980225,
+      "window_min_error_hz": -1645.603003025055,
+      "window_max_error_hz": -1557.8413100242615,
+      "captures": 1,
+      "affine_residual_hz": 6.997032524006499,
+      "ppm_only_residual_hz": 10.203499256314217
+    }
+  ]
+}

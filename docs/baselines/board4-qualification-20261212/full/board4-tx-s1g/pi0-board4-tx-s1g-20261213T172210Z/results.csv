@@ -1,0 +1,3 @@
+phase,point,frequency_hz,sample_rate_hz,tx_power_dbm,snapshots,rssi_mean_dbm,rssi_min_dbm,rssi_max_dbm,sinad_mean_db,sinad_min_db,sinad_max_db,sinad_valid_fraction,transport_clean,rx_new_errors,tx_new_errors
+matrix,1,430100000,1000000,0,24,-92,-92,-92,,,,0.0,True,0,0
+matrix,2,430100000,1000000,0,24,-92.125,-93,-91,27.240000000000002,27.171,27.347,1.0,True,0,0

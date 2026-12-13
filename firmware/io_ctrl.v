@@ -1,4 +1,6 @@
-module io_ctrl
+module io_ctrl #(
+    parameter FORCE_LED1_OFF = 1'b0
+)
 (
     input               i_rst_b,
 	input               i_sys_clk,        // FPGA Clock
@@ -90,7 +92,7 @@ module io_ctrl
     // LOGICAL SIGNAL ASSIGNMENTS
     //=========================================================================
     assign o_led0 = led0_state;
-    assign o_led1 = led1_state;
+    assign o_led1 = FORCE_LED1_OFF ? 1'b0 : led1_state;
     //assign o_pmod = pmod_state;
 
     // Analog interfaces
@@ -134,7 +136,7 @@ module io_ctrl
                         //----------------------------------------------
                         ioc_dig_pin: begin
                             o_data_out[0] <= led0_state;
-                            o_data_out[1] <= led1_state;
+                            o_data_out[1] <= o_led1;
                             o_data_out[6:3] <= i_config;
                             o_data_out[7] <= i_button;
                         end

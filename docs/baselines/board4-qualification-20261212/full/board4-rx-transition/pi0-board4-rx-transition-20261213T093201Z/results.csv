@@ -1,0 +1,5 @@
+phase,point,frequency_hz,sample_rate_hz,tx_power_dbm,snapshots,rssi_mean_dbm,rssi_min_dbm,rssi_max_dbm,sinad_mean_db,sinad_min_db,sinad_max_db,sinad_valid_fraction,transport_clean,rx_new_errors,tx_new_errors
+preflight,-1,430100000,1000000,0,24,-78.29166666666667,-79,-78,26.656458333333333,26.601,26.723,1.0,True,0,0
+matrix,1,250000000,1000000,0,20,-76.2,-77,-76,21.16715,21.115,21.245,1.0,True,0,0
+matrix,2,300000000,1000000,0,22,-77.18181818181819,-78,-77,26.643045454545454,26.569,26.688,1.0,True,0,0
+matrix,3,350000000,1000000,0,24,-78.04166666666667,-79,-78,26.175666666666668,26.104,26.226,1.0,True,0,0

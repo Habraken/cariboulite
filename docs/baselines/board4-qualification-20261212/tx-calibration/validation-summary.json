@@ -1,0 +1,52 @@
+{
+  "model": "affine",
+  "uncorrected_rms_hz": 745.3419800820311,
+  "corrected_rms_hz": 58.44663201620795,
+  "results": [
+    {
+      "target_hz": 145500000,
+      "corrected_command_hz": 145500145,
+      "command_adjustment_hz": 145,
+      "uncorrected_error_hz": -125.77686661481857,
+      "corrected_error_hz": 22.219131767749786,
+      "corrected_window_min_error_hz": 21.321545243263245,
+      "corrected_window_max_error_hz": 23.957367420196533
+    },
+    {
+      "target_hz": 430100000,
+      "corrected_command_hz": 430100391,
+      "command_adjustment_hz": 391,
+      "uncorrected_error_hz": -362.53576481342316,
+      "corrected_error_hz": 32.59668850898743,
+      "corrected_window_min_error_hz": 30.17628574371338,
+      "corrected_window_max_error_hz": 35.92840927839279
+    },
+    {
+      "target_hz": 433500000,
+      "corrected_command_hz": 433500394,
+      "command_adjustment_hz": 394,
+      "uncorrected_error_hz": -360.78424990177155,
+      "corrected_error_hz": 34.56155472993851,
+      "corrected_window_min_error_hz": 33.580794751644135,
+      "corrected_window_max_error_hz": 36.908839762210846
+    },
+    {
+      "target_hz": 915000000,
+      "corrected_command_hz": 915000810,
+      "command_adjustment_hz": 810,
+      "uncorrected_error_hz": -752.5086939334869,
+      "corrected_error_hz": 60.2679340839386,
+      "corrected_window_min_error_hz": 57.41253221035004,
+      "corrected_window_max_error_hz": 64.21457350254059
+    },
+    {
+      "target_hz": 1700000000,
+      "corrected_command_hz": 1700001488,
+      "command_adjustment_hz": 1488,
+      "uncorrected_error_hz": -1390.6785128116608,
+      "corrected_error_hz": 103.42671370506287,
+      "corrected_window_min_error_hz": 97.58578872680664,
+      "corrected_window_max_error_hz": 107.07648181915283
+    }
+  ]
+}

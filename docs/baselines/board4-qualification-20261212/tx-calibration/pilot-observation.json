@@ -1,0 +1,17 @@
+{
+  "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "ppm_verified_zero": true,
+  "carrier_step_hz": 507.4327046275139,
+  "register_step_hz": 499.725341796875,
+  "step_error_hz": 7.7073628306388855,
+  "repeat_change_hz": 59.01983880996704,
+  "repeat_limit_hz": 25,
+  "repeatability_passed": false,
+  "step_passed": true,
+  "source_off": {
+    "on_median_db": -33.50275342042504,
+    "off_p95_db": -80.3970348971518,
+    "reduction_db": 46.89428147672676,
+    "passed": true
+  }
+}

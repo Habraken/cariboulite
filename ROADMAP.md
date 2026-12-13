@@ -1,21 +1,40 @@
 # CaribouLite development roadmap
 
 Originally recorded from Jan's backlog on 16 September 2026. Updated on
-11 December 2026 against `dev-fpga-pa-control` at `814957e`. The original
+13 December 2026 against `dev-fpga-pa-control` at `1957147`, including
+the current bench results and local LED1 firmware changes. The original
 item numbers remain the tracking identifiers. A checked item records a
 completed deliverable or check within the scope of its evidence. See the
-[progress review](#progress-review--2026-12-11) for a summary of milestones A–I.
+[progress review](#progress-review--2026-12-13) for a summary of milestones A–I.
 
 ## Frequency calibration and bench follow-up
 
 The SDK loads separate UUID-bound RX and TX EEPROM records and applies
 correction within their measured low-converted HiF bounds. The measured ranges
 are 160.7–1124.9 MHz for RX and 30.1–1900 MHz for TX on the original board and
-reconstructions #1 and #2. The records use a 2495 MHz modem IF and 32 MHz mixer
+reconstructions #1, #2, #3 and #4. The records use a 2495 MHz modem IF and 32 MHz mixer
 reference. The [device calibration registry](docs/device-calibration-registry.md)
 links coefficients, provenance, readbacks and post-activation results. The
 [qualification and calibration runbook](docs/board-qualification-and-calibration.md)
 covers RF measurements, EEPROM backup, programming and verification.
+
+### Board status — 13 December 2026
+
+| Board | HiF qualification | Frequency correction and operating status | Next unfinished work |
+| --- | --- | --- | --- |
+| Original | Bench reference for reciprocal tests | RX/TX EEPROM records verified. Operational on RF24. | Extended frequency-region and station acceptance work. |
+| Reconstruction #1 | Both 1,376-point matrices complete. S1G passed in both directions. | RX/TX EEPROM records verified after reboot. Accepted on the conducted 430.100 MHz setup. Later absolute-frequency checks exceeded bench limits. | Extended frequency-region and station acceptance work. |
+| Reconstruction #2 | Both 1,376-point matrices complete after repair. | RX/TX EEPROM records verified. CW checks passed at 430.100 MHz. | Extended frequency-region and station acceptance work. |
+| Reconstruction #3 | Both 1,376-point HiF matrices complete. RF09/S1G failed in both directions. | Provisional RX/TX records programmed and verified. Bidirectional CW passed at 430.100 MHz without retuning. Jan accepted RF24 operation for current use. | RF09 fault remains open. Bench frequency-limit exceptions are retained below. |
+| Reconstruction #4 | Both 1,376-point HiF matrices verified. S1G passed in both directions. LED1 held low in FPGA. The flagged HiF TX point passed a clean repeat. | Provisional RX/TX records programmed and verified through EEPROM and SDK. Both fits exceeded bench error limits. | Manual TX tests passed. Frequency drift remains observed; RX manual acceptance and drift characterization remain open. |
+| Reconstruction #5 | DOA. Jan reports no communication with the FPGA. | Qualification and calibration blocked. | Restore FPGA communication before qualification. |
+
+#4 must use the FPGA image that holds LED1 low throughout all tests and
+calibration, including resets and RX/TX transitions. Reload that image after
+power loss or FPGA reprogramming. The current image is loaded in volatile
+FPGA memory. Full-sweep completion and verification precede calibration.
+Compact reports, EEPROM records and the dedicated image are preserved in the
+[December qualification archive](docs/baselines/20261213-qualification-evidence.md).
 
 - [x] Implement the UUID-bound EEPROM format, programming and readback tools,
   and direction-specific runtime correction for eligible low-converted HiF
@@ -32,27 +51,126 @@ covers RF measurements, EEPROM backup, programming and verification.
   and [9 December TX record](docs/baselines/20261209-original-hif-tx-calibration/original-hif-tx-calibration.json)
   retain each fit and its test conditions. The [4 December 50–500 MHz measurements](docs/baselines/20261204-board2-tx-frequency/analysis.json)
   are earlier exploratory evidence for #2.
-- [x] Fit and install both records on #1. Full EEPROM readback and SDK loading
-  passed after reboot. Post-reboot RX and TX errors exceeded the bench limits.
-  See the [10 December verification](docs/device-calibration-registry.md#eeprom-verification).
+- [x] Fit and install both records on #1. The Pi rebooted successfully and
+  both records passed EEPROM readback and SDK loading. The earlier
+  10 December RF spot checks exceeded the absolute frequency-accuracy limits
+  used for that measurement session. TX was already outside that limit before
+  reboot, and the RSP2pro also showed the observed RX frequency steps. See
+  the [calibration registry](docs/device-calibration-registry.md#eeprom-verification),
+  [TX spot checks](docs/baselines/20261210-board1-hif-tx-calibration/board1-hif-tx-calibration.json)
+  and [RX reference cross-check](docs/baselines/20261210-board1-hif-rx-calibration/rx-drift-30min-20261210.json).
 - [x] Confirm clear native CW at 430.100 MHz with #2 transmitting and the
   original receiving after #2's TX record was activated. The earlier
   [relative alignment run](docs/baselines/20261128-cw-receive/README.md) needed
   about +812 Hz of receiver fine tuning on that fixture.
 - [x] Repeat conducted playback level measurements on the original and #1
   in both directions. The 11 December run used 430.100 MHz, 1 MS/s and a
-  nominal 80 dB HiF link. The results informed the
+  nominal 80 dB HiF link, with both boards' EEPROM corrections active. Based
+  on this test, Jan considers #1 calibrated and working as intended on the
+  conducted setup. The results informed the
   [shared HiF playback trims](docs/rx-audio-levels.md#shared-hif-defaults--2026-12-11).
+- [x] Check native CW at 430.100 MHz from the original to #1 on 11 December.
+  With both EEPROM records active, a three-second pulse through the native
+  TX modulator used the nominal 80 dB HiF link, 1 MS/s and 0 dBm reported TX
+  power. With a 500 Hz filter, 600 Hz listening pitch, 0 dB volume and the
+  +12.95 dB HiF CW trim, #1 measured a +21 Hz relative carrier offset, a
+  621 Hz audio tone, −22.9 dBFS RMS and −19.8 dBFS peak. The TX writer
+  reported zero errors and underruns. Both test processes exited cleanly.
+- [x] Check reverse native CW at 430.100 MHz from the original to #2 on
+  11 December. After ten minutes powered on, #2 received the same three-second
+  native CW pulse with both boards' EEPROM corrections active and the same
+  link, power, rate and playback settings as the #1 test. The IQ carrier was
+  +50 Hz relative to the receiver's nominal centre, inside the 500 Hz filter.
+  The recovered tone measured 644 Hz at −21.2 dBFS RMS and −18.1 dBFS peak,
+  about 1.7 dB louder than #1 at the same trim. The receiver Pi's CPU sensor
+  read 42.4 °C at startup. TX writer errors and underruns, RX reader errors,
+  queue drops, playback underruns and clipped output samples were all zero.
+  Both test processes exited cleanly.
+  The repeat at 27 minutes powered on also passed. The relative carrier offset
+  was +7.5 Hz, the recovered tone was 608 Hz, and the level was −22.0 dBFS RMS
+  and −19.0 dBFS peak. The receiver Pi CPU read 46.2 °C. The same counters
+  stayed at zero and both test processes exited cleanly.
 
-### Bench work remaining
+### Reconstruction #3 results and remaining bench work
 
-- [ ] Investigate #1's post-reboot errors and observed frequency steps. Repeat
-  RX and TX validation after warm-up and reboot, compare active correction
-  with nominal tuning, and test that records follow the board between Pis.
-- [ ] Check the reverse native CW path at 430.100 MHz with the original
-  transmitting and #2 receiving. Confirm carrier centre in IQ and check pitch
-  and steady key-down RMS/peak against the earlier centred replay and the
-  current playback trims. Record power, attenuation, rate, filter and volume.
+- [ ] Repeat reconstruction #2's full reciprocal HiF RX and TX frequency/rate
+  sweeps through a nominal 80 dB attenuated link to the original board.
+  Match the #1/#3 settings, including 0 dBm requested TX power, the
+  172-frequency grid and all eight native rates. Retain the earlier 90 dB
+  results and compare RSSI, SINAD and transport counters at matched points,
+  including the 1 MS/s comparison.
+- [ ] Run additional reciprocal HiF sweeps around 2.4 GHz on the original
+  and each operational reconstruction, using the original as the common
+  counterpart. Use 1 MS/s, 0 dBm requested TX power, the nominal 80 dB link,
+  and the same NBFM tone and receiver settings for each board.
+  The planned grid is 2300–2500 MHz in 1 MHz steps, supplemented by
+  100 kHz steps from 2399–2401 MHz and points 100 kHz either side of the
+  2385 and 2495 MHz RF path boundaries. This gives 223 distinct frequencies
+  per direction. Record RSSI, SINAD availability and transport counters,
+  and compare matched frequencies in both directions. Keep #4's LED1
+  forced off. Run this focused test after the current full HiF qualification
+  stage. The USB/LSB/CW TX spectrum measurements under milestone H provide
+  the additional mode-specific acceptance evidence.
+- [x] Qualify reconstruction #3's HiF operation, install its provisional RX/TX
+  corrections and confirm bidirectional CW at 430.100 MHz. Jan accepted this
+  scope for current use, with the RF09 failure and bench frequency-limit
+  exceptions recorded below. The
+  [board runbook](docs/board-qualification-and-calibration.md) defines the
+  measurement stages. On 12 December,
+  Jan confirmed the specified 125 MHz U25. The uncalibrated HiF RX CW check at
+  430.100 MHz measured a +625 Hz relative carrier offset, outside the 500 Hz
+  filter. The reverse NBFM TX pilot at 430.100 MHz, 1 MS/s and 0 dBm on the
+  nominal 80 dB HiF link passed with 24.3 dB mean SINAD and no new transport
+  errors. Both reciprocal HiF matrices subsequently completed all 1,376
+  points per direction and passed independent verification with zero
+  transport flags. The initial RF09/RF09 check selected the wrong route on
+  #3. The physical link connected the original's S1G port to #3's HiF port.
+  With the software routes matched to those ports, the 80 dB mixed-link check
+  passed at 430.100 MHz and 1 MS/s. Mean SINAD was 24.5 dB from the original
+  to #3 and 24.7 dB in reverse, with zero new transport errors.
+  After moving only #3's end to S1G, the dedicated RF09/RF09 check failed in
+  both directions. Mean tone SINAD was 5.5 dB from the original to #3 and
+  3.1 dB in reverse. The forward run missed the carrier threshold. The
+  reverse carrier window logged 14 playback-queue drops on the original.
+  Both radios released. Record this as a qualification failure associated
+  with #3's RF09 port path. The exact component remains unidentified.
+  The 12 December HiF RX GPSDO sweep covered 160.7–1124.9 MHz. Two fresh
+  validation sets with temporary correction measured 10.1 Hz RMS / 17.5 Hz
+  maximum and 9.0 Hz RMS / 17.1 Hz maximum. Both exceeded the 15 Hz maximum
+  acceptance limit. The 160.7 MHz source-off control passed with a 51.9 dB
+  drop around the pilot carrier. After re-enabling the source, the same
+  correction measured 12.0 Hz RMS and a 19.8 Hz maximum at 1124.9 MHz across
+  four fresh captures. The provisional correction exceeded the initial
+  absolute-frequency bench limits.
+  The HiF TX pilot at 430.100 MHz verified RSP2pro correction at 0.0 ppm.
+  Two runs followed the commanded 500 Hz step but shifted 31 Hz and 35 Hz
+  between repeated readings at the same frequency, exceeding the 25 Hz pilot
+  limit. A separate 18-second carrier capture ranged from −404 to −361 Hz
+  relative to nominal. Reconstruction #1's accepted TX calibration also had
+  within-capture spread (up to 27 Hz in its pilot) and a 17 Hz shift between
+  sweep anchors. #3's pilot data gave −379 Hz relative to register readback
+  as the provisional 430.100 MHz checkpoint
+  (median of five captures, with capture medians from −405 to −364 Hz).
+  The full TX sweep then covered 30.1–1900 MHz at 0.0 ppm receiver correction.
+  Its opening and closing 430.100 MHz anchors differed by 59 Hz. The
+  ppm-only fit (−0.85375 ppm) reduced independent checkpoint error from
+  740 Hz RMS to 39.7 Hz RMS, with a 77.7 Hz maximum at 1700 MHz. This
+  exceeds the 10 Hz RMS and 15 Hz maximum bench limits. Jan approved loading
+  both provisional corrections for manual tests. Two full EEPROM readbacks
+  matched the programmed image, and the unprivileged SDK loaded both records
+  on pi0b-trixie. Jan then confirmed a bidirectional native CW link between
+  the original board and #3 at 430.100 MHz without retuning either radio.
+  Jan accepted this result for current 70 cm CW use at the tested frequency.
+  Reconstruction #3 joins the original and reconstructions #1 and #2 as
+  operational on RF24 (HiF). Its RF09 (S1G) qualification failed, and its
+  provisional HiF corrections exceeded the 15 Hz bench error limit.
+  Jan observed roughly 20 Hz steps on the SDRconnect waterfall. Reanalysis of
+  the 18-second IQ capture in 65.5 ms windows resolved two frequency levels
+  12.7 Hz apart after accounting for drift. The 12 transitions varied from
+  9.9 to 14.1 Hz and occurred on a one-second cadence, with two three-second
+  gaps between transitions. The timing matches the reported GPSDO cadence.
+  The capture measures the difference between the transmitter and receiver
+  and does not isolate the source of the steps.
 - [ ] Add a visible manual RX correction in Hz. Keep nominal frequency and CW
   listening pitch independent of the correction, and report effective tuning
   in the controller and monitor. Add guided carrier alignment using IQ before
@@ -60,18 +178,110 @@ covers RF measurements, EEPROM backup, programming and verification.
   operator accept the proposal, and handle weak signals, competing peaks and
   drift. Validate both controls in both directions on the nominal 90 dB link.
   Include tuning and mode changes and preserve the listening gain.
-- [ ] Qualify and calibrate reconstructions #3–#5 in RX and TX against each
-  board's UUID. Use the existing [board records](docs/device-calibration-registry.md)
-  to account for known route and startup issues. Validate out-of-fit frequencies
-  and verify EEPROM readback and RF performance after reboot.
+- [ ] Complete reconstruction #4 qualification and calibration against UUID
+  `c2440a8d-3852-4c44-b96f-1b64a962e7dc` on `pi0b-trixie`.
+  Jan confirmed the correct 125 MHz U25 and an 80 dB HiF-to-HiF link to
+  the original on `pi0a-trixie`. The RSP2pro is disconnected during
+  qualification.
+  Both 430.100 MHz pilots passed all eight native rates with no new transport
+  errors. Mean SINAD was 22.7–27.4 dB with #4 receiving and 22.2–27.3 dB
+  with #4 transmitting.
+  TX startup soft-resets the FPGA, restoring LED1 high in the standard image.
+  Writing LED1 low before TX did not hold it low during transmission.
+  The dedicated FPGA image ties the LED1 output low through reset and all
+  radio states. It passed simulation and routing timing checks and returned
+  low in all 38 pilot readbacks. Its SHA-256 is
+  `cf82bc850bd78cb255c37e1bc6afe5bbb48ed88c2c087acf2012a3b5935fcaf0`.
+  Jan suspects interference with SMI. The electrical coupling path remains
+  unidentified.
+  Two full RX attempts stopped after 21 of 1,376 points with SSH failures
+  affecting both bench hosts. The original had stopped transmitting at
+  250 MHz before those failures and received no 300 MHz TX command.
+  A short 250/300/350 MHz diagnostic subsequently passed with no transport
+  flags. The two interrupted full sweeps remain incomplete.
+  The 13 December RX run resumed after a stop at 1,032 points caused by
+  insufficient fresh status pairs. Retaining those measurements and allowing
+  5–12 seconds per new window completed all 1,376 RX points with zero
+  transport flags. Full independent verification passed at 14:37
+  Europe/Brussels. The full TX matrix completed all 1,376 points at 18:13
+  and passed independent verification after correction of a verifier script
+  error. One TX window at 300 MHz and 666.7 kS/s recorded four RX queue
+  drops on the original. #4's TX counters remained clear.
+  [RX results](docs/baselines/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/matrix-verification.json)
+  and [TX results](docs/baselines/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/matrix-verification.json)
+  retain full coverage and exceptions.
+  Both dedicated RF09/S1G directions then passed at 430.100 MHz and 1 MS/s
+  through the confirmed 80 dB S1G-to-S1G link. With #4 receiving,
+  TX-off/carrier median RSSI was −122/−92 dBm and tone SINAD was 26.35 dB.
+  With #4 transmitting, the original measured −119/−92 dBm and 27.24 dB.
+  Both controls had zero new transport errors, passed independent snapshot
+  verification and released both radios. LED1 was verified off at shutdown.
+  [S1G run log](docs/baselines/board4-qualification-20261212/full/s1g-reciprocal.log)
+  records both directions.
+  The flagged HiF point passed a clean repeat at 300 MHz and 666.7 kS/s
+  through the confirmed 80 dB HiF link, with #4 transmitting to the original.
+  All 24 paired snapshots had valid SINAD. Mean RSSI was −77.13 dBm and
+  mean SINAD was 27.42 dB, with zero new transport errors. The 430.100 MHz
+  preflight also passed. Independent snapshot and release verification passed,
+  and #4's LED1 was verified off at shutdown.
+  [HiF follow-up log](docs/baselines/board4-qualification-20261212/full/hif-300-recheck.log)
+  retains this repeat alongside the original flagged result.
+  The GPS-referenced RX measurements then covered 160.7, 482.1, 803.5 and
+  1124.9 MHz through nominal 60 dB attenuation, with LED1 forced off.
+  Ten nominal captures had zero clipping and transport errors. The repeated
+  fundamental changed by 31.9 Hz. The initial affine fit (−301.20 Hz,
+  −0.83736 ppm) reduced fresh validation errors from 866.8 Hz RMS to
+  26.1 Hz RMS, with a 40.2 Hz maximum. A later fit (−279.81 Hz,
+  −0.83251 ppm) had 9.3 Hz fitting residual RMS, but fresh validation gave
+  61.7 Hz RMS and a 90.3 Hz maximum. Both validation sets exceeded the
+  10 Hz RMS / 15 Hz maximum bench limits. The source-off check passed
+  with a 27.9 dB drop near the pilot. RX acceptance remains pending.
+  [RX measurement summary](docs/baselines/board4-qualification-20261212/calibration/rx-measurement-summary.json)
+  retains both fits and validation sets.
+  The TX calibration sweep covered 30.1–1900 MHz using the RSP2pro with
+  0.0 ppm software correction and the GPSDO 24 MHz reference setup.
+  The pilot followed the 500 Hz command step within 7.7 Hz and fell
+  46.9 dB on unkey. Its repeated 430.100 MHz readings shifted 59.0 Hz,
+  exceeding the 25 Hz repeatability limit. The sweep's opening and closing
+  430.100 MHz anchors shifted 148.1 Hz. The affine candidate (−19.19 Hz,
+  −0.86381 ppm) reduced fresh validation errors from 745.3 Hz RMS to
+  58.4 Hz RMS, with a 103.4 Hz maximum at 1700 MHz. It exceeded the
+  10 Hz RMS / 15 Hz maximum bench limits.
+  [TX measurement summary](docs/baselines/board4-qualification-20261212/tx-calibration/tx-measurement-summary.json)
+  retains the fit, pilot exception and validation results.
+  #4 was released and SDRconnect restored. Jan authorized programming both
+  provisional records despite the bench-limit exceptions. The initial RX fit
+  was selected because its fresh-validation error was lower than the later
+  refit's. The affine TX fit was selected. Both were programmed on 13 December.
+  Two independent full EEPROM readbacks matched the prepared image, and
+  both verified SDK libraries loaded the exact UUID, coefficients and bounds
+  as the unprivileged user. A fresh normal backend loaded both records,
+  started RX at 430.100 MHz and stopped cleanly with LED1 held off.
+  [Activation verification](docs/baselines/board4-qualification-20261212/calibration/eeprom/activation-verification.json)
+  records EEPROM SHA-256
+  `62d588973104ac224334a429285e4f139a7d9d05fcadca26422f17a6c744606a`.
+  EEPROM writer receipts remain on pi0b-trixie in the root-owned write
+  directories. Jan subsequently reported that all manual TX tests passed
+  with the provisional corrections active. Frequency drift remains visible.
+  Jan suspects aging and/or temperature effects; the cause has not been
+  established. The manual report did not specify frequencies or modes, so
+  those details remain unrecorded. Manual RX acceptance remains pending.
+  Keep LED1 forced off throughout.
+
+- [ ] Diagnose reconstruction #5, which remains DOA. Jan reports no
+  communication with the FPGA. Restore FPGA communication before RX/TX
+  qualification and calibration against its UUID. Use the existing
+  [board records](docs/device-calibration-registry.md) to track the fault,
+  completed coverage and EEPROM verification.
 - [ ] **Full-range frequency calibration, agreed 4 December 2026.** Extend
   qualified correction toward 30 MHz–6 GHz. Review the earlier 50 MHz and
   15th-harmonic evidence. Measure low conversion, native mixer bypass and high
-  conversion and their boundaries in both directions. Check whether offset-plus-ppm
-  or ppm alone models each board after warm-up and restart. Update the deployed
-  per-direction bounds and records after validation.
+  conversion and their boundaries in both directions. Check absolute accuracy
+  against a verified reference, compare offset-plus-ppm and ppm-only fits
+  after warm-up and restart, and verify that records follow the board between
+  Pis. Update the deployed per-direction bounds and records after validation.
 
-## Progress review — 2026-12-11
+## Progress review — 2026-12-13
 
 Each verification result applies to its recorded build, settings and fixture.
 The [milestone checklists](#milestones-and-acceptance-criteria) give the full
@@ -86,7 +296,7 @@ acceptance criteria.
 | E — Platforms and external interfaces | Local controller and passive monitor, ALSA and USB HID PTT, SoapySDR RX/TX and a native GNU Radio RX source. | Scoped hardware-paced TX trials on Pi 4 and Zero 2 W, plus later reciprocal HiF sweeps on `pi0a-trixie` and `pi0b-trixie`. [Pi 4 TX](docs/pi4-tx-validation-2026-10-15.md), [Zero 2 W TX](docs/pi-zero-tx-queue-test-2026-10-15.md), [reciprocal sweeps](docs/baselines/20261209-board1-hi-f-qualification/README.md) | Qualify current builds across the supported Pi/OS matrix. Deliver Ethernet audio/PTT and GNU Radio RX/TX examples and acceptance tests. Explore the Dire Wolf interface. |
 | F — Editable KiCad reconstruction | The Rev 2.8 Full package includes an editable KiCad project, seven schematic sheets, a PCB and a local footprint library. | The conversion audit checked physical geometry and drill programs and found schematic/PCB discrepancies and incomplete stack-up and routing rules. [KiCad conversion audit](output/CaribouLite-Full-Rev2.8-Elect-2026-11-26-with-PCBWay/kicad/CONVERSION-AUDIT.md) | Reconcile connectivity, stack-up and rules, complete ERC/DRC review, and compare regenerated manufacturing files with the released reference. |
 | G — First NBFM QSO | NBFM RX/TX, audio routing, squelch and local PTT are available for the station. | Conducted two-way operation and TX/RX handoff are recorded. Earlier on-air checks established functional RX and TX in both applications. [Functional checks](docs/shared-radio-configuration.md#user-on-air-confirmation--2026-10-17), [live PTT and voice](docs/baselines/20261128-usb-hid-ptt/README.md#validation) | Qualify the selected station and switching arrangement, then complete and record the two-way on-air contact. |
-| H — First QO-100 QSO | USB/LSB and CW, plus UUID-bound low-converted HiF frequency correction, provide components for the station. | SSB and CW have conducted bench evidence. EEPROM and SDK readback verified RX/TX records on three boards. Reconstruction #1 exceeded frequency-error limits after reboot. [SSB TX](docs/ssb-voice-tx.md), [CW](docs/cw.md#verification), [calibration registry](docs/device-calibration-registry.md#eeprom-verification) | Define the station and CaribouLite's role, qualify the selected mode and the station's frequency stability, RF chain and switching, then complete and record the contact. |
+| H — First QO-100 QSO | USB/LSB and CW, plus UUID-bound low-converted HiF frequency correction, provide components for the station. | SSB and CW have conducted bench evidence. EEPROM and SDK readback verified RX/TX records on five boards. Jan accepted #1 and #3 on the conducted 430.100 MHz setup. #3 passed bidirectional CW without retuning, with bench frequency-limit exceptions retained. [SSB TX](docs/ssb-voice-tx.md), [CW](docs/cw.md#verification), [11 December bench results](docs/rx-audio-levels.md#shared-hif-defaults--2026-12-11) | Define the station and CaribouLite's role, qualify the selected mode and the station's frequency stability, RF chain and switching, then complete and record the contact. |
 | I — Profiling and receiver extensions | Hardware-paced TX, queue and worker telemetry, SINAD instrumentation, and independent CTCSS and CDCSS TX encoding and RX squelch. | Bounded paced-TX trials on Pi 4 and Zero 2 W, repeatable SINAD sweeps, a conducted matching/wrong-tone CTCSS check, and CDCSS DSP and controller tests. [Runtime plan](docs/runtime-profiling-and-decoder-plan.md), [CTCSS](docs/ctcss.md), [CDCSS](docs/cdcss.md) | Finish CPU, latency, recovery and deployment qualification, complete CTCSS/CDCSS interoperability and RF checks, and implement WBFM stereo, RDS and DAB+. |
 
 ### 16 November transport and RF baseline
@@ -137,6 +347,16 @@ checks. The November work advanced transport fixes, narrow-voice AM,
 USB/LSB, CW and audio processing while external-PA sequencing remained open.
 The [FPGA execution plan](docs/fpga-pa-control-plan-2026-10-17.md) retains
 its staged acceptance criteria.
+
+#4's full HiF RX and TX matrices and reciprocal S1G controls are complete
+and verified with LED1 forced off. The flagged 300 MHz, 666.7 kS/s HiF TX
+point passed its repeat with zero new transport errors. GPS-referenced RX/TX
+calibration measurements are complete. Both provisional corrections exceeded
+the bench limits. Jan approved activation, EEPROM and SDK verification passed,
+and Jan subsequently reported successful manual TX tests. Frequency drift
+remains visible and manual RX acceptance remains pending. The original and reconstructions #1–#3
+are operational on RF24 within their recorded acceptance scopes. #3's RF09
+failure remains open.
 
 - **Shared control (A/B).** Unify configuration, transitions and error
   reporting across the menu, backend and public adapters. Keep tests and
@@ -392,6 +612,11 @@ B1 identifies one active-high PA enable, external relay/PA sequencing and
 PA-off-only behavior on host loss. The electrical contract, sequencer RTL and
 host integration remain open. [TX startup investigation](docs/baselines/20261128-pi4f-tx-startup-investigation/REPORT.md#accepted-build-and-final-validation)
 
+The December #4 bench workaround adds an opt-in `FORCE_LED1_OFF` FPGA
+parameter. Its dedicated image holds LED1 low through resets and RX/TX
+transitions and passed the eight-rate TX pilot. Full qualification is running
+as recorded above. The interference mechanism remains unresolved.
+
 - [x] Complete and accept the LVDS baseline before sequencer integration, within
   the A5 scope and limitations recorded in the receiver-side notes above.
 - [x] Verify and package the TX FSM and SPI framing recovery image for the
@@ -489,6 +714,24 @@ separate manufacturing review.
 Exit requires a recorded two-way NBFM QSO using CaribouLite for both RX and TX.
 
 ### H. First QO-100 QSO using SSB, CW or PSK (item 12)
+
+Clean TX at **2400 MHz (2.4 GHz)** in USB, LSB and CW is a station acceptance
+requirement. Jan accepts the weak CaribouLite RX performance in this region
+for the intended station. Poor TX quality would block the QO-100 goal.
+
+- [ ] Measure 2400 MHz TX quality on the original and every reconstruction
+  once operational. Test USB and LSB with single-tone and two-tone stimuli,
+  measuring wanted output, unwanted sideband and carrier suppression,
+  intermodulation and nearby spurs. For CW, measure carrier stability,
+  nearby spurs and keying transients. Record power, sample rate, firmware,
+  frequency correction and measurement settings per UUID. Keep #4's LED1
+  forced off throughout. Define quantitative acceptance limits before scoring.
+- [ ] Establish the 2.4 GHz measurement path. The RSP2pro covers up to
+  2 GHz, so this test requires a suitable downconverter ahead of it or
+  an instrument covering 2.4 GHz directly. Verify the measurement chain's
+  frequency mapping, sideband orientation, gain, distortion, spurs and
+  usable dynamic range before attributing results to the board.
+  [RSP2/RSP2pro specifications](https://www.sdrplay.com/wp-content/uploads/2016/12/161214RSP2and2ProDatasheet.pdf)
 
 - [x] Demonstrate bench-level USB/LSB and CW and record bounded HiF correction
   as development evidence for station design. [Mode evidence](docs/ssb-voice-rx.md),

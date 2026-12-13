@@ -1,0 +1,581 @@
+Info: constraining clock net 'i_glob_clock' to 125.00 MHz
+Info: constraining clock net 'w_clock_sys' to 62.50 MHz
+Info: constraining clock net 'smi_ctrl_ins.soe_and_reset' to 16.00 MHz
+Info: constraining clock net 'i_smi_swe_srw' to 16.00 MHz
+Info: constraining clock net 'lvds_clock_buf' to 64.00 MHz
+Info: constraining clock net 'i_sck' to 5.00 MHz
+Info: constrained 'i_glob_clock' to bel 'X13/Y8/io1'
+Info: constrained 'i_rst_b' to bel 'X7/Y17/io0'
+Info: constrained 'io_pmod_out[0]' to bel 'X13/Y12/io0'
+Info: constrained 'io_pmod_out[1]' to bel 'X13/Y11/io1'
+Info: constrained 'io_pmod_out[2]' to bel 'X13/Y11/io0'
+Info: constrained 'io_pmod_out[3]' to bel 'X13/Y7/io0'
+Info: constrained 'io_pmod_in[0]' to bel 'X13/Y4/io0'
+Info: constrained 'io_pmod_in[1]' to bel 'X13/Y6/io0'
+Info: constrained 'io_pmod_in[2]' to bel 'X13/Y7/io1'
+Info: constrained 'io_pmod_in[3]' to bel 'X13/Y6/io1'
+Info: constrained 'o_mixer_fm' to bel 'X13/Y12/io1'
+Info: constrained 'o_mixer_en' to bel 'X13/Y9/io0'
+Info: constrained 'o_rx_h_tx_l' to bel 'X13/Y13/io1'
+Info: constrained 'o_rx_h_tx_l_b' to bel 'X13/Y15/io0'
+Info: constrained 'o_tr_vc1' to bel 'X13/Y14/io0'
+Info: constrained 'o_tr_vc1_b' to bel 'X13/Y15/io1'
+Info: constrained 'o_tr_vc2' to bel 'X13/Y14/io1'
+Info: constrained 'o_shdn_rx_lna' to bel 'X4/Y17/io0'
+Info: constrained 'o_shdn_tx_lna' to bel 'X2/Y17/io1'
+Info: constrained 'o_iq_tx_p' to bel 'X0/Y10/io1'
+Info: constrained 'o_iq_tx_n' to bel 'X0/Y10/io0'
+Info: constrained 'o_iq_tx_clk_p' to bel 'X0/Y5/io1'
+Info: constrained 'o_iq_tx_clk_n' to bel 'X0/Y5/io0'
+Info: constrained 'i_iq_rx_09_p' to bel 'X0/Y11/io0'
+Info: constrained 'i_iq_rx_24_n' to bel 'X0/Y13/io0'
+Info: constrained 'i_iq_rx_clk_p' to bel 'X0/Y12/io0'
+Info: constrained 'i_config[0]' to bel 'X10/Y17/io1'
+Info: constrained 'i_config[1]' to bel 'X9/Y17/io0'
+Info: constrained 'i_config[2]' to bel 'X9/Y17/io1'
+Info: constrained 'i_config[3]' to bel 'X8/Y17/io0'
+Info: constrained 'i_button' to bel 'X8/Y17/io1'
+Info: constrained 'o_led0' to bel 'X11/Y17/io0'
+Info: constrained 'o_led1' to bel 'X10/Y17/io0'
+Info: constrained 'o_smi_write_req' to bel 'X9/Y0/io1'
+Info: constrained 'o_smi_read_req' to bel 'X13/Y3/io1'
+Info: constrained 'i_smi_a2' to bel 'X1/Y17/io1'
+Info: constrained 'i_smi_a3' to bel 'X3/Y17/io0'
+Info: constrained 'i_smi_soe_se' to bel 'X10/Y0/io0'
+Info: constrained 'i_smi_swe_srw' to bel 'X8/Y0/io0'
+Info: constrained 'io_smi_data[0]' to bel 'X6/Y0/io0'
+Info: constrained 'io_smi_data[1]' to bel 'X5/Y0/io1'
+Info: constrained 'io_smi_data[2]' to bel 'X5/Y0/io0'
+Info: constrained 'io_smi_data[3]' to bel 'X7/Y0/io0'
+Info: constrained 'io_smi_data[4]' to bel 'X9/Y0/io0'
+Info: constrained 'io_smi_data[5]' to bel 'X10/Y0/io1'
+Info: constrained 'io_smi_data[6]' to bel 'X4/Y0/io0'
+Info: constrained 'io_smi_data[7]' to bel 'X6/Y0/io1'
+Info: constrained 'i_mosi' to bel 'X11/Y0/io1'
+Info: constrained 'i_sck' to bel 'X12/Y0/io0'
+Info: constrained 'i_ss' to bel 'X12/Y0/io1'
+Info: constrained 'o_miso' to bel 'X11/Y0/io0'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: o_iq_tx_n feeds SB_IO iq_tx_n, removing $nextpnr_obuf o_iq_tx_n.
+Info: o_iq_tx_clk_p feeds SB_IO iq_tx_clk_p, removing $nextpnr_obuf o_iq_tx_clk_p.
+Info: o_iq_tx_clk_n feeds SB_IO iq_tx_clk_n, removing $nextpnr_obuf o_iq_tx_clk_n.
+Info: i_iq_rx_clk_p feeds SB_IO iq_rx_clk, removing $nextpnr_ibuf i_iq_rx_clk_p.
+Info: i_iq_rx_24_n feeds SB_IO iq_rx_24, removing $nextpnr_ibuf i_iq_rx_24_n.
+Info: i_iq_rx_09_p feeds SB_IO iq_rx_09, removing $nextpnr_ibuf i_iq_rx_09_p.
+Info: o_mixer_fm feeds SB_IO reserved_mixer_fm_pad, removing $nextpnr_iobuf o_mixer_fm.
+Info: o_mixer_en feeds SB_IO reserved_mixer_en_pad, removing $nextpnr_iobuf o_mixer_en.
+Info: io_smi_data[7] feeds SB_IO smi_io7, removing $nextpnr_iobuf io_smi_data[7].
+Info: io_smi_data[6] feeds SB_IO smi_io6, removing $nextpnr_iobuf io_smi_data[6].
+Info: io_smi_data[5] feeds SB_IO smi_io5, removing $nextpnr_iobuf io_smi_data[5].
+Info: io_smi_data[4] feeds SB_IO smi_io4, removing $nextpnr_iobuf io_smi_data[4].
+Info: io_smi_data[3] feeds SB_IO smi_io3, removing $nextpnr_iobuf io_smi_data[3].
+Info: io_smi_data[2] feeds SB_IO smi_io2, removing $nextpnr_iobuf io_smi_data[2].
+Info: io_smi_data[1] feeds SB_IO smi_io1, removing $nextpnr_iobuf io_smi_data[1].
+Info: io_smi_data[0] feeds SB_IO smi_io0, removing $nextpnr_iobuf io_smi_data[0].
+Info: io_pmod_out[3] feeds SB_IO reserved_pmod_pad[3].pad, removing $nextpnr_iobuf io_pmod_out[3].
+Info: io_pmod_out[2] feeds SB_IO reserved_pmod_pad[2].pad, removing $nextpnr_iobuf io_pmod_out[2].
+Info: io_pmod_out[1] feeds SB_IO reserved_pmod_pad[1].pad, removing $nextpnr_iobuf io_pmod_out[1].
+Info: io_pmod_out[0] feeds SB_IO reserved_pmod_pad[0].pad, removing $nextpnr_iobuf io_pmod_out[0].
+Info: o_smi_write_req feeds SB_IO reserved_smi_write_req_pad, removing $nextpnr_iobuf o_smi_write_req.
+Info: o_iq_tx_p feeds SB_IO iq_tx_p, removing $nextpnr_obuf o_iq_tx_p.
+Info: Packing LUT-FFs..
+Info:      434 LCs used as LUT4 only
+Info:      224 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      365 LCs used as DFF only
+Info: Packing carries..
+Info:        3 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        1 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Constraining chains...
+Info:       14 LCs used to legalise carry chains.
+Info: Checksum: 0xf6a65fc3
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:  1041/ 1280    81%
+Info: 	        ICESTORM_RAM:    16/   16   100%
+Info: 	               SB_IO:    51/  112    45%
+Info: 	               SB_GB:     1/    8    12%
+Info: 	        ICESTORM_PLL:     0/    1     0%
+Info: 	         SB_WARMBOOT:     0/    1     0%
+
+Info: Placed 51 cells based on constraints.
+Info: Creating initial analytic placement for 986 cells, random placement wirelen = 14204.
+Info:     at initial placer iter 0, wirelen = 723
+Info:     at initial placer iter 1, wirelen = 717
+Info:     at initial placer iter 2, wirelen = 735
+Info:     at initial placer iter 3, wirelen = 741
+Info: Running main analytical placer, max placement attempts per cell = 153735.
+Info:     at iteration #1, type ALL: wirelen solved = 740, spread = 5002, legal = 8144; time = 0.21s
+Info:     at iteration #2, type ALL: wirelen solved = 763, spread = 4954, legal = 8195; time = 0.20s
+Info:     at iteration #3, type ALL: wirelen solved = 865, spread = 4543, legal = 7776; time = 0.18s
+Info:     at iteration #4, type ALL: wirelen solved = 915, spread = 4216, legal = 7428; time = 0.24s
+Info:     at iteration #5, type ALL: wirelen solved = 958, spread = 4170, legal = 7412; time = 0.17s
+Info:     at iteration #6, type ALL: wirelen solved = 1032, spread = 4230, legal = 7449; time = 0.18s
+Info:     at iteration #7, type ALL: wirelen solved = 1272, spread = 3957, legal = 6749; time = 0.15s
+Info:     at iteration #8, type ALL: wirelen solved = 1222, spread = 3864, legal = 6836; time = 0.15s
+Info:     at iteration #9, type ALL: wirelen solved = 1223, spread = 3908, legal = 6930; time = 0.10s
+Info:     at iteration #10, type ALL: wirelen solved = 1339, spread = 4054, legal = 6910; time = 0.12s
+Info:     at iteration #11, type ALL: wirelen solved = 1480, spread = 4068, legal = 7108; time = 0.11s
+Info:     at iteration #12, type ALL: wirelen solved = 1458, spread = 4067, legal = 7008; time = 0.14s
+Info: HeAP Placer Time: 2.01s
+Info:   of which solving equations: 0.16s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 1.80s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 440, wirelen = 6749
+Info:   at iteration #5: temp = 0.000000, timing cost = 418, wirelen = 5637
+Info:   at iteration #10: temp = 0.000000, timing cost = 468, wirelen = 5365
+Info:   at iteration #15: temp = 0.000000, timing cost = 433, wirelen = 5177
+Info:   at iteration #20: temp = 0.000000, timing cost = 390, wirelen = 5023
+Info:   at iteration #22: temp = 0.000000, timing cost = 318, wirelen = 4973 
+Info: SA placement time 0.29s
+
+Info: Max frequency for clock             'i_sck$SB_IO_IN': 310.75 MHz (PASS at 5.00 MHz)
+Info: Max frequency for clock      'i_glob_clock$SB_IO_IN': 463.61 MHz (PASS at 125.00 MHz)
+Info: Max frequency for clock 'smi_ctrl_ins.soe_and_reset': 158.73 MHz (PASS at 16.00 MHz)
+Info: Max frequency for clock                  'r_counter': 91.53 MHz (PASS at 62.50 MHz)
+Info: Max frequency for clock             'lvds_clock_buf': 58.86 MHz (FAIL at 64.00 MHz)
+
+Info: Max delay <async>                            -> <async>                           : 5.15 ns
+Info: Max delay <async>                            -> posedge i_glob_clock$SB_IO_IN     : 5.09 ns
+Info: Max delay <async>                            -> posedge i_sck$SB_IO_IN            : 4.10 ns
+Info: Max delay <async>                            -> posedge lvds_clock_buf            : 6.37 ns
+Info: Max delay <async>                            -> posedge r_counter                 : 9.24 ns
+Info: Max delay <async>                            -> negedge smi_ctrl_ins.soe_and_reset: 5.86 ns
+Info: Max delay posedge i_glob_clock$SB_IO_IN      -> posedge r_counter                 : 3.61 ns
+Info: Max delay posedge i_sck$SB_IO_IN             -> posedge r_counter                 : 3.27 ns
+Info: Max delay posedge lvds_clock_buf             -> posedge r_counter                 : 3.53 ns
+Info: Max delay posedge r_counter                  -> <async>                           : 5.87 ns
+Info: Max delay posedge r_counter                  -> posedge i_glob_clock$SB_IO_IN     : 7.53 ns
+Info: Max delay posedge r_counter                  -> posedge lvds_clock_buf            : 9.71 ns
+Info: Max delay posedge r_counter                  -> negedge smi_ctrl_ins.soe_and_reset: 7.02 ns
+Info: Max delay negedge smi_ctrl_ins.soe_and_reset -> <async>                           : 3.53 ns
+Info: Max delay negedge smi_ctrl_ins.soe_and_reset -> posedge r_counter                 : 3.44 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 23 endpoint(s)
+Info:          + represents [1,23) endpoint(s)
+Info: [  -682,   9245) |***************+
+Info: [  9245,  19172) |************************************************************ 
+Info: [ 19172,  29099) | 
+Info: [ 29099,  39026) | 
+Info: [ 39026,  48953) | 
+Info: [ 48953,  58880) |**+
+Info: [ 58880,  68807) |+
+Info: [ 68807,  78734) | 
+Info: [ 78734,  88661) | 
+Info: [ 88661,  98588) | 
+Info: [ 98588, 108515) | 
+Info: [108515, 118442) | 
+Info: [118442, 128369) | 
+Info: [128369, 138296) | 
+Info: [138296, 148223) | 
+Info: [148223, 158150) | 
+Info: [158150, 168077) | 
+Info: [168077, 178004) | 
+Info: [178004, 187931) | 
+Info: [187931, 197858) |*+
+Info: Checksum: 0xfc690b91
+Info: Running timing-driven placement optimisation...
+Info:    Iteration 0...
+Info:    Iteration 1...
+Info:    Iteration 2...
+Info:    Iteration 3...
+Info:    Iteration 4...
+Info:    Iteration 5...
+Info:    Iteration 6...
+Info:    Iteration 7...
+Info:    Iteration 8...
+Info:    Iteration 9...
+Info:    Iteration 10...
+Info:    Iteration 11...
+Info:    Iteration 12...
+Info:    Iteration 13...
+Info:    Iteration 14...
+Info:    Iteration 15...
+Info:    Iteration 16...
+Info:    Iteration 17...
+Info:    Iteration 18...
+Info:    Iteration 19...
+Info:    Iteration 20...
+Info:    Iteration 21...
+Info:    Iteration 22...
+Info:    Iteration 23...
+Info:    Iteration 24...
+Info:    Iteration 25...
+Info:    Iteration 26...
+Info:    Iteration 27...
+Info:    Iteration 28...
+Info:    Iteration 29...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 3253 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      230        769 |  230   769 |      2530|       0.15       0.15|
+Info:       2000 |      643       1331 |  413   562 |      2065|       0.16       0.31|
+Info:       3000 |     1131       1826 |  488   495 |      1667|       0.14       0.45|
+Info:       4000 |     1560       2396 |  429   570 |      1253|       0.14       0.60|
+Info:       5000 |     2109       2845 |  549   449 |       985|       0.18       0.77|
+Info:       6000 |     2529       3416 |  420   571 |       504|       0.10       0.87|
+Info:       7000 |     3111       3834 |  582   418 |       252|       0.19       1.06|
+Info:       8000 |     3718       4227 |  607   393 |       115|       0.25       1.32|
+Info:       9000 |     4332       4613 |  614   386 |        11|       0.31       1.63|
+Info:       9052 |     4367       4631 |   35    18 |         0|       0.02       1.65|
+Info: Routing complete.
+Info: Router1 time 1.65s
+Info: Checksum: 0x4967ad33
+
+Info: Critical path report for clock 'i_sck$SB_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.8  0.8  Source spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I2_LC.O
+Info:  0.9  1.7    Net spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D[0] (12,10) -> (11,9)
+Info:                Sink spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_LC.I1
+Info:                Defined in:
+Info:                  top.v:138.10-153.4
+Info:                  spi_slave.v:33.25-33.43
+Info:                  spi_if.v:43.13-54.4
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  2.3  Source spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_LC.O
+Info:  2.5  4.7    Net spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_O (11,9) -> (11,12)
+Info:                Sink spi_if_ins.spi.r_rx_byte_SB_DFFE_Q_6_DFFLC.CEN
+Info:  0.1  4.8  Setup spi_if_ins.spi.r_rx_byte_SB_DFFE_Q_6_DFFLC.CEN
+Info: 1.5 ns logic, 3.3 ns routing
+
+Info: Critical path report for clock 'i_glob_clock$SB_IO_IN' (posedge -> posedge):
+Info: curr total
+Info:  0.8  0.8  Source r_counter_SB_DFF_Q_D_SB_LUT4_O_LC.O
+Info:  0.9  1.7    Net r_counter (2,16) -> (2,16)
+Info:                Sink r_counter_SB_DFF_Q_D_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  top.v:103.14-103.25
+Info:  0.5  2.2  Setup r_counter_SB_DFF_Q_D_SB_LUT4_O_LC.I3
+Info: 1.3 ns logic, 0.9 ns routing
+
+Info: Critical path report for clock 'smi_ctrl_ins.soe_and_reset' (negedge -> negedge):
+Info: curr total
+Info:  0.8  0.8  Source smi_ctrl_ins.int_cnt_rx_SB_DFFNR_Q_1_D_SB_LUT4_O_LC.O
+Info:  1.9  2.7    Net smi_ctrl_ins.int_cnt_rx[3] (2,6) -> (4,9)
+Info:                Sink smi_ctrl_ins.int_cnt_rx_SB_LUT4_I2_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  3.1  Source smi_ctrl_ins.int_cnt_rx_SB_LUT4_I2_LC.O
+Info:  3.3  6.5    Net smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_DFFNER_Q_E (4,9) -> (2,8)
+Info:                Sink smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_5_D_SB_LUT4_O_I2_SB_LUT4_O_1_I2_SB_DFFNER_Q_DFFLC.CEN
+Info:                Defined in:
+Info:                  top.v:595.12-626.4
+Info:                  smi_ctrl.v:106.5-126.8
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/ff_map.v:12.63-12.116
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_sim.v:1267.8-1267.9
+Info:  0.1  6.6  Setup smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_5_D_SB_LUT4_O_I2_SB_LUT4_O_1_I2_SB_DFFNER_Q_DFFLC.CEN
+Info: 1.4 ns logic, 5.2 ns routing
+
+Info: Critical path report for clock 'r_counter' (posedge -> posedge):
+Info: curr total
+Info:  0.8  0.8  Source rx_fifo.rd_addr_SB_DFFESR_Q_2_DFFLC.O
+Info:  1.9  2.7    Net rx_fifo.rd_addr[6] (6,8) -> (4,11)
+Info:                Sink w_smi_read_req_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  top.v:468.5-481.4
+Info:                  complex_fifo.v:24.23-24.30
+Info:  0.6  3.2  Source w_smi_read_req_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_LC.O
+Info:  1.9  5.1    Net w_smi_read_req_SB_LUT4_I3_O_SB_LUT4_O_2_I3[3] (4,11) -> (6,12)
+Info:                Sink w_smi_read_req_SB_LUT4_I3_O_SB_LUT4_O_2_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  5.6  Source w_smi_read_req_SB_LUT4_I3_O_SB_LUT4_O_2_LC.O
+Info:  1.4  7.0    Net w_smi_read_req_SB_LUT4_I3_O[3] (6,12) -> (7,10)
+Info:                Sink w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_1_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  7.5  Source w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1_SB_LUT4_O_1_I2_SB_LUT4_O_1_LC.O
+Info:  1.4  8.9    Net w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1_SB_LUT4_O_1_I2[3] (7,10) -> (7,8)
+Info:                Sink w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1_SB_LUT4_O_1_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  9.3  Source w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1_SB_LUT4_O_1_LC.O
+Info:  1.9 11.2    Net w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_I1[1] (7,8) -> (5,10)
+Info:                Sink w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6 11.8  Setup w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_LC.I2
+Info: 3.3 ns logic, 8.5 ns routing
+
+Info: Critical path report for clock 'lvds_clock_buf' (negedge -> posedge):
+Info: curr total
+Info:  0.2  0.2  Source iq_rx_24.D_IN_1
+Info:  1.9  2.1    Net w_lvds_rx_24_d0_SB_LUT4_I0_O_SB_DFFER_D_Q[1] (0,13) -> (1,10)
+Info:                Sink w_lvds_rx_24_d0_SB_LUT4_I1_LC.I2
+Info:                Defined in:
+Info:                  top.v:418.8-418.23
+Info:  0.6  2.7  Source w_lvds_rx_24_d0_SB_LUT4_I1_LC.O
+Info:  0.9  3.5    Net w_lvds_rx_24_d0_SB_LUT4_I1_O[2] (1,10) -> (2,9)
+Info:                Sink i_rst_b_SB_LUT4_I1_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  4.0  Source i_rst_b_SB_LUT4_I1_LC.O
+Info:  3.4  7.4    Net i_rst_b_SB_LUT4_I1_O (2,9) -> (11,3)
+Info:                Sink lvds_rx_24_inst.o_fifo_data_SB_DFFESR_Q_24_D_SB_LUT4_O_LC.CEN
+Info:  0.1  7.5  Setup lvds_rx_24_inst.o_fifo_data_SB_DFFESR_Q_24_D_SB_LUT4_O_LC.CEN
+Info: 1.3 ns logic, 6.2 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info: curr total
+Info:  0.0  0.0  Source i_ss$sb_io.D_IN_0
+Info:  2.0  2.0    Net i_ss$SB_IO_IN (12,0) -> (11,8)
+Info:                Sink i_ss_SB_LUT4_I3_LC.I3
+Info:                Defined in:
+Info:                  top.v:138.10-153.4
+Info:                  spi_slave.v:13.16-13.26
+Info:                  spi_if.v:43.13-54.4
+Info:  0.5  2.4  Source i_ss_SB_LUT4_I3_LC.O
+Info:  1.7  4.1    Net o_miso_$_TBUF__Y_E (11,8) -> (11,0)
+Info:                Sink o_miso$sb_io.OUTPUT_ENABLE
+Info: 0.5 ns logic, 3.6 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge i_glob_clock$SB_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source i_rst_b$sb_io.D_IN_0
+Info:  1.7  1.7    Net i_rst_b$SB_IO_IN (7,17) -> (7,10)
+Info:                Sink spi_if_ins.o_cs_SB_LUT4_I0_O_SB_LUT4_I3_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  2.2  Source spi_if_ins.o_cs_SB_LUT4_I0_O_SB_LUT4_I3_LC.O
+Info:  2.4  4.6    Net spi_if_ins.o_cs_SB_LUT4_I0_O_SB_LUT4_I3_O (7,10) -> (6,7)
+Info:                Sink r_tx_data_SB_DFFE_Q_1_D_SB_LUT4_O_LC.CEN
+Info:  0.1  4.7  Setup r_tx_data_SB_DFFE_Q_1_D_SB_LUT4_O_LC.CEN
+Info: 0.7 ns logic, 4.0 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge i_sck$SB_IO_IN':
+Info: curr total
+Info:  0.0  0.0  Source i_ss$sb_io.D_IN_0
+Info:  2.5  2.5    Net i_ss$SB_IO_IN (12,0) -> (11,9)
+Info:                Sink spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_LC.I0
+Info:                Defined in:
+Info:                  top.v:138.10-153.4
+Info:                  spi_slave.v:13.16-13.26
+Info:                  spi_if.v:43.13-54.4
+Info:  0.7  3.2  Source spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_LC.O
+Info:  2.5  5.6    Net spi_if_ins.spi.r2_rx_done_SB_DFF_Q_D_SB_LUT4_I3_I0_SB_LUT4_I1_O (11,9) -> (11,12)
+Info:                Sink spi_if_ins.spi.r_rx_byte_SB_DFFE_Q_6_DFFLC.CEN
+Info:  0.1  5.7  Setup spi_if_ins.spi.r_rx_byte_SB_DFFE_Q_6_DFFLC.CEN
+Info: 0.8 ns logic, 5.0 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge lvds_clock_buf':
+Info: curr total
+Info:  0.0  0.0  Source i_rst_b$sb_io.D_IN_0
+Info:  3.7  3.7    Net i_rst_b$SB_IO_IN (7,17) -> (9,4)
+Info:                Sink lvds_tx_inst.debug_lb_d1_SB_DFFR_D_Q_SB_LUT4_I0_O_SB_DFFER_E_Q_SB_DFFER_Q_D_SB_LUT4_I3_O_SB_DFFR_D_Q_SB_LUT4_I3_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  4.2  Source lvds_tx_inst.debug_lb_d1_SB_DFFR_D_Q_SB_LUT4_I0_O_SB_DFFER_E_Q_SB_DFFER_Q_D_SB_LUT4_I3_O_SB_DFFR_D_Q_SB_LUT4_I3_LC.O
+Info:  3.3  7.5    Net lvds_tx_inst.debug_lb_d1_SB_DFFR_D_Q_SB_LUT4_I0_O_SB_DFFER_E_Q_SB_DFFER_Q_D_SB_LUT4_I3_O_SB_DFFR_D_Q_SB_LUT4_I3_O (9,4) -> (9,3)
+Info:                Sink tx_fifo.rd_addr_gray_SB_DFFESR_Q_5_DFFLC.CEN
+Info:  0.1  7.6  Setup tx_fifo.rd_addr_gray_SB_DFFESR_Q_5_DFFLC.CEN
+Info: 0.7 ns logic, 6.9 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge r_counter':
+Info: curr total
+Info:  0.0  0.0  Source i_rst_b$sb_io.D_IN_0
+Info:  2.9  2.9    Net i_rst_b$SB_IO_IN (7,17) -> (11,10)
+Info:                Sink spi_if_ins.cs_q2_SB_LUT4_I3_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  3.5  Source spi_if_ins.cs_q2_SB_LUT4_I3_LC.O
+Info:  2.4  5.9    Net spi_if_ins.cs_q2_SB_LUT4_I3_O[0] (11,10) -> (8,15)
+Info:                Sink spi_if_ins.state_if_SB_DFFESR_Q_E_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  6.5  Source spi_if_ins.state_if_SB_DFFESR_Q_E_SB_LUT4_O_LC.O
+Info:  2.5  8.9    Net spi_if_ins.state_if_SB_DFFESR_Q_E (8,15) -> (7,16)
+Info:                Sink spi_if_ins.state_if_SB_DFFESR_Q_DFFLC.CEN
+Info:  0.1  9.0  Setup spi_if_ins.state_if_SB_DFFESR_Q_DFFLC.CEN
+Info: 1.2 ns logic, 7.8 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'negedge smi_ctrl_ins.soe_and_reset':
+Info: curr total
+Info:  0.0  0.0  Source i_rst_b$sb_io.D_IN_0
+Info:  2.9  2.9    Net i_rst_b$SB_IO_IN (7,17) -> (9,6)
+Info:                Sink i_rst_b_SB_LUT4_I3_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  3.4  Source i_rst_b_SB_LUT4_I3_LC.O
+Info:  3.2  6.6    Net i_rst_b_SB_LUT4_I3_O (9,6) -> (2,7)
+Info:                Sink smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_4_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_DFFNER_Q_1_DFFLC.SR
+Info:  0.1  6.7  Setup smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_4_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_DFFNER_Q_1_DFFLC.SR
+Info: 0.6 ns logic, 6.1 ns routing
+
+Info: Critical path report for cross-domain path 'posedge i_glob_clock$SB_IO_IN' -> 'posedge r_counter':
+Info: curr total
+Info:  0.8  0.8  Source r_tx_data_SB_DFFE_Q_D_SB_LUT4_O_LC.O
+Info:  1.9  2.7    Net r_tx_data[7] (9,14) -> (9,11)
+Info:                Sink spi_if_ins.r_tx_byte_SB_DFFESR_Q_DFFLC.I0
+Info:                Defined in:
+Info:                  top.v:138.10-153.4
+Info:                  spi_if.v:9.22-9.32
+Info:  0.7  3.4  Setup spi_if_ins.r_tx_byte_SB_DFFESR_Q_DFFLC.I0
+Info: 1.5 ns logic, 1.9 ns routing
+
+Info: Critical path report for cross-domain path 'posedge i_sck$SB_IO_IN' -> 'posedge r_counter':
+Info: curr total
+Info:  0.8  0.8  Source spi_if_ins.spi.r_rx_byte_SB_DFFE_Q_DFFLC.O
+Info:  0.9  1.7    Net spi_if_ins.spi.r_rx_byte[7] (11,12) -> (11,11)
+Info:                Sink spi_if_ins.spi.o_rx_byte_SB_DFFE_Q_DFFLC.I0
+Info:                Defined in:
+Info:                  top.v:138.10-153.4
+Info:                  spi_slave.v:19.13-19.22
+Info:                  spi_if.v:43.13-54.4
+Info:  0.7  2.4  Setup spi_if_ins.spi.o_rx_byte_SB_DFFE_Q_DFFLC.I0
+Info: 1.5 ns logic, 0.9 ns routing
+
+Info: Critical path report for cross-domain path 'posedge lvds_clock_buf' -> 'posedge r_counter':
+Info: curr total
+Info:  0.8  0.8  Source tx_fifo.rd_addr_gray_SB_DFFESR_Q_DFFLC.O
+Info:  1.8  2.6    Net tx_fifo.rd_addr[9] (8,5) -> (12,5)
+Info:                Sink tx_fifo.rd_addr_gray_wr_SB_DFF_Q_DFFLC.I0
+Info:                Defined in:
+Info:                  top.v:562.3-578.4
+Info:                  complex_fifo.v:25.23-25.35
+Info:  0.7  3.3  Setup tx_fifo.rd_addr_gray_wr_SB_DFF_Q_DFFLC.I0
+Info: 1.5 ns logic, 1.8 ns routing
+
+Info: Critical path report for cross-domain path 'posedge r_counter' -> '<async>':
+Info: curr total
+Info:  0.8  0.8  Source w_smi_read_req_SB_DFFSR_Q_D_SB_LUT4_O_LC.O
+Info:  2.3  3.1    Net w_smi_read_req (5,10) -> (11,7)
+Info:                Sink o_smi_read_req_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  top.v:630.8-630.22
+Info:  0.6  3.7  Source o_smi_read_req_SB_LUT4_O_LC.O
+Info:  2.3  6.0    Net o_smi_read_req$SB_IO_OUT (11,7) -> (13,3)
+Info:                Sink o_smi_read_req$sb_io.D_OUT_0
+Info:                Defined in:
+Info:                  top.v:88.12-88.26
+Info: 1.4 ns logic, 4.7 ns routing
+
+Info: Critical path report for cross-domain path 'posedge r_counter' -> 'posedge i_glob_clock$SB_IO_IN':
+Info: curr total
+Info:  0.8  0.8  Source spi_if_ins.o_cs_SB_DFFESR_Q_D_SB_LUT4_O_LC.O
+Info:  1.9  2.7    Net w_cs[3] (9,12) -> (7,11)
+Info:                Sink spi_if_ins.o_cs_SB_LUT4_I0_4_LC.I0
+Info:                Defined in:
+Info:                  top.v:107.14-107.18
+Info:  0.7  3.3  Source spi_if_ins.o_cs_SB_LUT4_I0_4_LC.O
+Info:  1.9  5.2    Net r_tx_data_SB_DFFE_Q_1_D_SB_LUT4_O_I1[3] (7,11) -> (5,10)
+Info:                Sink spi_if_ins.o_cs_SB_LUT4_I0_2_O_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  5.8  Source spi_if_ins.o_cs_SB_LUT4_I0_2_O_SB_LUT4_O_LC.O
+Info:  1.9  7.7    Net spi_if_ins.o_cs_SB_LUT4_I0_2_O[2] (5,10) -> (6,7)
+Info:                Sink r_tx_data_SB_DFFE_Q_6_D_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.5  8.1  Setup r_tx_data_SB_DFFE_Q_6_D_SB_LUT4_O_LC.I3
+Info: 2.5 ns logic, 5.6 ns routing
+
+Info: Critical path report for cross-domain path 'posedge r_counter' -> 'posedge lvds_clock_buf':
+Info: curr total
+Info:  0.8  0.8  Source rx_fifo.full_o_SB_LUT4_I0_O_SB_DFFR_D_Q_SB_DFFR_Q_D_SB_LUT4_O_LC.O
+Info:  0.9  1.7    Net rx_fifo.full_o_SB_LUT4_I0_O_SB_DFFR_D_Q[0] (5,10) -> (6,10)
+Info:                Sink rx_fifo.mem_i.0.0_WCLKE_SB_LUT4_O_LC.I1
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.6  2.3  Source rx_fifo.mem_i.0.0_WCLKE_SB_LUT4_O_LC.O
+Info:  2.4  4.7    Net rx_fifo.full_o_SB_LUT4_I0_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_I0_SB_LUT4_O_3_I3[2] (6,10) -> (4,15)
+Info:                Sink i_rst_b_SB_LUT4_I2_LC.I3
+Info:                Defined in:
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/brams_map.v:204.532-204.765
+Info:                  /Users/janhabraken/.icestudio/apio/packages/tools-oss-cad-suite/libexec/../share/yosys/ice40/cells_sim.v:1494.16-1494.21
+Info:  0.5  5.1  Source i_rst_b_SB_LUT4_I2_LC.O
+Info:  2.4  7.5    Net i_rst_b_SB_LUT4_I2_O (4,15) -> (2,14)
+Info:                Sink rx_fifo.wr_addr_SB_DFFESR_Q_7_DFFLC.CEN
+Info:  0.1  7.6  Setup rx_fifo.wr_addr_SB_DFFESR_Q_7_DFFLC.CEN
+Info: 1.9 ns logic, 5.7 ns routing
+
+Info: Critical path report for cross-domain path 'posedge r_counter' -> 'negedge smi_ctrl_ins.soe_and_reset':
+Info: curr total
+Info:  3.2  3.2  Source rx_fifo.mem_q.0.2_RAM.RDATA_9
+Info:  3.8  7.0    Net w_rx_fifo_pulled_data[9] (10,15) -> (1,6)
+Info:                Sink smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_6_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_DFFNER_Q_1_DFFLC.I0
+Info:                Defined in:
+Info:                  top.v:461.15-461.36
+Info:  0.7  7.7  Setup smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_6_D_SB_LUT4_O_I2_SB_LUT4_O_I2_SB_DFFNER_Q_1_DFFLC.I0
+Info: 3.9 ns logic, 3.8 ns routing
+
+Info: Critical path report for cross-domain path 'negedge smi_ctrl_ins.soe_and_reset' -> '<async>':
+Info: curr total
+Info:  0.8  0.8  Source smi_ctrl_ins.o_smi_data_out_SB_DFFNR_Q_6_D_SB_LUT4_O_LC.O
+Info:  3.0  3.8    Net w_smi_data_output[1] (2,6) -> (5,0)
+Info:                Sink smi_io1.D_OUT_0
+Info:                Defined in:
+Info:                  top.v:628.14-628.31
+Info: 0.8 ns logic, 3.0 ns routing
+
+Info: Critical path report for cross-domain path 'negedge smi_ctrl_ins.soe_and_reset' -> 'posedge r_counter':
+Info: curr total
+Info:  0.8  0.8  Source smi_ctrl_ins.w_fifo_pull_trigger_SB_DFFNR_Q_D_SB_LUT4_O_LC.O
+Info:  1.9  2.7    Net smi_ctrl_ins.w_fifo_pull_trigger (2,6) -> (5,7)
+Info:                Sink smi_ctrl_ins.r_fifo_pull_SB_DFFR_Q_DFFLC.I0
+Info:                Defined in:
+Info:                  top.v:595.12-626.4
+Info:                  smi_ctrl.v:94.16-94.35
+Info:  0.7  3.4  Setup smi_ctrl_ins.r_fifo_pull_SB_DFFR_Q_DFFLC.I0
+Info: 1.5 ns logic, 1.9 ns routing
+
+Info: Max frequency for clock             'i_sck$SB_IO_IN': 207.56 MHz (PASS at 5.00 MHz)
+Info: Max frequency for clock      'i_glob_clock$SB_IO_IN': 463.61 MHz (PASS at 125.00 MHz)
+Info: Max frequency for clock 'smi_ctrl_ins.soe_and_reset': 152.35 MHz (PASS at 16.00 MHz)
+Info: Max frequency for clock                  'r_counter': 84.74 MHz (PASS at 62.50 MHz)
+Info: Max frequency for clock             'lvds_clock_buf': 66.79 MHz (PASS at 64.00 MHz)
+
+Info: Max delay <async>                            -> <async>                           : 4.09 ns
+Info: Max delay <async>                            -> posedge i_glob_clock$SB_IO_IN     : 4.70 ns
+Info: Max delay <async>                            -> posedge i_sck$SB_IO_IN            : 5.74 ns
+Info: Max delay <async>                            -> posedge lvds_clock_buf            : 7.57 ns
+Info: Max delay <async>                            -> posedge r_counter                 : 9.02 ns
+Info: Max delay <async>                            -> negedge smi_ctrl_ins.soe_and_reset: 6.67 ns
+Info: Max delay posedge i_glob_clock$SB_IO_IN      -> posedge r_counter                 : 3.37 ns
+Info: Max delay posedge i_sck$SB_IO_IN             -> posedge r_counter                 : 2.35 ns
+Info: Max delay posedge lvds_clock_buf             -> posedge r_counter                 : 3.28 ns
+Info: Max delay posedge r_counter                  -> <async>                           : 6.04 ns
+Info: Max delay posedge r_counter                  -> posedge i_glob_clock$SB_IO_IN     : 8.15 ns
+Info: Max delay posedge r_counter                  -> posedge lvds_clock_buf            : 7.64 ns
+Info: Max delay posedge r_counter                  -> negedge smi_ctrl_ins.soe_and_reset: 7.65 ns
+Info: Max delay negedge smi_ctrl_ins.soe_and_reset -> <async>                           : 3.78 ns
+Info: Max delay negedge smi_ctrl_ins.soe_and_reset -> posedge r_counter                 : 3.37 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 17 endpoint(s)
+Info:          + represents [1,17) endpoint(s)
+Info: [   326,  10202) |*************************************+
+Info: [ 10202,  20078) |************************************************************ 
+Info: [ 20078,  29954) | 
+Info: [ 29954,  39830) | 
+Info: [ 39830,  49706) | 
+Info: [ 49706,  59582) |**+
+Info: [ 59582,  69458) |+
+Info: [ 69458,  79334) | 
+Info: [ 79334,  89210) | 
+Info: [ 89210,  99086) | 
+Info: [ 99086, 108962) | 
+Info: [108962, 118838) | 
+Info: [118838, 128714) | 
+Info: [128714, 138590) | 
+Info: [138590, 148466) | 
+Info: [148466, 158342) | 
+Info: [158342, 168218) | 
+Info: [168218, 178094) | 
+Info: [178094, 187970) | 
+Info: [187970, 197846) |*+
+
+Info: Program finished normally.

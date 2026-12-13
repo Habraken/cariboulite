@@ -1,0 +1,38 @@
+{
+  "run": "pi0-board4-rx-matrix-20261213T124234Z",
+  "state": "complete_with_failures",
+  "completed": 1376,
+  "planned": 1376,
+  "preflight_completed": 8,
+  "failures": [
+    {
+      "point": 1030,
+      "frequency_hz": 5900000000,
+      "sample_rate_hz": 666667,
+      "frequency_reason": "base-grid",
+      "bands": [],
+      "attempt": 1,
+      "error": "Too few fresh paired snapshots: 14"
+    },
+    {
+      "point": 1033,
+      "frequency_hz": 30000000,
+      "sample_rate_hz": 500000,
+      "frequency_reason": "endpoint",
+      "bands": [],
+      "attempt": 1,
+      "error": "Too few fresh paired snapshots: 13"
+    },
+    {
+      "point": 1033,
+      "frequency_hz": 30000000,
+      "sample_rate_hz": 500000,
+      "frequency_reason": "endpoint",
+      "bands": [],
+      "attempt": 2,
+      "error": "Too few fresh paired snapshots: 14"
+    }
+  ],
+  "updated_utc": "2026-12-13T13:37:03Z",
+  "transport_flagged": 0
+}

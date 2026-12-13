@@ -1,0 +1,29 @@
+{
+  "run": "pi0-board4-rx-matrix-20261213T000641Z",
+  "state": "failed",
+  "completed": 21,
+  "planned": 1376,
+  "preflight_completed": 8,
+  "failures": [
+    {
+      "point": 22,
+      "frequency_hz": 300000000,
+      "sample_rate_hz": 1000000,
+      "frequency_reason": "base-grid",
+      "bands": [],
+      "attempt": 1,
+      "error": "Helper exited None"
+    },
+    {
+      "point": 22,
+      "frequency_hz": 300000000,
+      "sample_rate_hz": 1000000,
+      "frequency_reason": "base-grid",
+      "bands": [],
+      "attempt": 2,
+      "error": "Helper exited 255"
+    }
+  ],
+  "updated_utc": "2026-12-13T00:11:47Z",
+  "transport_flagged": 0
+}

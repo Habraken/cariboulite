@@ -13,7 +13,12 @@ iverilog -g2012 -s tb -o /tmp/fpga-loopback firmware/tests/tb_loopback.v firmwar
 vvp /tmp/fpga-loopback
 python3 firmware/tests/test_tx_fsm_recovery.py
 python3 firmware/tests/test_spi_framing.py
+iverilog -g2012 -s tb -o /tmp/led1 firmware/tests/tb_led1.v firmware/io_ctrl.v
+vvp /tmp/led1
 ```
+
+The LED1 test checks reset, digital-pin writes and readback for both the default
+image and the optional `FORCE_LED1_OFF` build used by reconstruction #4.
 
 The FSM recovery test also requires Yosys. It checks normal sending and a
 single state-bit fault after FSM synthesis. Automatic one-hot recoding is a

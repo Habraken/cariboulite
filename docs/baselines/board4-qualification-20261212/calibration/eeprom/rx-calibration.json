@@ -1,0 +1,20 @@
+{
+  "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "channel": "HiF",
+  "direction": "RX",
+  "conversion_region": "low converted, external mixer LO minus fixed RF24 IF",
+  "measured_reference_range_hz": [
+    160700000,
+    1124900000
+  ],
+  "actual_tuner_model": {
+    "offset_hz": -301.1978120495326,
+    "error_ppm": -0.8373578706251816
+  },
+  "status": "provisional, operator authorized EEPROM activation",
+  "measurement_date": "2026-12-13",
+  "validation": {
+    "rms_hz": 26.10311243205867,
+    "max_abs_hz": 40.184648275375366
+  }
+}

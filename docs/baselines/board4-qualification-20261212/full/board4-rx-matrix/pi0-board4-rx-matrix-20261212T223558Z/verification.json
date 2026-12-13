@@ -1,0 +1,18 @@
+{
+  "state": "failed",
+  "planned": 1376,
+  "completed": 21,
+  "errors": [
+    "tx archive: ssh: connect to host 192.168.6.37 port 22: Operation timed out\r\n",
+    "rx archive: ssh: connect to host 192.168.6.69 port 22: Operation timed out\r\n",
+    "rx final release check: [] ssh: connect to host 192.168.6.69 port 22: Host is down\n"
+  ],
+  "raw_paired_snapshots": 688,
+  "receiver_tx_commands": 0,
+  "role_logs_collected": {
+    "tx": false,
+    "rx": false
+  },
+  "results_verified": 29,
+  "passed": false
+}

@@ -1,0 +1,608 @@
+{
+  "board-comparison-20261213/compare.py": {
+    "source": "build/board-comparison-20261213/compare.py",
+    "sha256": "c4188d263a0f7a677d28843efe22fa6afbfd2eedb57a1e9ed19944b975f10368",
+    "bytes": 6074,
+    "source_sha256": "1842bf47d4225bda755b0cc1443716270b3e4d510c1a300fea0653f167561588"
+  },
+  "board-comparison-20261213/comparison-1Msps-0dBm.csv": {
+    "source": "build/board-comparison-20261213/comparison-1Msps-0dBm.csv",
+    "sha256": "1826e68c432d9dc13b5f9f34f7fdf5a84cba9d4446b640c93fe9fcf623f8e8b0",
+    "bytes": 62064
+  },
+  "board-comparison-20261213/comparison-1Msps-0dBm.png": {
+    "source": "build/board-comparison-20261213/comparison-1Msps-0dBm.png",
+    "sha256": "8297134c3e2c7a13d229d521f00d3be05ef0640022851cd9743a738c71dae7fc",
+    "bytes": 505005
+  },
+  "board-comparison-20261213/summary.json": {
+    "source": "build/board-comparison-20261213/summary.json",
+    "sha256": "85df0c223a36455d20e5c12cd798ebe3bcbbc961e31171a6788347b77fbd9205",
+    "bytes": 2502
+  },
+  "board3-qualification-20261212/calibration/eeprom/activate.py": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/activate.py",
+    "sha256": "113d41b46a9e056a98ae3c36c1812aca49b2df5c00300ac60705fb073c184f39",
+    "bytes": 6174
+  },
+  "board3-qualification-20261212/calibration/eeprom/before.bin": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/before.bin",
+    "sha256": "7543f5c481f0680f5e46a2b2bf0fd4c5fcf096731eac4b2705ab8bf567e400fe",
+    "bytes": 4096
+  },
+  "board3-qualification-20261212/calibration/eeprom/plan.json": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/plan.json",
+    "sha256": "97b1a1d92ce384c5199f350fbe1cfdb270dd5fd8e7ca79e3f00b4345ffeadd11",
+    "bytes": 1286
+  },
+  "board3-qualification-20261212/calibration/eeprom/tools/program_rx_calibration.py": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/tools/program_rx_calibration.py",
+    "sha256": "62bfc82045074acdc29b193e14e3e386e77534d7c764acc6759b61ac8e6eb69e",
+    "bytes": 5557
+  },
+  "board3-qualification-20261212/calibration/eeprom/tools/rx_calibration_eeprom.py": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/tools/rx_calibration_eeprom.py",
+    "sha256": "6b60239ed31172ac7e37b379722226aae528b4fdfdedcd80b0a4e800459b27df",
+    "bytes": 6844
+  },
+  "board3-qualification-20261212/calibration/eeprom/with-rx-tx.bin": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/with-rx-tx.bin",
+    "sha256": "e555537f5264a2e35292ba6da90002bb1dc7f14c6dbd159e87dc19a8fbf84f4a",
+    "bytes": 4096
+  },
+  "board3-qualification-20261212/calibration/eeprom/with-rx.bin": {
+    "source": "build/board3-qualification-20261212/calibration/eeprom/with-rx.bin",
+    "sha256": "5532f5f8912e811306d9583a9647ee5ef36d576ed59287f00882462d8ab065aa",
+    "bytes": 4096
+  },
+  "board3-qualification-20261212/calibration/fit.json": {
+    "source": "build/board3-qualification-20261212/calibration/fit.json",
+    "sha256": "c139555aa7a83cdc07febb382c5feb69219489faddaa0eef81f8649a6862e9e0",
+    "bytes": 17695
+  },
+  "board3-qualification-20261212/calibration/refit-plan.json": {
+    "source": "build/board3-qualification-20261212/calibration/refit-plan.json",
+    "sha256": "a7a28903b71258d09228673e0052a0be4f20b726ba05433695b9822cced8283c",
+    "bytes": 1606
+  },
+  "board3-qualification-20261212/calibration/refit-validation.json": {
+    "source": "build/board3-qualification-20261212/calibration/refit-validation.json",
+    "sha256": "07bcd1ebaf96a1de70a2378a999078346b85ac63e7cae68ad5937d1300346698",
+    "bytes": 9760
+  },
+  "board3-qualification-20261212/calibration/repeat-plan.json": {
+    "source": "build/board3-qualification-20261212/calibration/repeat-plan.json",
+    "sha256": "4994825becdc32b8c391911592abf6653cab5493f6d4a021f642667819bb8b1f",
+    "bytes": 1610
+  },
+  "board3-qualification-20261212/calibration/repeat-validation.json": {
+    "source": "build/board3-qualification-20261212/calibration/repeat-validation.json",
+    "sha256": "4fc3f6f9f4d36409bd91c7e65e0fea895dd446ba41c3929ce1688fdbe62e543c",
+    "bytes": 9766
+  },
+  "board3-qualification-20261212/calibration/rx-calibration-draft.json": {
+    "source": "build/board3-qualification-20261212/calibration/rx-calibration-draft.json",
+    "sha256": "d190e4183359ab1178470c5aff4bad5b01a9c5f04e5e173039686c242b90d289",
+    "bytes": 423
+  },
+  "board3-qualification-20261212/calibration/source-off-verification.json": {
+    "source": "build/board3-qualification-20261212/calibration/source-off-verification.json",
+    "sha256": "7b8dc342233d140ce682532407bcbae6bdeed81c0430e16707dd8267efdf9b96",
+    "bytes": 440
+  },
+  "board3-qualification-20261212/calibration/validation.json": {
+    "source": "build/board3-qualification-20261212/calibration/validation.json",
+    "sha256": "f614d5feb62d4d670c733359ad49cbcdd343578b6feec4e79a511b4f71870bd4",
+    "bytes": 15924
+  },
+  "board3-qualification-20261212/tx-calibration/fit.json": {
+    "source": "build/board3-qualification-20261212/tx-calibration/fit.json",
+    "sha256": "5e355d7eff25ebc2b9dbc0caa09c5c19160336952e02bb0bb1d32940f6d976a9",
+    "bytes": 5638
+  },
+  "board3-qualification-20261212/tx-calibration/measurements.csv": {
+    "source": "build/board3-qualification-20261212/tx-calibration/measurements.csv",
+    "sha256": "5f3eb4e639f59c2666be44e43292a8b9777f6e9cda212ac4330e505be0cc1620",
+    "bytes": 1926
+  },
+  "board3-qualification-20261212/tx-calibration/stability-18s-short-windows.csv": {
+    "source": "build/board3-qualification-20261212/tx-calibration/stability-18s-short-windows.csv",
+    "sha256": "6aff864771a3eaac2cbe674a37f17b12b3aa20aab817661bef0cbecdfc4d8e66",
+    "bytes": 27986
+  },
+  "board3-qualification-20261212/tx-calibration/tx-calibration-draft.json": {
+    "source": "build/board3-qualification-20261212/tx-calibration/tx-calibration-draft.json",
+    "sha256": "acbd8b7c0660e5fdbfcf51ce3cf6797909c27d166509df7a5b7cb6d6dd00e4be",
+    "bytes": 408
+  },
+  "board3-qualification-20261212/tx-calibration/validation-summary.json": {
+    "source": "build/board3-qualification-20261212/tx-calibration/validation-summary.json",
+    "sha256": "5810a135a842090386a3481ffe1b08cf7e84c5e8442e2d4ee9b568fa39f3340d",
+    "bytes": 1797
+  },
+  "board3-qualification-20261212/tx-calibration/validation.csv": {
+    "source": "build/board3-qualification-20261212/tx-calibration/validation.csv",
+    "sha256": "42badea842ae7577f72cd86afde65baecd424be8da44f4c36c49d2c7c5deb35f",
+    "bytes": 646
+  },
+  "board4-qualification-20261212/calibration/eeprom/activate.py": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/activate.py",
+    "sha256": "5e92962bf992ec0f1659c40a7bf484f300ecfa95406f58eae278aba94b2ba1de",
+    "bytes": 6556
+  },
+  "board4-qualification-20261212/calibration/eeprom/activation-verification.json": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/activation-verification.json",
+    "sha256": "37c13bffc1916ade687a270f19ee91c88a7c85332e17bac807254c84dcdd55c3",
+    "bytes": 1216
+  },
+  "board4-qualification-20261212/calibration/eeprom/backend-activation.jsonl": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/backend-activation.jsonl",
+    "sha256": "49bed8611b120890cb28f8b4e93cabbb5bb146a12e8b15aa75c8533ae5d6d69f",
+    "bytes": 8545
+  },
+  "board4-qualification-20261212/calibration/eeprom/backend-activation.log": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/backend-activation.log",
+    "sha256": "808f2713adb82c3c2edf6d8d0cc3ab7395a0c23244e2233ab2359664543e9bad",
+    "bytes": 1400
+  },
+  "board4-qualification-20261212/calibration/eeprom/before.bin": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/before.bin",
+    "sha256": "a191dd25f1cb569fe3315132346fb334869edc88c4061f8d3ab7e59d528646e4",
+    "bytes": 4096
+  },
+  "board4-qualification-20261212/calibration/eeprom/plan.json": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/plan.json",
+    "sha256": "d2809bfa0b1bd6f8689468a5ff83c2b0474d0b13e30242239dcd180c1011f4f2",
+    "bytes": 1550
+  },
+  "board4-qualification-20261212/calibration/eeprom/rx-calibration.json": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/rx-calibration.json",
+    "sha256": "0480da55859e4d37ebec576b7a48bead0f53b6bef56b46a13da93e15d1aa2c0e",
+    "bytes": 549
+  },
+  "board4-qualification-20261212/calibration/eeprom/tools/program_rx_calibration.py": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/tools/program_rx_calibration.py",
+    "sha256": "62bfc82045074acdc29b193e14e3e386e77534d7c764acc6759b61ac8e6eb69e",
+    "bytes": 5557
+  },
+  "board4-qualification-20261212/calibration/eeprom/tools/rx_calibration_eeprom.py": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/tools/rx_calibration_eeprom.py",
+    "sha256": "6b60239ed31172ac7e37b379722226aae528b4fdfdedcd80b0a4e800459b27df",
+    "bytes": 6844
+  },
+  "board4-qualification-20261212/calibration/eeprom/tx-calibration.json": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/tx-calibration.json",
+    "sha256": "8c54d6ad94202337bda8ec8cfa0d5f9efc8000a130136a6dfbd1dd5d5bbefdc1",
+    "bytes": 547
+  },
+  "board4-qualification-20261212/calibration/eeprom/with-rx-tx.bin": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/with-rx-tx.bin",
+    "sha256": "62d588973104ac224334a429285e4f139a7d9d05fcadca26422f17a6c744606a",
+    "bytes": 4096
+  },
+  "board4-qualification-20261212/calibration/eeprom/with-rx.bin": {
+    "source": "build/board4-qualification-20261212/calibration/eeprom/with-rx.bin",
+    "sha256": "93e5b25db339bffa81a3e76c9328f4928c158d3537c481f0ff80037b06bc3b20",
+    "bytes": 4096
+  },
+  "board4-qualification-20261212/calibration/fit.json": {
+    "source": "build/board4-qualification-20261212/calibration/fit.json",
+    "sha256": "38ecef1c3103f72f2b77a96257a0a35a339574560e9d85f0f07c9ab4e7b869e3",
+    "bytes": 17690
+  },
+  "board4-qualification-20261212/calibration/refit-plan.json": {
+    "source": "build/board4-qualification-20261212/calibration/refit-plan.json",
+    "sha256": "2d6b1ca741a64846d386e99bdc4f63437a1ff651fcd42b3293cb7c1e1e03a4a4",
+    "bytes": 1614
+  },
+  "board4-qualification-20261212/calibration/refit-validation.json": {
+    "source": "build/board4-qualification-20261212/calibration/refit-validation.json",
+    "sha256": "7c843a66f38949d974da21d5cbec86fec2a978315fc1081553c4df76da5fec4f",
+    "bytes": 9781
+  },
+  "board4-qualification-20261212/calibration/rx-measurement-summary.json": {
+    "source": "build/board4-qualification-20261212/calibration/rx-measurement-summary.json",
+    "sha256": "6a94b730d191568ca6b2eea8f78453544559e7c8288fed0ed406efff951772ff",
+    "bytes": 1448
+  },
+  "board4-qualification-20261212/calibration/source-off-verification.json": {
+    "source": "build/board4-qualification-20261212/calibration/source-off-verification.json",
+    "sha256": "b4dcce9b333a70f25fa09720440c89dc19fe70aa85c3686aae2e315b052fca25",
+    "bytes": 441
+  },
+  "board4-qualification-20261212/calibration/validation.json": {
+    "source": "build/board4-qualification-20261212/calibration/validation.json",
+    "sha256": "d43a925b7afa2beedfbc96d034e99ede5842fc563b00668e7dc1c31d23e5d1f7",
+    "bytes": 15938
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/plan.json",
+    "sha256": "a6f98fe99289c7b64d0c9d204e623c56d025176529476ff62587f33ccb44fda2",
+    "bytes": 258114
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/progress.json",
+    "sha256": "abce3b937ebc3a56ed24cfd391ee36ff140e834f0a0b3afe6c7887c1d1efa5b7",
+    "bytes": 649
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/results.csv",
+    "sha256": "8eeb18237474b6aab49cc43a6d832838e2cbccb6cc8dda5634771a9176b74b70",
+    "bytes": 3078
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261212T223558Z/verification.json",
+    "sha256": "9db8417d479316b13a3fbc4ed820f79cb6f652784034ab9c46bfe81416dbd71f",
+    "bytes": 514
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/plan.json",
+    "sha256": "b28f8ad3e8be1f4b91ac3df632d81ac6d3b61ee4edd06b8ff248059e2287dae4",
+    "bytes": 258114
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/progress.json",
+    "sha256": "b54548bf7c69284c8b3d7788afce397bba395f74c28c02adbbf308007e92388a",
+    "bytes": 650
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/results.csv",
+    "sha256": "4394003533286217bd32359fc3ad7fe67afda54e707413a20edd3f40406c4a73",
+    "bytes": 3097
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T000641Z/verification.json",
+    "sha256": "f72d5b2ef075dc57b7b6655b0f7d24e7b4f8bb5d0d28788dfdf31f6ac9a885ba",
+    "bytes": 335
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/plan.json",
+    "sha256": "f9cf1b0964a980dffb50c0b3b7e3916f64a2a72d282519e4e7681dd7b96b3ac6",
+    "bytes": 258114
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/progress.json",
+    "sha256": "c81eb05dbb1f50248dc3e6e4363c92b8e6d60a943ee48939963c95126ecd27d3",
+    "bytes": 913
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/results.csv",
+    "sha256": "3d38d1bbf3a5406c7bd4953b6a154099b3ed71077dccbe3708bf0ad25d7a833e",
+    "bytes": 105388
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T094643Z/verification.json",
+    "sha256": "59d2ae8e7b334ad0fd670c4010514cce1610fca612a1e73e60d44e757fa5f4d6",
+    "bytes": 251
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/matrix-verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/matrix-verification.json",
+    "sha256": "63c608c82805c87e6688dbb32cc8d82c73863fb5e50183eab262f21580539446",
+    "bytes": 3400
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/plan.json",
+    "sha256": "53857d57bd48389a2f56bfcb2ff452ff701fc024e1dc85e9aae9eaf9ab72efdc",
+    "bytes": 258147
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/progress.json",
+    "sha256": "8017fa0790e1b26b92bfd77b489aa82c637222b0abeed87741b5af30b25a6eb7",
+    "bytes": 929
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/results.csv",
+    "sha256": "580439b9fb7e06c851f510aec60f39ce246b5816fd2dba5e1ee595068ffee57d",
+    "bytes": 140238
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/resume-source.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/resume-source.json",
+    "sha256": "6accdad2d032248beda17c4f1f6ec4c0f192d858791407cef95da1ce2657a5e4",
+    "bytes": 265
+  },
+  "board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/verification.json",
+    "sha256": "e603c173655fa190700abc160f1d5900139f127e4a0c4e9b3c54cfac5c33f03b",
+    "bytes": 267
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/plan.json",
+    "sha256": "19117d8a13473dd874022ccdac7bc2ddad8267e5efa4b8ab5cde2ff2364a1901",
+    "bytes": 1450
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/progress.json",
+    "sha256": "37d458f5beaf6e0ac46712def4653f94a33e801f83f8b53cee068da91a245224",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221841Z/results.csv",
+    "sha256": "4cee332ed8199bc7ed0cc63f5b8294332ed4ebb8195c6c3bc33fff7fb4e944d2",
+    "bytes": 209
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/plan.json",
+    "sha256": "9901b2dd9f0adae68482b1609012c0e9358b58e7ac1f11d0ddfe9dcc6a14a449",
+    "bytes": 1450
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/progress.json",
+    "sha256": "e54f156abe91b6a8b2aa55eecf34cf0d92e4aa43b47ae633bc440471d35b6e46",
+    "bytes": 222
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/results.csv",
+    "sha256": "a5e3a272c7323d78baa5e428fa0a0b71bc546f55b0cc165b8e3f526f47f79660",
+    "bytes": 1038
+  },
+  "board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-pilot/pi0-board4-rx-pilot-20261212T221937Z/verification.json",
+    "sha256": "6eecbde8cf31561877e7d6f3fe6b3757d4ca4a0f27a5ba3df4cddb3264884c02",
+    "bytes": 242
+  },
+  "board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/plan.json",
+    "sha256": "acfaeca5940aa233c8000023c1e9366963dde307d42d32c603ff8c2a360d34f6",
+    "bytes": 2051
+  },
+  "board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/progress.json",
+    "sha256": "2fe8c230146b2814a1fd5e8d51f7a8a906f8874a2545629cab8f9989ac216750",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/results.csv",
+    "sha256": "f7cc981f3cc8b55e741fb4022bc4c399f6b1d2004e82785c3716af81d4c9bf3e",
+    "bytes": 380
+  },
+  "board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-s1g/pi0-board4-rx-s1g-20261213T172138Z/verification.json",
+    "sha256": "159a653c052cf78e40ec625903f741243c1af125324af9025aae842d3958a644",
+    "bytes": 241
+  },
+  "board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/plan.json",
+    "sha256": "9e69de5e3b0ea01efbf1512d923d0946c921451bb64ea73b46da043708847119",
+    "bytes": 2257
+  },
+  "board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/progress.json",
+    "sha256": "495ee65cc4d43b9efa9cb8b4402ab79888defbf09503a069e2770329ceadc4f0",
+    "bytes": 227
+  },
+  "board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-rx-transition/pi0-board4-rx-transition-20261213T093201Z/results.csv",
+    "sha256": "18cb139c0ebc065c90e17f8e827c9bc841e27e684fe500212eac22e8d1a28ce8",
+    "bytes": 614
+  },
+  "board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/plan.json",
+    "sha256": "9982a31be7bd6a13fd31774c9b08cf6b637f0f2a105ec4b616a103e964517557",
+    "bytes": 1636
+  },
+  "board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/progress.json",
+    "sha256": "5244d7427091ba6273f21314f3304b568381f39d5a123245a41ebe449e28026c",
+    "bytes": 228
+  },
+  "board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/results.csv",
+    "sha256": "7b035ee044135baf4103934c041064a29843132d1976c57d330e43a514620dbe",
+    "bytes": 397
+  },
+  "board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-300-recheck/pi0-board4-tx-300-recheck-20261213T172719Z/verification.json",
+    "sha256": "47980045182b7f75787151e2a77862942f4d4d663b48b4c2b698a129320b191f",
+    "bytes": 241
+  },
+  "board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/matrix-verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/matrix-verification.json",
+    "sha256": "c1892d753179ebfa0eb469b6d60cc6d00e22996c5412ce76206be8e24f913be4",
+    "bytes": 960
+  },
+  "board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/plan.json",
+    "sha256": "0ea3aa58059b4137c731b85d527cbba1df318c6188cb0579ebcd080148f2b877",
+    "bytes": 258110
+  },
+  "board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/progress.json",
+    "sha256": "814e8194ea08d9ade43deaec762346b5634730342c86e1b77b0bafc421fb68df",
+    "bytes": 229
+  },
+  "board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/results.csv",
+    "sha256": "f34d0acc4e4db6e557f8680177188811aa6e9557ae6e7405cc371cb25dc6318c",
+    "bytes": 139004
+  },
+  "board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/verification.json",
+    "sha256": "d6e6970390219b081cf447f833640d8dd5f9e528b11e4614e75bc522ab4611af",
+    "bytes": 253
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/plan.json",
+    "sha256": "d0a6e859ab9da1f607c4d1edfd4fcb11b29d22fb40e57a1acfd51d0abb4e9320",
+    "bytes": 1413
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/progress.json",
+    "sha256": "13d9732c066c844f39c952a7b6faec25663b32b23baca9698bb63bfb8ddc5cb0",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222103Z/results.csv",
+    "sha256": "aa05f34bc1dddbc95b2913776ad8f4b0edf44f3b6c28a3fa6996d29a52e774a3",
+    "bytes": 280
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/plan.json",
+    "sha256": "e736ad60113380a5324c28ebf9301f3977d96553bfef07c270767f456eab0fc9",
+    "bytes": 1413
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/progress.json",
+    "sha256": "9e7b4d2468acf8c090f2d22a6bc3c1d8fe6bc3a3d1e4374b8b7d0ff50177665c",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222146Z/results.csv",
+    "sha256": "975a3db799d36d8c7ae1458440da1a76deb0b4a4758c81908e4278eec5d83f7f",
+    "bytes": 848
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/plan.json",
+    "sha256": "49903a733ba9bb3448dae31123bd2675679c6383462100d2e681346123ffb146",
+    "bytes": 1413
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/progress.json",
+    "sha256": "68fec05164738b3b254d2e392102b667efac36e5ef50cf3bc3f4dc5b04dedd70",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T222547Z/results.csv",
+    "sha256": "1dd27a25447e72916516e99a1034a48ff4c17721128db7b58dc81ca51d9fd2bc",
+    "bytes": 866
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/plan.json",
+    "sha256": "00579c4651869728d411617c4e8c6241bba5234d6d535d51acf497a80368fd71",
+    "bytes": 1413
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/progress.json",
+    "sha256": "e0021b2c7238823fcc15dcf16a5d008f9cea46698eabe578b4782a75934d1161",
+    "bytes": 222
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/results.csv",
+    "sha256": "24512e28a30e95a95496220ca772290461c86a033ca10c167a1e02e7ee75b31e",
+    "bytes": 1075
+  },
+  "board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-pilot/pi0-board4-tx-pilot-20261212T223158Z/verification.json",
+    "sha256": "093a846ad14f592418756409db7782a777bc9aef90ef52a0dda132b0ce9440fe",
+    "bytes": 242
+  },
+  "board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/plan.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/plan.json",
+    "sha256": "75ac9a1e87c9926133d61d102702dcf53e9df3ffcfe55dc3c3a6263ab8c6ebc3",
+    "bytes": 2014
+  },
+  "board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/progress.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/progress.json",
+    "sha256": "9f71c5b40745bee7a283ebb2c0f92a81dec2683c1c5fb94d3364bff2785cd2b1",
+    "bytes": 220
+  },
+  "board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/results.csv": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/results.csv",
+    "sha256": "3dba9862c86fa4a19fa031d48d4b63139cd41d2b109582b337f17a1611a7d4d0",
+    "bytes": 365
+  },
+  "board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/verification.json": {
+    "source": "build/board4-qualification-20261212/full/board4-tx-s1g/pi0-board4-tx-s1g-20261213T172210Z/verification.json",
+    "sha256": "be51c4ac8c4aa55a292d5e2fa1ef414b011784473a607109b3e6252102f64e96",
+    "bytes": 241
+  },
+  "board4-qualification-20261212/full/hif-300-recheck.log": {
+    "source": "build/board4-qualification-20261212/full/hif-300-recheck.log",
+    "sha256": "94c15da9eff9350176c72ee6740956cf9dec0b82c41c894568b92498b41c45cf",
+    "bytes": 2157
+  },
+  "board4-qualification-20261212/full/s1g-reciprocal.log": {
+    "source": "build/board4-qualification-20261212/full/s1g-reciprocal.log",
+    "sha256": "6b28c5bef1136eb3108c995ae1ed94e0ee21c62ca7ae7324c26f952f9e4c80fa",
+    "bytes": 4023
+  },
+  "board4-qualification-20261212/led1-off-firmware/nextpnr.log": {
+    "source": "build/board4-qualification-20261212/led1-off-firmware/nextpnr.log",
+    "sha256": "ead2200d70d8ef4ff45babf3413b2b71a2290c3d88165c33d55edf2b5577e6b6",
+    "bytes": 33227
+  },
+  "board4-qualification-20261212/led1-off-firmware/synthesis.log": {
+    "source": "build/board4-qualification-20261212/led1-off-firmware/synthesis.log",
+    "sha256": "64aef1fb86b57bc4f5bfa455682d4ea876257155b0cc014f4969259325be865d",
+    "bytes": 222894
+  },
+  "board4-qualification-20261212/led1-off-firmware/timing.json": {
+    "source": "build/board4-qualification-20261212/led1-off-firmware/timing.json",
+    "sha256": "287b2dbc6e4b2fd44b755986da25d9ce5f35a2b7138f65217967ed1f1b986d36",
+    "bytes": 26701
+  },
+  "board4-qualification-20261212/led1-off-firmware/top.bin": {
+    "source": "build/board4-qualification-20261212/led1-off-firmware/top.bin",
+    "sha256": "cf82bc850bd78cb255c37e1bc6afe5bbb48ed88c2c087acf2012a3b5935fcaf0",
+    "bytes": 32220
+  },
+  "board4-qualification-20261212/tx-calibration/fit.json": {
+    "source": "build/board4-qualification-20261212/tx-calibration/fit.json",
+    "sha256": "b647f617ab51c9a77d12aed459bd6f31bd77d0cb65e6e7e630969b2d2b5a6b93",
+    "bytes": 5633
+  },
+  "board4-qualification-20261212/tx-calibration/measurements.csv": {
+    "source": "build/board4-qualification-20261212/tx-calibration/measurements.csv",
+    "sha256": "e40498b33369edfd80565f9febcb02c1f3310c5f69458d52fe8eed0f46039d29",
+    "bytes": 1922
+  },
+  "board4-qualification-20261212/tx-calibration/pilot-observation.json": {
+    "source": "build/board4-qualification-20261212/tx-calibration/pilot-observation.json",
+    "sha256": "068015f7df3ece8167ca23e3791e72e717e19f100d1f27f327cc4cdd03ead62d",
+    "bytes": 487
+  },
+  "board4-qualification-20261212/tx-calibration/tx-measurement-summary.json": {
+    "source": "build/board4-qualification-20261212/tx-calibration/tx-measurement-summary.json",
+    "sha256": "eb58454b63e90af2e5775b5ebdfc5c3b6e1cc0f92fadc73690fe4a79d1abd1ac",
+    "bytes": 871
+  },
+  "board4-qualification-20261212/tx-calibration/validation-summary.json": {
+    "source": "build/board4-qualification-20261212/tx-calibration/validation-summary.json",
+    "sha256": "9a2841b5a3db0a28e1193728750a1b948fcc7b05d69d7159f4389f4ddeb0951b",
+    "bytes": 1800
+  },
+  "board4-qualification-20261212/tx-calibration/validation.csv": {
+    "source": "build/board4-qualification-20261212/tx-calibration/validation.csv",
+    "sha256": "3097aa3a2093f2cb9c6385a377a82b91981aeabed4250045770471dcf0325145",
+    "bytes": 651
+  },
+  "board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/results.csv": {
+    "source": "build/board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/results.csv",
+    "sha256": "4e0992d90a3f2133fa31449cb57fbcec54cee71485e6f3a064d471af0d77e79e",
+    "bytes": 140933
+  },
+  "board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/plan.json": {
+    "source": "build/board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/plan.json",
+    "sha256": "6d8c4b209d1b4e33473fe91ce816db5007015d3557218da6956707c7db61f400",
+    "bytes": 258115
+  },
+  "board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/results.csv": {
+    "source": "build/board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/results.csv",
+    "sha256": "df7498e1202b91a84c65370ec745ef8e91677655dac72fb6fe23aeb25482e1a5",
+    "bytes": 139856
+  },
+  "board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/plan.json": {
+    "source": "build/board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/plan.json",
+    "sha256": "c2a1115a5f3d6ac1aabef3ea6dc9fc26a8b3b7bed776e7779b02152bf6d581df",
+    "bytes": 258078
+  },
+  "board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/results.csv": {
+    "source": "build/board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/results.csv",
+    "sha256": "0d42db1d205ba1faddf017aa8d83767ad2a1f79a7a4271c6f886c9c3d3e63480",
+    "bytes": 138999
+  },
+  "board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/plan.json": {
+    "source": "build/board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/plan.json",
+    "sha256": "fd42e9e695f7adf9f24c77e26b4a649f50e4897d843b6751cfeb21986d9ec627",
+    "bytes": 258114
+  },
+  "board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/results.csv": {
+    "source": "build/board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/results.csv",
+    "sha256": "87a69b4b3092975be21109c4a09e0c38b7d154a80441793c0d5068e1fcbc8110",
+    "bytes": 138846
+  },
+  "board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/plan.json": {
+    "source": "build/board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/plan.json",
+    "sha256": "0dfcf7773594a67b891dd1e9f1692221a110f329acad325cb115162f6c77e339",
+    "bytes": 258077
+  }
+}

@@ -48,8 +48,10 @@ with zero recorded transport errors and valid SINAD in every transmitting
 measurement window. All 2,885 retained snapshots reconcile with the summaries;
 no TX state/start command was recorded on #3. Both radios were released.
 See the [#3 report and comparisons with #1/#2](board3-rx-qualification-2026-11-16.md).
-The inherited RX-only restriction remains; no oscillator-frequency measurement
-or TX qualification is inferred for #3.
+The November run was RX-only. On 12 December, Jan confirmed the specified
+125 MHz U25 was installed. #3 passed the HiF RX and TX matrices and the
+bidirectional CW check at 430.100 MHz. See the [device registry](device-calibration-registry.md)
+for the current RF24, RF09 and calibration status.
 
 ## Board #4 — EEPROM verified, RX qualification failed
 
