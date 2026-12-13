@@ -19,6 +19,9 @@ vvp /tmp/led1
 
 The LED1 test checks reset, digital-pin writes and readback for both the default
 image and the optional `FORCE_LED1_OFF` build used by reconstruction #4.
+`python3 software/libcariboulite/tests/test_board4_firmware.py` checks the
+packaged image/header/source hashes and UUID selection, including forced
+programming and failed LED1 verification with mocked hardware.
 
 The FSM recovery test also requires Yosys. It checks normal sending and a
 single state-bit fault after FSM synthesis. Automatic one-hot recoding is a

@@ -19,10 +19,12 @@
 #include <unistd.h>
 #include <dirent.h>
 #include <fcntl.h>
+#include <strings.h>
 
 #include "cariboulite_setup.h"
 #include "cariboulite_events.h"
 #include "cariboulite_fpga_firmware.h"
+#include "cariboulite_fpga_firmware_board4.h"
 
 
 // Global system object for signals
@@ -286,6 +288,13 @@ int cariboulite_release_io (sys_st* sys)
 int cariboulite_configure_fpga (sys_st* sys, cariboulite_firmware_source_en src, const char* fpga_bin_path)
 {
     int ret = 0;
+    const bool board4 = strcasecmp(sys->board_info.product_uuid,
+                                   CARIBOULITE_BOARD4_UUID) == 0;
+    if (board4 && src == cariboulite_firmware_source_file)
+    {
+        ZF_LOGE("Reconstruction #4 requires its embedded LED1-off firmware; refusing file override");
+        return -1;
+    }
  	switch (src)
 	{
 		case cariboulite_firmware_source_file:
@@ -293,7 +302,28 @@ int cariboulite_configure_fpga (sys_st* sys, cariboulite_firmware_source_en src,
 		break;
 
 		case cariboulite_firmware_source_blob:
-			ret = caribou_fpga_program_to_fpga(&sys->fpga, cariboulite_firmware, sizeof(cariboulite_firmware), sys->force_fpga_reprogramming);
+            if (board4)
+            {
+                /* An already operational FPGA may contain the standard image.
+                 * Always load the UUID-bound variant before touching RF state. */
+                ZF_LOGI("Reconstruction #4: loading board4-led1-off FPGA firmware");
+                ret = caribou_fpga_program_to_fpga(&sys->fpga,
+                    cariboulite_firmware_board4, sizeof(cariboulite_firmware_board4), true);
+                if (ret == 0)
+                {
+                    int led1 = -1;
+                    if (caribou_fpga_get_io_ctrl_dig(&sys->fpga, NULL, &led1, NULL, NULL) < 0 || led1 != 0)
+                    {
+                        ZF_LOGE("Reconstruction #4 LED1-off firmware verification failed");
+                        ret = -1;
+                    }
+                }
+            }
+            else
+            {
+                ret = caribou_fpga_program_to_fpga(&sys->fpga, cariboulite_firmware,
+                    sizeof(cariboulite_firmware), sys->force_fpga_reprogramming);
+            }
 		break;
 
 		default:
