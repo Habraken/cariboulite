@@ -15,8 +15,13 @@ describe prepared writes; activation verification records describe the final
 readbacks. The privileged writer receipts remain on the device.
 
 The comparison script uses the archived CSV inputs and produces logarithmic
-frequency plots. It requires Python, NumPy and Matplotlib. #2 used a nominal
-90 dB link; #1 and #3 used 80 dB. The plotted measurements retain that difference.
+frequency plots for #1–#4 with the original board as the reciprocal counterpart.
+It requires Python, NumPy and Matplotlib. #2 used a nominal 90 dB link;
+#1, #3 and #4 used 80 dB. The plotted measurements retain that difference.
+#4 uses the independently verified completed RX and TX matrices, including the
+resumed RX run. Its sweeps used the dedicated LED1-off FPGA image.
+The comparison outputs were regenerated in place to include #4; `summary.json`
+identifies each source CSV, and the archive manifest records the updated hashes.
 
 ## Reconstruction #4 LED1 image
 

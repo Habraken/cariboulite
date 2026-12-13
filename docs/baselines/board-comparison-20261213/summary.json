@@ -1,11 +1,13 @@
 {
   "sources": {
-    "1-rx": "build/board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/results.csv",
-    "1-tx": "build/board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/results.csv",
+    "1-rx": "docs/baselines/board1-qualification-20261209/board1-rx-matrix/pi0-board1-rx-matrix-20261209T172647Z/results.csv",
+    "1-tx": "docs/baselines/board1-qualification-20261209/board1-tx-matrix/pi0-board1-tx-matrix-20261209T205904Z/results.csv",
     "2-rx": "docs/baselines/20261123-pi0-board2-rx-frequency-rate-sweep/results.csv",
     "2-tx": "docs/baselines/20261123-pi0-board2-tx-frequency-rate-sweep/results.csv",
-    "3-rx": "build/board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/results.csv",
-    "3-tx": "build/board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/results.csv"
+    "3-rx": "docs/baselines/board3-qualification-20261212/full/board3-rx-matrix/pi0-board3-rx-matrix-20261212T090234Z/results.csv",
+    "3-tx": "docs/baselines/board3-qualification-20261212/full/board3-tx-matrix/pi0-board3-tx-matrix-20261212T131549Z/results.csv",
+    "4-rx": "docs/baselines/board4-qualification-20261212/full/board4-rx-matrix/pi0-board4-rx-matrix-20261213T124234Z/results.csv",
+    "4-tx": "docs/baselines/board4-qualification-20261212/full/board4-tx-matrix/pi0-board4-tx-matrix-20261213T133958Z/results.csv"
   },
   "summary": [
     {
@@ -61,6 +63,24 @@
       "median_sinad_db": 23.50299365942029,
       "valid_sinad": 164,
       "flagged": 0
+    },
+    {
+      "board": 4,
+      "dut_role": "rx",
+      "attenuation_db": 80,
+      "median_rssi_dbm": -81.83333333333334,
+      "median_sinad_db": 24.827532738095236,
+      "valid_sinad": 168,
+      "flagged": 0
+    },
+    {
+      "board": 4,
+      "dut_role": "tx",
+      "attenuation_db": 80,
+      "median_rssi_dbm": -82.20833333333333,
+      "median_sinad_db": 24.873208333333334,
+      "valid_sinad": 165,
+      "flagged": 0
     }
   ],
   "paired_differences": {
@@ -79,6 +99,22 @@
     "board3_minus_board1_tx_sinad_db": {
       "paired_points": 163,
       "median_difference": -1.822416666666669
+    },
+    "board4_minus_board1_rx_rssi_dbm": {
+      "paired_points": 172,
+      "median_difference": 3.758333333333333
+    },
+    "board4_minus_board1_rx_sinad_db": {
+      "paired_points": 168,
+      "median_difference": 0.027499999999999858
+    },
+    "board4_minus_board1_tx_rssi_dbm": {
+      "paired_points": 171,
+      "median_difference": 2.7159090909090935
+    },
+    "board4_minus_board1_tx_sinad_db": {
+      "paired_points": 164,
+      "median_difference": 0.006169960474307956
     }
   }
 }
