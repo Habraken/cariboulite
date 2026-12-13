@@ -1,0 +1,606 @@
+{
+  "schema_version": 1,
+  "archive_id": "cariboulite-evidence",
+  "created_utc": "2026-12-13T20:02:35.448323+00:00",
+  "source_commit": "c7a9ac99f12f1b4720bcc65327c0fded6fcd2c5c",
+  "selection": {
+    "tracked_directory": "docs/baselines",
+    "suffixes": [
+      ".tar.gz",
+      ".jsonl.gz",
+      ".wav"
+    ]
+  },
+  "object_layout": "objects/sha256/<first-two-hex>/<sha256>",
+  "source_files_removed": false,
+  "files": [
+    {
+      "path": "docs/baselines/20261003-fm-step4/wbfm-headphones-2msps.wav",
+      "bytes": 2880044,
+      "git_blob_oid": "010a04b021fbf79dc36c9b9fff755cfbe2ee56d7",
+      "sha256": "bb845f595fec1c134211eb39f4ae42ba021504e21b731c57cc3a8adb0a9ecba4"
+    },
+    {
+      "path": "docs/baselines/20261003-fm-step4/wbfm-headphones-4msps.wav",
+      "bytes": 2880044,
+      "git_blob_oid": "819bb9e2674d07efdc4b20ecf5e1309fc84aa0f4",
+      "sha256": "ba72a8c5f879ec97fda38f5a26c1f129a4c4ea5123b3a0abcdce3e0051b5b111"
+    },
+    {
+      "path": "docs/baselines/20261003-fm-step4/wbfm-headphones.wav",
+      "bytes": 2880044,
+      "git_blob_oid": "4a1e52bb3ed836c3975cb50f8bdf411a0fa0bde3",
+      "sha256": "1a9e4c73d5e772b757c9aa1ea6ae3228ad0561b7e06c0e1ca37e6d0d79764fe5"
+    },
+    {
+      "path": "docs/baselines/20261121-pi0-board1-frequency-rate-sweep/paired-snapshots.jsonl.gz",
+      "bytes": 26316648,
+      "git_blob_oid": "fdb9dcb45bb77ed86bc289ca345066bce6814629",
+      "sha256": "c9c055767bb97634520c84b96930ab717a381d2f9401e007a074765318647d87"
+    },
+    {
+      "path": "docs/baselines/20261121-pi0-board1-frequency-rate-sweep/rx-host-artifacts.tar.gz",
+      "bytes": 21603778,
+      "git_blob_oid": "a891915bba8c487a503b4ae0374c96d84b5abaae",
+      "sha256": "41409edca88eee5b9073b69f0e5a9f4ee5e2f6015850ce15a9441bfd80d0e56c"
+    },
+    {
+      "path": "docs/baselines/20261121-pi0-board1-frequency-rate-sweep/tx-host-artifacts.tar.gz",
+      "bytes": 21888933,
+      "git_blob_oid": "4048c3e7e7310423444ca768e96e51a30f6b1ce3",
+      "sha256": "dc1e704c04e090b90a45f081b061ed625218fdb5a20103d3add02b797b434183"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-hif-bypass/analysis/carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "d257946b5e16e06a2962918f04b46c52ce739d47",
+      "sha256": "5a6f18b40f7bcb9a67fd29df5f913f540b65c84409c7c452a49f239fd37e5bb7"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-hif-bypass/analysis/ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "3f184c897796c00a15a8905d8a2c0b4430e02c73",
+      "sha256": "027f7a26a3fbcbd841461297473852758779884e1eec238114f8645389066745"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-hif-bypass/analysis/tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "1c1880dd8c4549f3fa9780b435b22e38b7c93852",
+      "sha256": "c815bc9aa07e2953e275f34676ca7f517b33080e1d1f003b10081afac4c18326"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-hif-bypass/captures.tar.gz",
+      "bytes": 57598898,
+      "git_blob_oid": "a627bd10fcfd6c74bde4db17039093710c2552dd",
+      "sha256": "40a0bea4674ccb0b3638a794cb23e97254d10f8bcc566ad46e5e554ceb80dda1"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/a8__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "cdecad522e0a612a44a091b41e3f3b7779c44b94",
+      "sha256": "7b3bd80a4264915c8443d29f27daace7fe7e47de64abb4576073de9212acb953"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/a8__ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "77addfdc2010f5d261fcd5de3e62cafcfefe627d",
+      "sha256": "f17b4b2df7603a8f75e4e623f2293abb363ffe307b1ccab217f873daf8fabc5f"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/a8__tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "707b724ffa9ee24a982f20717f279239f8e8e0cb",
+      "sha256": "081f8036a2ce4761c232eab29029ba651769e529493e5094eab05512a4359e48"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/b4__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "10cc18546cbf6323accdeb9aead410aa3b651b18",
+      "sha256": "58d18bf8fee0aee3087a27afb735ab74f7b81d6641e0142ee93d34bc99f86c2c"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/b4__ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "b0c4d2121dcf6864f9adadca8399da1a0fbfbb4d",
+      "sha256": "be5b1cd8fdd4fd57df7108f0022b0d4b0a85f1b0b07d49b440d41242b6a0d680"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/b4__tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "58e51f8647c5bce109c63e1fccd84889df7f6486",
+      "sha256": "9448d0352bfe768c0e91ef95ea4564a68d3a53e7896dca2c1438b776149b50df"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/c2__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "d3930d434126057c163c04612bb289d3eedca30c",
+      "sha256": "aeebbe598c46b6d46273594b3b5481487783fba772d69def3f3ecbfc3612a9fe"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/c2__ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "b27486d63e084da20edc3881b9a43c835cf6a177",
+      "sha256": "b91b9a8c9e6633f195e6b764b4417e03b43780198d37512de9d59e5a1ed703ba"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/c2__tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "2541188362d373e4e783f7dac34b2ffa0572e47a",
+      "sha256": "ab4b381c6545e027e15e289d167ac99250f56239e5669b452215c341bd976832"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/d8__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "7059c46ae7014eae3983a00d63b886fba01cab03",
+      "sha256": "086f610e673580d1e9f69dc0aa6abd98eb32a00b0d3707e4f4e6948e044a5efd"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/d8__ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "8291f63dd0de97f09a67cee5bd9358c6988166ae",
+      "sha256": "d7f4e110c43ce3dca5b93b1b45bd195c55b518583aea86f8138fca22d372b516"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/d8__tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "dc33071f960e449c9d4d21ee7b2b1d9dac8207fa",
+      "sha256": "b8d61a3e19bd4b9a3f63ff8bc8be199ea496e2eae674e9bc8f2d0c0707ed6a65"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/e8__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "66c04f295da4643ae07fd842f430ea0273e63748",
+      "sha256": "750acb188dd035a1b7e754cf24de6741c772d17ec85fea2bc52eee6f0b6df2c5"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/f2__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "72ce6ab1adb55649cce02e0405623b3e3ab99dc1",
+      "sha256": "85c16491fac178c55cbf1f2f037eda8996c67f4934e2e442ce855ad631482c94"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/g4__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "1bdaff320fc85250e155cdab36042afe7c8e4200",
+      "sha256": "4d14730ad3bdea69d25817f01f96b60426d78e5afe0da0f22ccda4ed01e2a287"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/analysis/h8__carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "65b92bad7b877cffc8791e03a5a088e8c712fd49",
+      "sha256": "fb3033c12571736790ebf89f2a618fac85aee9ce9c34c8102fb659f2f0390816"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/captures-a8.tar.gz",
+      "bytes": 84702089,
+      "git_blob_oid": "5731717a3c69e9ae046639c4a31ad36cc7901019",
+      "sha256": "2b2f58e9e0b5478ec03bd5e2a4642d2b4b0db9e4dedc114ee7f1ea4b8b08eea8"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/captures-b4.tar.gz",
+      "bytes": 82755504,
+      "git_blob_oid": "1e073d02ae8fda24a6422010218ed65a16a28502",
+      "sha256": "ca7dd0df83d4e2851af4f59cc9e29f5f0e6b74f7caf037eecf04517c73f376eb"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/captures-c2.tar.gz",
+      "bytes": 81818966,
+      "git_blob_oid": "77c812c20af997d7eadd30528c0216b2e3b29225",
+      "sha256": "b163aa9519cad783c9c70acc71759a07a73f555a10eac2051ed23964597d89bd"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/captures-confirmation.tar.gz",
+      "bytes": 30973112,
+      "git_blob_oid": "36f95476d663b70e2a11693203a7ae6c3b4e5bc6",
+      "sha256": "212918cbb7a57e413f523a978c97c4eb76352d44509a3b5a226f9c5f3da90049"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/captures-d8.tar.gz",
+      "bytes": 81100292,
+      "git_blob_oid": "7b12275fd9afd4ddb0e4125d9aab519e3f921462",
+      "sha256": "c9ed3f6cd1668ecd139cc4c44cbc97b15059d3bbf84d97565f3adee70f827c59"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reference-drive/tx-session.tar.gz",
+      "bytes": 401649,
+      "git_blob_oid": "4d50899a5ce3df2ae6ca1ad84ac39fa9fa39bdb9",
+      "sha256": "9c1aa6ee17ce64b26922d1c717b2fb1b380e99e3639f6a7fa9296c2c81ed59a1"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reversed/analysis/carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "97d6dc215e07221af20b05514fb72ab4cf7b4f5e",
+      "sha256": "00a5120154511ff408291c3c678a0ba177afbd53f2eb812c2978482b283c7f4b"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reversed/analysis/ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "1c35c9ef0e004430ed08142fa780745459588ccd",
+      "sha256": "abfad9951cd4ad3c8124e3ae93c7eee887cbec8349f8481b05653fe3a2ba02e8"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reversed/analysis/tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "8dfd98d643e1ea8e139347bf5ffcadd10b6b2e9a",
+      "sha256": "0a3af910294782562fa8c21ef56da029ac426f2c472e3851b716ce8ee764f3e7"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-reversed/captures.tar.gz",
+      "bytes": 81060684,
+      "git_blob_oid": "62596c5074c28335603845b7511ab336615a498f",
+      "sha256": "d4184ad1048b1ce7307b69c3641888357003e27edf5f385c4f12df1e2fe63f3e"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-s1g/analysis/carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "5c0a4efe82be21b04adeb49d758d77f2f079a530",
+      "sha256": "660fb461eb8d9f5c2cb468cbd32112338044c516db7847f15ebfb0e9621b021d"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-s1g/analysis/ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "be81f32d9db4a0e71f106fae4f1bbd0365103b20",
+      "sha256": "20e8508dfe0e703600ce9c083d6082c1856366a4efdf14f33c50d3fe059e42f0"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-s1g/analysis/tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "5ab77ac999f3cca4af9c65797694501ab5c64950",
+      "sha256": "affaf0a381a4f1dfb3b8ac4a15aaf0f6985cedee15c933c2df246bb96fa94b04"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle-s1g/captures.tar.gz",
+      "bytes": 63387684,
+      "git_blob_oid": "a84b451dbb0c68141069c51c6cc1700f802863c7",
+      "sha256": "531a72705609355dbe1778b0aa6909a7eda574eebb48d64533ba4c2e02561324"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle/analysis/carrier.wav",
+      "bytes": 576044,
+      "git_blob_oid": "c5a2c8fa5b2e0d7b3f649bae71d7d213a0b055e5",
+      "sha256": "e6b62522c338cf720c5976fbba298c61a5814b1969e6328397d6ddeaed67af85"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle/analysis/ctcss_only_rx_on.wav",
+      "bytes": 576044,
+      "git_blob_oid": "42ea987daed80cb58b7b02a17f2c7f3f3c516c6f",
+      "sha256": "302ac6d9e6e9342bb1f0dd989e59ec6770aa3b4694fe17cd4cd90cdeaa0d17a8"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle/analysis/tone_1k.wav",
+      "bytes": 576044,
+      "git_blob_oid": "28449d1c74adafc2f73055f3a2d8e5aeeeddc459",
+      "sha256": "d9768267dc88fc1c023230219acf407ed7351269184058bb869af6c94651f58d"
+    },
+    {
+      "path": "docs/baselines/20261122-pi0-whistle/captures.tar.gz",
+      "bytes": 77952937,
+      "git_blob_oid": "d736c6a6e8dfadd11ee9d9534b72039589bf59e2",
+      "sha256": "288744701b3873a3d13ea4b03317e1c219b15092f5642dae366cd3c2dfe26530"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-rx-frequency-rate-sweep/paired-snapshots.jsonl.gz",
+      "bytes": 30817124,
+      "git_blob_oid": "c4274db89f06383376d0a47b0ecd80ec319fe883",
+      "sha256": "191a0f19661ef77884185eebe0799bf553221e02f92bc9b70fc39b4ae33b6879"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-rx-frequency-rate-sweep/rx-host-artifacts.tar.gz",
+      "bytes": 24245989,
+      "git_blob_oid": "81ace939a065006fb6175fd3b7afe80cf48b85ec",
+      "sha256": "14404f0efea5557b6eb8d86e55767a4d245c96dfec1cd6aa4bedb075b2340f42"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-rx-frequency-rate-sweep/tx-host-artifacts.tar.gz",
+      "bytes": 24227663,
+      "git_blob_oid": "018840ccf18484a6031ccb15bb6442261e724d0c",
+      "sha256": "89a8dcacd94c382894bacd4ad05b6efabcaa8b092756bd0ac3e19ff792808a85"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-tx-frequency-rate-sweep/paired-snapshots.jsonl.gz",
+      "bytes": 31267351,
+      "git_blob_oid": "c881ed24f29b3a4bed43cb01ae75431c5fb5d86b",
+      "sha256": "9f2883ea410c06b426b40c75cef279269c122d7aacad7a2b172cc6e3da55ce50"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-tx-frequency-rate-sweep/rx-host-artifacts.tar.gz",
+      "bytes": 24381428,
+      "git_blob_oid": "9f4e88172d074b85770b9f0a3142d31d304d0add",
+      "sha256": "1a8386baf8622260562b969c8184d2dd9e78efeeb7c386f39237cca8df05ef15"
+    },
+    {
+      "path": "docs/baselines/20261123-pi0-board2-tx-frequency-rate-sweep/tx-host-artifacts.tar.gz",
+      "bytes": 24445000,
+      "git_blob_oid": "59d2c4e82ff6c9bec6fef1ce49cbc88c8b6e7c9c",
+      "sha256": "53bb7acb59d27588d14432e58a75ede6b5e2c043243974ac2af8a4a6f9ad3999"
+    },
+    {
+      "path": "docs/baselines/20261124-pi0b-tx-startup-recovery/host-artifacts.tar.gz",
+      "bytes": 333062,
+      "git_blob_oid": "65ee636f11c01deff9c98fe5d817b25b1c73df59",
+      "sha256": "8aa5367f27b2c91e25ad45b2f7d48614f567de372d2e5f14b5b77f6fa6f22767"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/atx_brx_183933-rx-host.tar.gz",
+      "bytes": 92830146,
+      "git_blob_oid": "9ee0a050afec67b27b1aa04be95203565ef3a679",
+      "sha256": "e7d68e9b374efef3fb0071344c7ee14713e8ac06d9a0decb211aa05f6fd50f46"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/atx_brx_184521-rx-host.tar.gz",
+      "bytes": 44356558,
+      "git_blob_oid": "960b346960e60fbad1bb0c90e3c65befcdbe92b5",
+      "sha256": "d61dc6d8cf7fa7b2b784e55dba6ed6db7c2cb9779bcd3c6d1987974ef67e055e"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/atx_brx_190138-rx-host.tar.gz",
+      "bytes": 40588847,
+      "git_blob_oid": "34356dbcb845e70c2312f11c6ba96edffd62cabe",
+      "sha256": "b903900f9d776969aa57c7ced369b8912ff9d0a7bf6e2fddfcfeea91f4b85c08"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/atx_brx_190235-rx-host.tar.gz",
+      "bytes": 39030961,
+      "git_blob_oid": "b3f5f505129142011f977848c709db6ad10b58ed",
+      "sha256": "bdb1e93b76225538c710197bf9c1c3a3219e8ebdcbd2152e9ca81e249e4de92c"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/atx_brx_190325-rx-host.tar.gz",
+      "bytes": 40220249,
+      "git_blob_oid": "46fb3cb0f54dc63b742905c7d300e15bd69ac769",
+      "sha256": "caff2a4370fc9e36cbe78bb93666110a6445a227850580cede7a30d536ead498"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_183933_carrier.wav",
+      "bytes": 768044,
+      "git_blob_oid": "502b3e7017a3aa429d1616387ecc9f9bf7a6eb1e",
+      "sha256": "397bfb303b55405561966f7cd37a61bf2afafaf1eaafc2963eeb40794520735a"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_183933_carrier_end.wav",
+      "bytes": 768044,
+      "git_blob_oid": "224b65e5711e38c05d667e31d92a2f8a3d5907c1",
+      "sha256": "359180f7c484d1088bbd172dce9c7a623c4a2472588ba1204de98cc72a5b6c73"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_183933_noise.wav",
+      "bytes": 768044,
+      "git_blob_oid": "b059efa36691ad1448bbd06d5c2a9a864d5cf5b8",
+      "sha256": "b26f1fa92c946bffb424700e1078bf8c1c31a4dce1684ee3a95e462d952a5c66"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_183933_tone_a.wav",
+      "bytes": 768044,
+      "git_blob_oid": "21c09151ee4d0229793b85e6921c4f2df292e682",
+      "sha256": "38afd0141dc748c24e1e46ca94c65d0a2690c54cbd7e8ad0f4d5ebd453bb9cf4"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_183933_tone_b.wav",
+      "bytes": 768044,
+      "git_blob_oid": "368ab18f949835376102feb6749ef1c1a7420179",
+      "sha256": "acdcae8e96c9810d486dbb78827f1a17f870dd89065a302e7a1dca1a5875f65b"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_184521_offset_m5k.wav",
+      "bytes": 768044,
+      "git_blob_oid": "8094ae18e4531bce04393f22dcd49e6048dd88e7",
+      "sha256": "b454f5a8201034f628514aaa5fc6003276573beb4d94aef59ddc5192dbd1d775"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_184521_offset_p5k.wav",
+      "bytes": 768044,
+      "git_blob_oid": "ca8db63d7031e828fe89fb4ebc221a68e98cc26c",
+      "sha256": "bfc6132d9d01396eab33686268be916866a93f082da4bea4575199d32c0a9f19"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190138_carrier_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "80b50262ace45785fe7b5ae81a042fe433074bd7",
+      "sha256": "622f4ef77d041c914aafd30c88058d358f53b15ded78457d5ba200e3f3ebc1b7"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190138_tone_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "9c625337e2ec02ef7d0a59ea288648232cdf587c",
+      "sha256": "8eb77597b2046d930ee8c9e0f84f4ed065c9691f2f92b6a849f6a0df4e695f4d"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190235_carrier_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "30e3d102b21a3c7144e770826a03d114c3c7451a",
+      "sha256": "c8889e564692b2d86a84f21a647e672b4cfce8a27074b97d27aae6062ed42b69"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190235_tone_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "1b94fed87b784bd8e0595846b47e087381edb59b",
+      "sha256": "5fa3bcaf1058e37e5736f280cb9d0b7bfa7982a1ea550f3e4de88157c5c6a9b9"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190325_carrier_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "13b3491e06ad40f2d4995ea9d10acefe41c79c41",
+      "sha256": "29d29d8774674b752927e4d82a7f77b562c898280783b2ec58e0bc60bcac7ebd"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/atx_brx_190325_tone_probe.wav",
+      "bytes": 768044,
+      "git_blob_oid": "243382d7d34d8a357ef647a31538c5830ce01e4d",
+      "sha256": "228f1ec902814f18c5d078431b7a3142d35c5bd69f89005d5c74671c744c0ffd"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/btx_arx_183422_carrier.wav",
+      "bytes": 768044,
+      "git_blob_oid": "1a8c0988cfab33ffd7dd748b42d548250fd7c585",
+      "sha256": "50e550f463e99e2ba19831dada141d8e7494f68ab47d7fef3b4ef1982d4d46cf"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/btx_arx_183422_carrier_end.wav",
+      "bytes": 768044,
+      "git_blob_oid": "51726f6ef92d8e56a0440ee8cefef298b11abb68",
+      "sha256": "c8e483ce24e766571239ebd35f0bf1a875ff555a8c5250086836e4bc025071d0"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/btx_arx_183422_noise.wav",
+      "bytes": 768044,
+      "git_blob_oid": "3f96d1b917bd61761193579cc8776c468730953f",
+      "sha256": "c61b624db773374e1bf755d98efbd8098b1ee4fc9d2efc6c35fdaa653022a9de"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/btx_arx_183422_tone_a.wav",
+      "bytes": 768044,
+      "git_blob_oid": "03c5836010dad6d2712c47a8b2e3199beb6cc0c9",
+      "sha256": "9a535c3e31a52796736678a58b30036465140d75b79a827c8f2437c3bd1da943"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/audio/btx_arx_183422_tone_b.wav",
+      "bytes": 768044,
+      "git_blob_oid": "4a2f1d1c710d46d8021b71d95339851ece7d8e99",
+      "sha256": "bb67a45b7da21fb76f8b08d707fc81f1a2969c78c0ade13f0c1811f4fa531f1b"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/btx_arx_183422-rx-host.tar.gz",
+      "bytes": 90120006,
+      "git_blob_oid": "aa3d9e0d8a2020cca9e9a8a1d53bc7cbcdd77c70",
+      "sha256": "75e7c5f0d83feb51aa1dbfbd881552a21199cecbd3ee3dc33a72b302234d37c3"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/if-controls-tx-host.tar.gz",
+      "bytes": 74631,
+      "git_blob_oid": "4218562c4c21bd3974960b0dc212585df999ea7c",
+      "sha256": "808e24969323270aff45500dd7f023aa4ee5d5dc51dfab0c1c9134a5ea074a51"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/offset-tx-host.tar.gz",
+      "bytes": 24965,
+      "git_blob_oid": "bfa3e30be8f6a905b21b2598569806440ecf890f",
+      "sha256": "7d54631b6398a5ba5d289102ba597735f310a0d02529be534e4c821636f07050"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/pi0a-tx-host.tar.gz",
+      "bytes": 50790,
+      "git_blob_oid": "69555178dcbf5bad7758ad1b61c356251808fb4e",
+      "sha256": "e862bb28c8c0b59bd1c558b9516381a92cb5ea08f42046de15053ee1173b2ac7"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-demodulated-audio/pi0b-tx-host.tar.gz",
+      "bytes": 50910,
+      "git_blob_oid": "25ad2c5304bd6089a8b1f82c0655953c86064c61",
+      "sha256": "28b9692ca88d3aa183fa66e51614061d9f59638fe65ac28091856e28e1bfaf04"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-physical-separation/first-three-rx-host.tar.gz",
+      "bytes": 49804507,
+      "git_blob_oid": "b55b590e1d156adc0f1d1474110340f528c335f7",
+      "sha256": "b2faa0e29a56f006e8bbe5dce5614e4f083bf00f152bb1319498dea59ae36695"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-physical-separation/last-two-rx-host.tar.gz",
+      "bytes": 37410027,
+      "git_blob_oid": "7167c0dad018e6ad878d044e2906f3415b372a92",
+      "sha256": "6d49ff9a14f9176a909e9a5bcdc2578c9d6babaec7d371d5cc53c48075d3775b"
+    },
+    {
+      "path": "docs/baselines/20261125-pi0-physical-separation/tx-host.tar.gz",
+      "bytes": 50036,
+      "git_blob_oid": "079a195ad86ee2effced68ff1e7effea3d29e532",
+      "sha256": "425beb9c61241c6c39bccf30ff5047b110783ded695accba79913dce5b5f5ba0"
+    },
+    {
+      "path": "docs/baselines/20261125-pi4f-sdrpp-auto-bandwidth/deployment.tar.gz",
+      "bytes": 102858,
+      "git_blob_oid": "676fb9d7f21e3e6cab1a56313287ed3b8256629a",
+      "sha256": "f36991ef134adc010e653939fea5f3f9b41cf5d4468f1628d926a494e74dd9f4"
+    },
+    {
+      "path": "docs/baselines/20261125-pi4f-soapy-rate-investigation/4msps-followup.tar.gz",
+      "bytes": 14637,
+      "git_blob_oid": "b31aa21403be31cdee0e7e0b6b225f68a9c06a7d",
+      "sha256": "880ced5a3c0bcafd0771d658655e84aa042b45748fb0407f2433cc1bb1d16c4a"
+    },
+    {
+      "path": "docs/baselines/20261125-pi4f-soapy-rate-investigation/fix-deployment.tar.gz",
+      "bytes": 335141,
+      "git_blob_oid": "791fc684fffa00c61960a119269ed01bd911250f",
+      "sha256": "3c668cfc23920a250d6330532ccacbbf1b225618953453e606e86098e01891fb"
+    },
+    {
+      "path": "docs/baselines/20261125-pi4f-soapy-rate-investigation/server-baseline.tar.gz",
+      "bytes": 3045,
+      "git_blob_oid": "93207d081b7c557c15eab4de6d588aad846bccb1",
+      "sha256": "aef175e4673deae50acbda0d731d09c2a60d1370df3e6643960c82f3e00f1b4a"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-frequency-rate-sweep/pi4-two-metre-20261127T081042Z/paired-snapshots.jsonl.gz",
+      "bytes": 32208257,
+      "git_blob_oid": "44a1dfeb672b759650443820a06b420692962fae",
+      "sha256": "de39c2baa7557c7f214a483616f3b3aec4485ab8fb6ac72a8e552952ac4fb92d"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-frequency-rate-sweep/pi4-two-metre-20261127T081042Z/rx-host-artifacts.tar.gz",
+      "bytes": 23984875,
+      "git_blob_oid": "d9fa8a3c43a89f8559683fe9b6d2f55ac143c841",
+      "sha256": "248a7fcf409a4edbbb523199b90947e7a6131b695e403647d500323e16450f6a"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-frequency-rate-sweep/pi4-two-metre-20261127T081042Z/tx-host-artifacts.tar.gz",
+      "bytes": 24115109,
+      "git_blob_oid": "5e35de7fdcc2707ebd91f2d924203e4d462feca3",
+      "sha256": "91ff70fd12c79a3edbc75b3f0041932b1d8662360672c7576f5fbb52143731aa"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-reverse-frequency-rate-sweep/pi4-two-metre-reverse-20261127T120321Z/paired-snapshots.jsonl.gz",
+      "bytes": 32086268,
+      "git_blob_oid": "84a089aa7fe0a5c9846147075e129b7593cf8036",
+      "sha256": "418027fcc0c5c4886d6c8ed2e3ad3c47c18ee16f2409753036112ab98145ee8f"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-reverse-frequency-rate-sweep/pi4-two-metre-reverse-20261127T120321Z/rx-host-artifacts.tar.gz",
+      "bytes": 23921846,
+      "git_blob_oid": "bde5834feeec34d215e73d822eb5629ee63d93de",
+      "sha256": "47a6cca77abcc01688a5f71c378e77deaf820cda8828c971ef357bdd29f25ebf"
+    },
+    {
+      "path": "docs/baselines/20261127-pi4-two-metre-reverse-frequency-rate-sweep/pi4-two-metre-reverse-20261127T120321Z/tx-host-artifacts.tar.gz",
+      "bytes": 24239008,
+      "git_blob_oid": "f2798465013767b66f9ef95f8453d44d7894331c",
+      "sha256": "5ecc237773ba0400c314fb065591fa1243ed85dba819683d46f1dc37785854e2"
+    },
+    {
+      "path": "docs/baselines/20261128-cw-receive/live-listening-levels.jsonl.gz",
+      "bytes": 30107,
+      "git_blob_oid": "24d25ce5fef4c2c13b6a0fb6fa21b2bf791235c2",
+      "sha256": "0937ef0f6ff73983e01fe98fc8f8f349f5d4fb56bf3c6dab16b06f6567a3a908"
+    },
+    {
+      "path": "docs/baselines/20261128-h650e-call-ptt/live-f-status.jsonl.gz",
+      "bytes": 87064,
+      "git_blob_oid": "772585250931d9a379d2a3b6af7f5d1cc42e8ca5",
+      "sha256": "b6c52553ed95df9583b5e93e00cdd8f1534bdaefacad4d4dac51655d393001d9"
+    },
+    {
+      "path": "docs/baselines/20261128-h650e-call-ptt/live-g-status.jsonl.gz",
+      "bytes": 106520,
+      "git_blob_oid": "7f1005c3f2894b3ed162090c4ceabfdc1dfebfb1",
+      "sha256": "30b43f246a7df04718afc41e0b77e92ee14753369ae5173fc2e15609b9a46b5a"
+    },
+    {
+      "path": "docs/baselines/20261128-jabra-telephony/events.jsonl.gz",
+      "bytes": 405,
+      "git_blob_oid": "ea993343d50fe54c114cc33462d273dff06d6fac",
+      "sha256": "2c830bec6c539acf4e9aefddb00f8c438157813645a30819e26ce944ba4c17ff"
+    },
+    {
+      "path": "docs/baselines/20261128-usb-hid-ptt/f-status.jsonl.gz",
+      "bytes": 211607,
+      "git_blob_oid": "8f126809a8755af9083695a0586642a3714774a7",
+      "sha256": "6b99acd5db591e5b1dc3171d5c37197d3c27e75154b151f034f18a57a5f469b4"
+    },
+    {
+      "path": "docs/baselines/20261128-usb-hid-ptt/g-status.jsonl.gz",
+      "bytes": 203309,
+      "git_blob_oid": "e33d2b491d43fbee2a90f1b9b492a7d64e9ad4b9",
+      "sha256": "20c321c3f2b558c2f438988fa0e1a719e9193acf00efc94110208056710d8145"
+    }
+  ]
+}
