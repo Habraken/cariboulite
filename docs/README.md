@@ -69,6 +69,8 @@ retain their original revision and test conditions. See the
 
 ## Recorded investigations and measurements
 
+- [Reconstruction #3 on pi4f: reciprocal 430.100 MHz NBFM check](baselines/20261216-board3-pi4f-430p1-reciprocal/README.md)
+
 - [QO-100 operating-segment reciprocal NBFM sweep, original / #4](baselines/20261214-qo100-bandplan-nbfm/README.md)
 
 - [Original / #4 reciprocal focused 2.4 GHz NBFM sweep](baselines/20261213-pi0-reciprocal-24ghz-focused/README.md)

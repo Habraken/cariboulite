@@ -1,0 +1,26 @@
+{
+  "original-to-board3": {
+    "repeats": 3,
+    "mean_rssi_dbm": -85.18055555555556,
+    "mean_sinad_db": 25.245222222222225,
+    "sinad_range_db": [
+      25.097333333333335,
+      25.45841666666667
+    ],
+    "transport_errors": 0,
+    "all_sinad_valid": true,
+    "normal_shutdown_verified": true
+  },
+  "board3-to-original": {
+    "repeats": 3,
+    "mean_rssi_dbm": -86.11111111111111,
+    "mean_sinad_db": 24.82626388888889,
+    "sinad_range_db": [
+      24.599625,
+      24.945916666666665
+    ],
+    "transport_errors": 0,
+    "all_sinad_valid": true,
+    "normal_shutdown_verified": true
+  }
+}

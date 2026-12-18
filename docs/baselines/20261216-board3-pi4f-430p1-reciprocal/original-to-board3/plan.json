@@ -1,0 +1,34 @@
+{
+  "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+  "attenuation_db_nominal": 80,
+  "sample_rate_hz": 1000000,
+  "tx_power_dbm": 0,
+  "mode": "NBFM",
+  "tone_hz": 1000,
+  "tone_amplitude": 0.4,
+  "deviation_hz": 2500,
+  "frequencies": [
+    {
+      "frequency_hz": 430100000,
+      "repeat": 1
+    },
+    {
+      "frequency_hz": 430100000,
+      "repeat": 2
+    },
+    {
+      "frequency_hz": 430100000,
+      "repeat": 3
+    }
+  ],
+  "rx_host": "pi4f-trixie",
+  "rx_board_uuid": "f23c0015-fd1b-47b7-8314-f5c9e7de0ea7",
+  "rx_ip": "192.168.6.163",
+  "tx_host": "pi0a-trixie",
+  "tx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+  "tx_ip": "192.168.6.69",
+  "acquisition": "autonomous-local-slots",
+  "slot_seconds": 10.0,
+  "settle_seconds": 2.5,
+  "measure_seconds": 5
+}

@@ -1,0 +1,4 @@
+phase,point,frequency_hz,sample_rate_hz,tx_power_dbm,snapshots,tx_snapshots,raw_rx_snapshots,raw_tx_snapshots,rssi_mean_dbm,sinad_mean_db,sinad_valid_fraction,transport_clean,transport_errors,maximum_pair_skew_seconds
+matrix,1,430100000,1000000,0,24,24,24,24,-85.08333333333333,25.097333333333335,1.0,True,{},0.0021772384643554688
+matrix,2,430100000,1000000,0,24,24,24,24,-85.25,25.45841666666667,1.0,True,{},0.004271984100341797
+matrix,3,430100000,1000000,0,24,24,24,24,-85.20833333333333,25.179916666666667,1.0,True,{},0.0048139095306396484
