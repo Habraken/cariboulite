@@ -121,6 +121,15 @@ Compact reports, EEPROM records and the dedicated image are preserved in the
   showed a SINAD dip to about 5.5 dB at exactly 2400 MHz, with 23–25 dB at
   the adjacent ±100 kHz points. #1, #2 and #3 remain to be measured on this
   grid. [Results and plots](docs/baselines/20261213-pi0-reciprocal-24ghz-focused/README.md)
+- [x] Measure the QO-100 operating segments on the original and #4 using
+  the conducted NBFM benchmark at 1 MS/s, 0 dBm and nominal 80 dB HiF
+  attenuation. On 14 December, both 123-point directions completed and
+  passed independent verification, with valid SINAD at every point and no
+  transport flags. CW allocation used 1 kHz steps; digital, SSB and mixed
+  allocations used 5 kHz steps. SSB segments measured about 23.4–25.5 dB
+  SINAD. The lower CW edge and 2400.045–2400.055 MHz showed weaker response.
+  #4's LED1 remained off; actual USB/LSB/CW TX spectrum acceptance remains
+  under milestone H. [Results and plots](docs/baselines/20261214-qo100-bandplan-nbfm/README.md)
 - [x] Qualify reconstruction #3's HiF operation, install its provisional RX/TX
   corrections and confirm bidirectional CW at 430.100 MHz. Jan accepted this
   scope for current use, with the RF09 failure and bench frequency-limit

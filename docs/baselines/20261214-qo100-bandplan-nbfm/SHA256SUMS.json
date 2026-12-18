@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "bytes": 5307,
+    "sha256": "e535d1b309ac4c0ab7b444dc63a4da48b5412f1c6bb244fba8b465935f3da2d2"
+  },
+  "board4-to-original/plan.json": {
+    "bytes": 18607,
+    "sha256": "19285d27f541f6433b7a60d10056e7506c8aae2bf11ea6d9f95d8744b4847cd6"
+  },
+  "board4-to-original/results.csv": {
+    "bytes": 13494,
+    "sha256": "768c04c76aa9bc99be22c23c93b71f81b3c27aa9bc33db4251b64845642524e1"
+  },
+  "board4-to-original/verification.json": {
+    "bytes": 7406,
+    "sha256": "fd8f87686976280967be275ad6dc36f13d30a312f7ea846d84996ca2672f628d"
+  },
+  "methods/collect_local.py": {
+    "bytes": 1610,
+    "sha256": "55a7996927a425ff030515bac4bd06fdb509f6596ba30db6c0cefaf184b9da47"
+  },
+  "methods/launch_local.py": {
+    "bytes": 2017,
+    "sha256": "74a7cbc536dc8a1b0abec94851ca63751271336c26d40bee0c060d30466f5189"
+  },
+  "methods/node_sweep.py": {
+    "bytes": 6168,
+    "sha256": "ba83331c74cc00692ca0beef609410fbfdb0fdf45f9fb8a5195b7c785eaf2a1a"
+  },
+  "methods/radio_helper-board4-to-original.py": {
+    "bytes": 13941,
+    "sha256": "ab010cbcc9a3ee438b80eda8babd3d9b0d4e22cf35e3dfa41f353c59ba601898"
+  },
+  "methods/radio_helper-original-to-board4.py": {
+    "bytes": 13941,
+    "sha256": "b7145c37a7ed922ac36c966d4a1d94407cf9ee3d92acec82d29726ac0503f6f6"
+  },
+  "methods/verify_local_run.py": {
+    "bytes": 7704,
+    "sha256": "256eb56094edc7ff4e9a6dfce6cec5d7e7b5ca0bc886cc6158234eae591b3cd4"
+  },
+  "original-to-board4/plan.json": {
+    "bytes": 18607,
+    "sha256": "d5ca6eee4b0a8d1e447de7e96fdc14b4e23d81403c2cb5a34afd35ac9b3a11a9"
+  },
+  "original-to-board4/results.csv": {
+    "bytes": 13183,
+    "sha256": "d811c3382b6556630b7e6244e9b33d700e033a0fb33b39c8556e4a1a88f91b4a"
+  },
+  "original-to-board4/verification.json": {
+    "bytes": 7419,
+    "sha256": "0f8c348a663289ff62c22c23fb31536026b35446ae23ecb163b4d0500de3350a"
+  },
+  "plot.py": {
+    "bytes": 4987,
+    "sha256": "c02a9d465ea49c548b2dc21042a0b9f4f5105fc308d8ef51ba1166606e9b479e"
+  },
+  "qo100-bandplan-rssi-sinad.png": {
+    "bytes": 296397,
+    "sha256": "b45901ab98170dc57a2574e2bef8a6bc5acee757e1426bd5a897104e2c205bf7"
+  },
+  "qo100-cw-segment-detail.png": {
+    "bytes": 186932,
+    "sha256": "414b1fcd1a96e538d77f54b7f1a97f7f4afddd4b72a4650d570dd349b958c6a2"
+  },
+  "raw-archives.json": {
+    "bytes": 2676,
+    "sha256": "2fa14a6114d6a959cc862bcf3b971a60c69fa27fc553c1a81a8e693d93a5e1a9"
+  },
+  "summary.json": {
+    "bytes": 25412,
+    "sha256": "7864c5319b16796f3a45fdcca82f84d64fb713fc2354cceed4e8c78fbc2c843a"
+  }
+}

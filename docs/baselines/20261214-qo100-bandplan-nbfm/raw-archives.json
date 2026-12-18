@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "archive_id": "cariboulite-evidence",
+  "created_utc": "2026-12-14T13:14:05Z",
+  "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+  "selection": {
+    "description": "Generated runtime capture/log archives; never committed to Git. Null Git blob IDs are intentional."
+  },
+  "object_layout": "objects/sha256/<first-two-hex>/<sha256>",
+  "source_files_removed": false,
+  "files": [
+    {
+      "path": "docs/baselines/20261214-qo100-bandplan-nbfm/raw/original-to-board4-rx-host-artifacts.tar.gz",
+      "bytes": 2776044,
+      "sha256": "f2694fa2c0240dadd0cd32888bb00f45e908521624af1baaa6c96f05d142d2ab",
+      "git_blob_oid": null,
+      "original_local_path": "build/qo100-bandplan-20261214/original-to-board4/qo100-nbfm-original-to-board4-20261214T123023Z/rx-host-artifacts.tar.gz",
+      "remote_host": "pi0b-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/qo100-nbfm-original-to-board4-20261214T123023Z"
+    },
+    {
+      "path": "docs/baselines/20261214-qo100-bandplan-nbfm/raw/original-to-board4-tx-host-artifacts.tar.gz",
+      "bytes": 3069709,
+      "sha256": "803c0ee05864338220a9e37947f27b8e025c2149bb73e09607fb2aea958dc5c2",
+      "git_blob_oid": null,
+      "original_local_path": "build/qo100-bandplan-20261214/original-to-board4/qo100-nbfm-original-to-board4-20261214T123023Z/tx-host-artifacts.tar.gz",
+      "remote_host": "pi0a-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/qo100-nbfm-original-to-board4-20261214T123023Z"
+    },
+    {
+      "path": "docs/baselines/20261214-qo100-bandplan-nbfm/raw/board4-to-original-rx-host-artifacts.tar.gz",
+      "bytes": 2717645,
+      "sha256": "8cef2df0b21adee60d9122c9c248ad1d4f19e83c32d18681a317a4701d8866cb",
+      "git_blob_oid": null,
+      "original_local_path": "build/qo100-bandplan-20261214/board4-to-original/qo100-nbfm-board4-to-original-20261214T125218Z/rx-host-artifacts.tar.gz",
+      "remote_host": "pi0a-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/qo100-nbfm-board4-to-original-20261214T125218Z"
+    },
+    {
+      "path": "docs/baselines/20261214-qo100-bandplan-nbfm/raw/board4-to-original-tx-host-artifacts.tar.gz",
+      "bytes": 3116236,
+      "sha256": "5766ea8afbdb11f6db1cf9bfc07d667e78f24bff9a665ec69feaec9158b5eb3f",
+      "git_blob_oid": null,
+      "original_local_path": "build/qo100-bandplan-20261214/board4-to-original/qo100-nbfm-board4-to-original-20261214T125218Z/tx-host-artifacts.tar.gz",
+      "remote_host": "pi0b-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/qo100-nbfm-board4-to-original-20261214T125218Z"
+    }
+  ]
+}

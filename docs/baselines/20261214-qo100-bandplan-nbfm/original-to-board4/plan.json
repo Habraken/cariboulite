@@ -1,0 +1,956 @@
+{
+  "tx_host": "pi0a-trixie",
+  "tx_ip": "192.168.6.37",
+  "tx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+  "rx_host": "pi0b-trixie",
+  "rx_ip": "192.168.6.69",
+  "rx_board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "rx_tx_forbidden": true,
+  "frequencies": [
+    {
+      "frequency_hz": 2400005000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400006000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400007000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400008000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400009000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400010000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400011000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400012000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400013000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400014000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400015000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400016000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400017000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400018000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400019000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400020000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400021000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400022000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400023000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400024000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400025000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400026000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400027000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400028000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400029000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400030000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400031000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400032000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400033000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400034000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400035000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400036000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400037000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400038000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400039000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only"
+      ]
+    },
+    {
+      "frequency_hz": 2400040000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "CW-only",
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400045000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400050000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400055000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400060000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400065000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400070000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400075000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400080000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Narrow digital",
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400085000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400090000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400095000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400100000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400105000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400110000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400115000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400120000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400125000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400130000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400135000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400140000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400145000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital"
+      ]
+    },
+    {
+      "frequency_hz": 2400150000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Digital",
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400155000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400160000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400165000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400170000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400175000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400180000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400185000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400190000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400195000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400200000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400205000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400210000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400215000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400220000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400225000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400230000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400235000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400240000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400245000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB lower"
+      ]
+    },
+    {
+      "frequency_hz": 2400255000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400260000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400265000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400270000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400275000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400280000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400285000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400290000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400295000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400300000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400305000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400310000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400315000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400320000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400325000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400330000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400335000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400340000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400345000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400350000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "SSB upper"
+      ]
+    },
+    {
+      "frequency_hz": 2400365000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400370000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400375000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400380000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400385000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400390000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400395000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400400000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400405000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400410000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400415000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400420000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400425000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400430000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400435000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400440000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400445000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400450000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400455000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400460000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400465000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400470000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400475000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400480000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400485000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    },
+    {
+      "frequency_hz": 2400490000,
+      "reason": "QO-100-bandplan-grid",
+      "bands": [
+        "Mixed"
+      ]
+    }
+  ],
+  "sample_rates_hz": [
+    1000000
+  ],
+  "rate_pairing": "matched TX/RX rates",
+  "power_endpoints_dbm": [
+    0
+  ],
+  "mode": "nbfm",
+  "tone_hz": 1000,
+  "tone_amplitude": 0.4,
+  "tx_deviation_hz": 2500,
+  "settle_seconds": 2.5,
+  "measure_seconds": 5,
+  "upper_frequency_exclusive_hz": 6000000000,
+  "rx_squelch": "disabled",
+  "record": [
+    "RSSI",
+    "SINAD",
+    "SINAD validity",
+    "RX and TX transport counters",
+    "actual configuration",
+    "board identity",
+    "software hashes"
+  ],
+  "tx_board_label": "original",
+  "rx_board_label": "reconstruction #4",
+  "oscillator_repair": "Operator reports replacement with correct 125 MHz U25; no timing workaround",
+  "diagnostic_preload": false,
+  "tx_power_dbm": 0,
+  "attenuation_db_nominal": 80,
+  "power_levels_dbm": [
+    0
+  ],
+  "dut_u25_mhz": 125,
+  "dut_u25_evidence": "User confirmed correct 125 MHz U25 for #4 during full qualification",
+  "conducted_connectors": "HiF to HiF",
+  "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+  "operator_link_confirmation": "Conducted 80 dB HiF link retained from preceding reciprocal test; no setup change reported.",
+  "direction": "original-to-board4",
+  "bandplan_source": "https://amsat-dl.org/en/p4-a-nb-transponder-bandplan-and-operating-guidelines/",
+  "bandplan_segments": [
+    {
+      "name": "CW-only",
+      "start_hz": 2400005000,
+      "end_hz": 2400040000,
+      "step_hz": 1000
+    },
+    {
+      "name": "Narrow digital",
+      "start_hz": 2400040000,
+      "end_hz": 2400080000,
+      "step_hz": 5000
+    },
+    {
+      "name": "Digital",
+      "start_hz": 2400080000,
+      "end_hz": 2400150000,
+      "step_hz": 5000
+    },
+    {
+      "name": "SSB lower",
+      "start_hz": 2400150000,
+      "end_hz": 2400245000,
+      "step_hz": 5000
+    },
+    {
+      "name": "SSB upper",
+      "start_hz": 2400255000,
+      "end_hz": 2400350000,
+      "step_hz": 5000
+    },
+    {
+      "name": "Mixed",
+      "start_hz": 2400365000,
+      "end_hz": 2400490000,
+      "step_hz": 5000
+    }
+  ],
+  "purpose": "Conducted NBFM RSSI/SINAD characterization at QO-100 operating frequencies",
+  "acquisition": "autonomous-local-slots",
+  "slot_seconds": 10.0
+}

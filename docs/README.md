@@ -69,6 +69,8 @@ retain their original revision and test conditions. See the
 
 ## Recorded investigations and measurements
 
+- [QO-100 operating-segment reciprocal NBFM sweep, original / #4](baselines/20261214-qo100-bandplan-nbfm/README.md)
+
 - [Original / #4 reciprocal focused 2.4 GHz NBFM sweep](baselines/20261213-pi0-reciprocal-24ghz-focused/README.md)
 
 - [External evidence archive, checksums and restore instructions](evidence/README.md)
