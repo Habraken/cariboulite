@@ -1,0 +1,180 @@
+{
+  "original-to-board4": {
+    "run": "hif24-local-original-to-board4-20261213T205837Z",
+    "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+    "tx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+    "rx_board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+    "points": 223,
+    "rssi_range_dbm": [
+      -105.29166666666667,
+      -82.25
+    ],
+    "rssi_median_dbm": -97.79166666666667,
+    "sinad_range_db": [
+      1.125,
+      25.116958333333333
+    ],
+    "sinad_median_db": 23.6565625,
+    "points_with_sinad": 178,
+    "transport_flagged_points": [],
+    "at_2400mhz": {
+      "phase": "matrix",
+      "point": "112",
+      "frequency_hz": "2400000000",
+      "sample_rate_hz": "1000000",
+      "tx_power_dbm": "0",
+      "snapshots": "24",
+      "tx_snapshots": "24",
+      "raw_rx_snapshots": "24",
+      "raw_tx_snapshots": "24",
+      "rssi_mean_dbm": "-97.79166666666667",
+      "sinad_mean_db": "5.521791666666666",
+      "sinad_valid_fraction": "1.0",
+      "transport_clean": "True",
+      "transport_errors": "{}",
+      "maximum_pair_skew_seconds": "0.0025599002838134766"
+    },
+    "near_2400mhz": {
+      "2399900000": {
+        "phase": "matrix",
+        "point": "111",
+        "frequency_hz": "2399900000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-97.75",
+        "sinad_mean_db": "25.077291666666667",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.0023937225341796875"
+      },
+      "2400000000": {
+        "phase": "matrix",
+        "point": "112",
+        "frequency_hz": "2400000000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-97.79166666666667",
+        "sinad_mean_db": "5.521791666666666",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.0025599002838134766"
+      },
+      "2400100000": {
+        "phase": "matrix",
+        "point": "113",
+        "frequency_hz": "2400100000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-97.91666666666667",
+        "sinad_mean_db": "24.694625000000002",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.0027174949645996094"
+      }
+    }
+  },
+  "board4-to-original": {
+    "run": "hif24-local-board4-to-original-20261213T213731Z",
+    "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+    "tx_board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+    "rx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+    "points": 223,
+    "rssi_range_dbm": [
+      -99.20833333333333,
+      -86.41666666666667
+    ],
+    "rssi_median_dbm": -97.0,
+    "sinad_range_db": [
+      4.4236249999999995,
+      23.977625
+    ],
+    "sinad_median_db": 22.521083333333333,
+    "points_with_sinad": 137,
+    "transport_flagged_points": [],
+    "at_2400mhz": {
+      "phase": "matrix",
+      "point": "112",
+      "frequency_hz": "2400000000",
+      "sample_rate_hz": "1000000",
+      "tx_power_dbm": "0",
+      "snapshots": "24",
+      "tx_snapshots": "24",
+      "raw_rx_snapshots": "24",
+      "raw_tx_snapshots": "24",
+      "rssi_mean_dbm": "-97.70833333333333",
+      "sinad_mean_db": "5.577833333333333",
+      "sinad_valid_fraction": "1.0",
+      "transport_clean": "True",
+      "transport_errors": "{}",
+      "maximum_pair_skew_seconds": "0.0044345855712890625"
+    },
+    "near_2400mhz": {
+      "2399900000": {
+        "phase": "matrix",
+        "point": "111",
+        "frequency_hz": "2399900000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-96.83333333333333",
+        "sinad_mean_db": "22.881916666666665",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.0026869773864746094"
+      },
+      "2400000000": {
+        "phase": "matrix",
+        "point": "112",
+        "frequency_hz": "2400000000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-97.70833333333333",
+        "sinad_mean_db": "5.577833333333333",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.0044345855712890625"
+      },
+      "2400100000": {
+        "phase": "matrix",
+        "point": "113",
+        "frequency_hz": "2400100000",
+        "sample_rate_hz": "1000000",
+        "tx_power_dbm": "0",
+        "snapshots": "24",
+        "tx_snapshots": "24",
+        "raw_rx_snapshots": "24",
+        "raw_tx_snapshots": "24",
+        "rssi_mean_dbm": "-96.83333333333333",
+        "sinad_mean_db": "23.039416666666668",
+        "sinad_valid_fraction": "1.0",
+        "transport_clean": "True",
+        "transport_errors": "{}",
+        "maximum_pair_skew_seconds": "0.002213001251220703"
+      }
+    }
+  }
+}

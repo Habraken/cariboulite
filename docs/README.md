@@ -69,6 +69,8 @@ retain their original revision and test conditions. See the
 
 ## Recorded investigations and measurements
 
+- [Original / #4 reciprocal focused 2.4 GHz NBFM sweep](baselines/20261213-pi0-reciprocal-24ghz-focused/README.md)
+
 - [External evidence archive, checksums and restore instructions](evidence/README.md)
 
 - [Uniform USB HID PTT: H650e and Jabra, toggle/disconnect and RX-state restoration](baselines/20261128-usb-hid-ptt/README.md)

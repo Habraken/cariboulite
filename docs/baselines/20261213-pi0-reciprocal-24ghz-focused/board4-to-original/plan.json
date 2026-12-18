@@ -1,0 +1,1613 @@
+{
+  "tx_host": "pi0b-trixie",
+  "tx_ip": "192.168.6.69",
+  "tx_board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+  "rx_host": "pi0a-trixie",
+  "rx_ip": "192.168.6.37",
+  "rx_board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+  "rx_tx_forbidden": true,
+  "frequencies": [
+    {
+      "frequency_hz": 2300000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2301000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2302000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2303000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2304000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2305000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2306000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2307000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2308000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2309000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2310000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2311000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2312000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2313000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2314000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2315000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2316000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2317000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2318000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2319000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2320000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2321000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2322000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2323000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2324000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2325000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2326000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2327000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2328000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2329000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2330000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2331000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2332000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2333000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2334000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2335000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2336000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2337000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2338000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2339000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2340000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2341000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2342000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2343000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2344000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2345000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2346000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2347000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2348000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2349000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2350000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2351000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2352000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2353000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2354000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2355000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2356000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2357000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2358000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2359000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2360000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2361000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2362000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2363000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2364000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2365000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2366000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2367000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2368000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2369000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2370000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2371000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2372000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2373000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2374000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2375000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2376000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2377000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2378000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2379000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2380000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2381000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2382000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2383000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2384000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2384900000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2385000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2385100000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2386000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2387000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2388000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2389000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2390000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2391000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2392000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2393000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2394000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2395000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2396000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2397000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2398000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399100000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399200000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399300000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399400000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399500000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399600000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399700000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399800000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2399900000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400100000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400200000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400300000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400400000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400500000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400600000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400700000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400800000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2400900000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2401000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2402000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2403000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2404000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2405000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2406000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2407000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2408000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2409000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2410000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2411000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2412000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2413000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2414000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2415000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2416000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2417000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2418000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2419000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2420000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2421000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2422000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2423000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2424000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2425000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2426000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2427000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2428000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2429000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2430000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2431000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2432000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2433000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2434000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2435000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2436000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2437000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2438000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2439000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2440000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2441000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2442000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2443000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2444000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2445000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2446000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2447000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2448000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2449000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2450000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2451000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2452000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2453000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2454000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2455000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2456000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2457000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2458000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2459000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2460000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2461000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2462000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2463000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2464000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2465000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2466000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2467000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2468000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2469000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2470000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2471000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2472000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2473000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2474000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2475000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2476000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2477000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2478000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2479000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2480000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2481000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2482000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2483000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2484000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2485000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2486000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2487000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2488000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2489000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2490000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2491000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2492000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2493000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2494000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2494900000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2495000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2495100000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2496000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2497000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2498000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2499000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    },
+    {
+      "frequency_hz": 2500000000,
+      "reason": "focused-2.4GHz",
+      "bands": [
+        "2.4GHz-focus"
+      ]
+    }
+  ],
+  "sample_rates_hz": [
+    1000000
+  ],
+  "rate_pairing": "matched TX/RX rates",
+  "power_endpoints_dbm": [
+    0
+  ],
+  "mode": "nbfm",
+  "tone_hz": 1000,
+  "tone_amplitude": 0.4,
+  "tx_deviation_hz": 2500,
+  "settle_seconds": 2.5,
+  "measure_seconds": 5,
+  "upper_frequency_exclusive_hz": 6000000000,
+  "rx_squelch": "disabled",
+  "record": [
+    "RSSI",
+    "SINAD",
+    "SINAD validity",
+    "RX and TX transport counters",
+    "actual configuration",
+    "board identity",
+    "software hashes"
+  ],
+  "tx_board_label": "reconstruction #4",
+  "rx_board_label": "original",
+  "oscillator_repair": "Operator reports replacement with correct 125 MHz U25; no timing workaround",
+  "diagnostic_preload": false,
+  "tx_power_dbm": 0,
+  "attenuation_db_nominal": 80,
+  "power_levels_dbm": [
+    0
+  ],
+  "dut_u25_mhz": 125,
+  "dut_u25_evidence": "User confirmed correct 125 MHz U25 for #4 during full qualification",
+  "conducted_connectors": "HiF to HiF",
+  "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+  "operator_link_confirmation": "Both radios HiF-to-HiF via nominal 80 dB link, confirmed 13 December 2026",
+  "direction": "board4-to-original",
+  "acquisition": "autonomous-local-slots",
+  "slot_seconds": 10.0
+}

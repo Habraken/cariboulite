@@ -1,0 +1,253 @@
+{
+  "passed": true,
+  "errors": [],
+  "planned": 223,
+  "completed": 223,
+  "roles": {
+    "rx": {
+      "state": "complete",
+      "role": "rx",
+      "direction": "original-to-board4",
+      "run": "hif24-local-original-to-board4-20261213T205837Z",
+      "completed": 223,
+      "planned": 223,
+      "scheduled_start_epoch": 1797195552.007614,
+      "updated_epoch": 1797197780.069021,
+      "last_frequency_hz": 2500000000,
+      "last_result": {
+        "point": 223,
+        "frequency_hz": 2500000000,
+        "snapshots": 24,
+        "sample_rate_hz": 1000000,
+        "tx_power_dbm": 0,
+        "first_wall_time_s": 1797197774.7218122,
+        "last_wall_time_s": 1797197779.323548,
+        "transport_clean": true,
+        "counters": {
+          "queue.drops": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "audio_queue.drops": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "playback.underruns": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "playback.write_errors": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "reader.errors": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "alignment.failures": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "alignment.invalid_frames": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          }
+        },
+        "rssi_mean_dbm": -92.95833333333333,
+        "sinad_mean_db": 12.902,
+        "sinad_valid_fraction": 1.0
+      }
+    },
+    "tx": {
+      "state": "complete",
+      "role": "tx",
+      "direction": "original-to-board4",
+      "run": "hif24-local-original-to-board4-20261213T205837Z",
+      "completed": 223,
+      "planned": 223,
+      "scheduled_start_epoch": 1797195552.007614,
+      "updated_epoch": 1797197780.5083566,
+      "last_frequency_hz": 2500000000,
+      "last_result": {
+        "point": 223,
+        "frequency_hz": 2500000000,
+        "snapshots": 24,
+        "sample_rate_hz": 1000000,
+        "tx_power_dbm": 0,
+        "first_wall_time_s": 1797197774.7223415,
+        "last_wall_time_s": 1797197779.321919,
+        "transport_clean": true,
+        "counters": {
+          "driver.underrun_periods": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "writer.errors": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          },
+          "queue.drops": {
+            "first": 0,
+            "last": 0,
+            "delta": 0,
+            "reset": false
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "rx": {
+      "board_uuid": "c2440a8d-3852-4c44-b96f-1b64a962e7dc",
+      "board_label": "reconstruction #4",
+      "host": "pi0b-trixie",
+      "kernel": "6.18.65+rpt-rpi-v8",
+      "boot_id": "a6cf6603-32e4-4418-9a30-515f959fce3e",
+      "role": "rx",
+      "args": [
+        "/home/pi/src/cariboulite/build/radio-backend/cariboulite_radio_backend",
+        "--channel",
+        "RF24",
+        "--rx-frequency",
+        "2300000000",
+        "--tx-frequency",
+        "2300000000",
+        "--tx-sample-rate",
+        "1000000",
+        "--tx-power",
+        "0",
+        "--tx-mode",
+        "nbfm",
+        "--tx-source",
+        "tone",
+        "--tx-deviation",
+        "2500",
+        "--rx-mode",
+        "nbfm",
+        "--rx-sample-rate",
+        "1000000",
+        "--rx-sinad",
+        "--rx-playback",
+        "null",
+        "--rx-gain-profile",
+        "matched",
+        "--rx-mode-gain",
+        "am=-7",
+        "--rx-mode-gain",
+        "usb=0",
+        "--rx-mode-gain",
+        "lsb=0",
+        "--rx-ctcss",
+        "off",
+        "--tx-ctcss",
+        "off",
+        "--rx-cdcss",
+        "off",
+        "--tx-cdcss",
+        "off",
+        "--seconds",
+        "7200",
+        "--socket",
+        "/tmp/cl-919928e6b6cd-rx/status.sock"
+      ],
+      "uid": 1000,
+      "binary_sha256": "d366e4a926e2cb3081a783206d85fca25f2b9254046f72626434e92f2c51e3c8",
+      "library_sha256": "ae011ee3bf74af607464c7dab9c7a33fb4272e39746c4086f1cbfbcf20753692",
+      "diagnostic_preload": false,
+      "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+      "loaded_library_path": "/home/pi/src/cariboulite/build/libcariboulite.so",
+      "led1_off_verified": true,
+      "fpga_variant": "board4-led1-off",
+      "led_setup": {
+        "before_reply": "v2 4 OK OK 1 0 live IDLE RF24 2300000000 2300000000 1000000 nbfm 1 0 0.200000003 0.300000012 0 2300000000 0 1000000 0 -2147483648 1 600 0.400000006 2500 0 0 0 nbfm 0.800000012 6 fpga_io 249",
+        "after_reply": "v2 5 OK OK 2 0 live IDLE RF24 2300000000 2300000000 1000000 nbfm 1 0 0.200000003 0.300000012 0 2300000000 0 1000000 0 -2147483648 1 600 0.400000006 2500 0 0 0 nbfm 0.800000012 6 fpga_io 249",
+        "preserved_led0": 1,
+        "led1": 0
+      },
+      "measurement_noise_squelch": false,
+      "measurement_carrier_squelch": false,
+      "verified_idle_led_checks": 226
+    },
+    "tx": {
+      "board_uuid": "c132d0e7-d7dd-457a-b105-4a5cd97e7e80",
+      "board_label": "original",
+      "host": "pi0a-trixie",
+      "kernel": "6.18.65+rpt-rpi-v8",
+      "boot_id": "a3794112-0b6c-4f2e-a22c-5faae64adf95",
+      "role": "tx",
+      "args": [
+        "/home/pi/src/cariboulite/build/radio-backend/cariboulite_radio_backend",
+        "--channel",
+        "RF24",
+        "--rx-frequency",
+        "2300000000",
+        "--tx-frequency",
+        "2300000000",
+        "--tx-sample-rate",
+        "1000000",
+        "--tx-power",
+        "0",
+        "--tx-mode",
+        "nbfm",
+        "--tx-source",
+        "tone",
+        "--tx-deviation",
+        "2500",
+        "--rx-mode",
+        "nbfm",
+        "--rx-sample-rate",
+        "1000000",
+        "--rx-sinad",
+        "--rx-playback",
+        "null",
+        "--rx-gain-profile",
+        "matched",
+        "--rx-mode-gain",
+        "am=-7",
+        "--rx-mode-gain",
+        "usb=0",
+        "--rx-mode-gain",
+        "lsb=0",
+        "--rx-ctcss",
+        "off",
+        "--tx-ctcss",
+        "off",
+        "--rx-cdcss",
+        "off",
+        "--tx-cdcss",
+        "off",
+        "--seconds",
+        "7200",
+        "--socket",
+        "/tmp/cl-919928e6b6cd-tx/status.sock"
+      ],
+      "uid": 1000,
+      "binary_sha256": "d366e4a926e2cb3081a783206d85fca25f2b9254046f72626434e92f2c51e3c8",
+      "library_sha256": "ae011ee3bf74af607464c7dab9c7a33fb4272e39746c4086f1cbfbcf20753692",
+      "diagnostic_preload": false,
+      "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+      "loaded_library_path": "/home/pi/src/cariboulite/build/libcariboulite.so"
+    }
+  },
+  "transport_flagged": [],
+  "excluded_window_samples": [],
+  "note": "Analysis retains only samples fetched inside the planned shared measurement windows. Raw data is preserved; at least 15 fresh samples per role and the 0.4 s pairing limit are required. Full matrices also require normal node completion and radio release."
+}

@@ -115,6 +115,12 @@ Compact reports, EEPROM records and the dedicated image are preserved in the
   forced off. Run this focused test after the current full HiF qualification
   stage. The USB/LSB/CW TX spectrum measurements under milestone H provide
   the additional mode-specific acceptance evidence.
+  On 13 December, the original and #4 completed and independently verified
+  all 223 points in both directions at 1 MS/s and 0 dBm, with zero transport
+  flags in retained measurement windows and #4's LED1 off. Both directions
+  showed a SINAD dip to about 5.5 dB at exactly 2400 MHz, with 23–25 dB at
+  the adjacent ±100 kHz points. #1, #2 and #3 remain to be measured on this
+  grid. [Results and plots](docs/baselines/20261213-pi0-reciprocal-24ghz-focused/README.md)
 - [x] Qualify reconstruction #3's HiF operation, install its provisional RX/TX
   corrections and confirm bidirectional CW at 430.100 MHz. Jan accepted this
   scope for current use, with the RF09 failure and bench frequency-limit

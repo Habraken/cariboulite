@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "archive_id": "cariboulite-evidence",
+  "created_utc": "2026-12-13T22:17:40Z",
+  "source_commit": "ef9aee905d6f1f8fa75715f066b63181d55abd8a",
+  "selection": {
+    "description": "Generated runtime capture/log archives; never committed to Git. Null Git blob IDs are intentional."
+  },
+  "object_layout": "objects/sha256/<first-two-hex>/<sha256>",
+  "source_files_removed": false,
+  "files": [
+    {
+      "path": "docs/baselines/20261213-pi0-reciprocal-24ghz-focused/raw/original-to-board4-rx-host-artifacts.tar.gz",
+      "bytes": 5030725,
+      "sha256": "bd4edfc75498e553e267ed3fe407073fa3402a0450c5ad0dcc9201c30975b133",
+      "git_blob_oid": null,
+      "original_local_path": "build/hif-2400-reciprocal-20261213/original-to-board4/hif24-local-original-to-board4-20261213T205837Z/rx-host-artifacts.tar.gz",
+      "remote_host": "pi0b-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/hif24-local-original-to-board4-20261213T205837Z"
+    },
+    {
+      "path": "docs/baselines/20261213-pi0-reciprocal-24ghz-focused/raw/original-to-board4-tx-host-artifacts.tar.gz",
+      "bytes": 5483186,
+      "sha256": "a636dbce7fe3e31ac24735727477d3ab5ca0a87dbfd9eefc678ebd42bae83195",
+      "git_blob_oid": null,
+      "original_local_path": "build/hif-2400-reciprocal-20261213/original-to-board4/hif24-local-original-to-board4-20261213T205837Z/tx-host-artifacts.tar.gz",
+      "remote_host": "pi0a-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/hif24-local-original-to-board4-20261213T205837Z"
+    },
+    {
+      "path": "docs/baselines/20261213-pi0-reciprocal-24ghz-focused/raw/board4-to-original-rx-host-artifacts.tar.gz",
+      "bytes": 4959270,
+      "sha256": "e842569065cc6b48ca9e840bda4b3512f8f720e5cc031fdfda114f31697a2ffc",
+      "git_blob_oid": null,
+      "original_local_path": "build/hif-2400-reciprocal-20261213/board4-to-original/hif24-local-board4-to-original-20261213T213731Z/rx-host-artifacts.tar.gz",
+      "remote_host": "pi0a-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/hif24-local-board4-to-original-20261213T213731Z"
+    },
+    {
+      "path": "docs/baselines/20261213-pi0-reciprocal-24ghz-focused/raw/board4-to-original-tx-host-artifacts.tar.gz",
+      "bytes": 5624471,
+      "sha256": "af7db01f7890df60500e8254fa08720aba315a953e301c66c8a4f10a81c45d0b",
+      "git_blob_oid": null,
+      "original_local_path": "build/hif-2400-reciprocal-20261213/board4-to-original/hif24-local-board4-to-original-20261213T213731Z/tx-host-artifacts.tar.gz",
+      "remote_host": "pi0b-trixie",
+      "remote_run_path": "/home/pi/src/cariboulite/build/pi0-sweeps/hif24-local-board4-to-original-20261213T213731Z"
+    }
+  ]
+}

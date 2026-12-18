@@ -1,0 +1,74 @@
+{
+  "README.md": {
+    "bytes": 5267,
+    "sha256": "07464516441942fb1003aa0d48999b2b42f2ed9cf95851d480324b21a1910ea7"
+  },
+  "board4-to-original/plan.json": {
+    "bytes": 30278,
+    "sha256": "163aa967407019a7df492ed6526bd18fb2891235b56e9ff610c488ba8f02c116"
+  },
+  "board4-to-original/results.csv": {
+    "bytes": 23070,
+    "sha256": "2271d3e6d6b4e4bb7a1002767bf5d249bba41f878354c464e20c8ff364a6c743"
+  },
+  "board4-to-original/verification.json": {
+    "bytes": 7635,
+    "sha256": "c59388355be79422673a88697424e165e686eb7a16c9d76ee07868dec1ba8b18"
+  },
+  "methods/collect_local.py": {
+    "bytes": 1610,
+    "sha256": "55a7996927a425ff030515bac4bd06fdb509f6596ba30db6c0cefaf184b9da47"
+  },
+  "methods/launch_local.py": {
+    "bytes": 2024,
+    "sha256": "26e8048a328f4e16686c2e8db61053fcce93fe36e2cc998b03e9c5a0bd0acea3"
+  },
+  "methods/node_sweep.py": {
+    "bytes": 6170,
+    "sha256": "8b9fe704a1ca06f5f9afa034096dd1707f79a7d36eb9c2da15e7ec12c542a7f1"
+  },
+  "methods/radio_helper-board4-to-original.py": {
+    "bytes": 13941,
+    "sha256": "d9ab1d3837704ac7a4b8ab68b28c296110aae32c578dd55779d824feb150eb79"
+  },
+  "methods/radio_helper-original-to-board4.py": {
+    "bytes": 13941,
+    "sha256": "5b0e7f80034a0f2d810c1d06dcd207971370aca70136ec144525ac44d103b0bb"
+  },
+  "methods/verify_local_run.py": {
+    "bytes": 7704,
+    "sha256": "256eb56094edc7ff4e9a6dfce6cec5d7e7b5ca0bc886cc6158234eae591b3cd4"
+  },
+  "original-to-board4/plan.json": {
+    "bytes": 30278,
+    "sha256": "56988ebb8e83a803213ff819df78611c151c29f2ffa9f221212f6b8da58319df"
+  },
+  "original-to-board4/results.csv": {
+    "bytes": 23614,
+    "sha256": "2102e8378c4286c32ae71610aae386ba98563711f1bb6d2d61581704ad2c0942"
+  },
+  "original-to-board4/verification.json": {
+    "bytes": 7390,
+    "sha256": "c3b09dc527cf61e2bc6ba0bad1e49c358d3f80d3a79f650bf4185882b83751fd"
+  },
+  "plot.py": {
+    "bytes": 4023,
+    "sha256": "2f2fbfcb93a1518210b3a3052c08cfaf7dad22de5b03cc93a408fb73a3d88b9e"
+  },
+  "raw-archives.json": {
+    "bytes": 2740,
+    "sha256": "f9d51ccca0ff6470b9a4c2764b27f62f3907c66e37c351973e4ee1f0b9333362"
+  },
+  "reciprocal-2400mhz-detail.png": {
+    "bytes": 176159,
+    "sha256": "adf5f1e81db97a051ebf1120ddb5fc32db6bedf230001ece107438c2b8c5c843"
+  },
+  "reciprocal-24ghz-rssi-sinad.png": {
+    "bytes": 295561,
+    "sha256": "d9266e6829433d1d11bbe4791ceea2ccc9db1407c2787e6a5a21afbdcde34912"
+  },
+  "summary.json": {
+    "bytes": 5740,
+    "sha256": "3eebcf106705485ca8bbe2b623e5e4002eb4411b13ad91a476bacb71d084a097"
+  }
+}
