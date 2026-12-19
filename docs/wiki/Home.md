@@ -1,24 +1,56 @@
 # CaribouLite development fork
 
-This repository builds on the original CaribouLabs hardware, FPGA and software
-project. This fork adds NBFM TX/RX, mono WBFM RX, audio pipelines, streaming
-fixes, diagnostics and standalone radio control.
+This fork builds on the original CaribouLabs hardware, FPGA and software. It adds standalone radio control, streaming fixes, NBFM/AM/SSB/CW operation, diagnostics and board-specific RX/TX frequency calibration.
 
-**Progress updated: 14 November 2026.** The latest validated development
-snapshot is `e46ae5e`. The November additions below were tested on the
-development build; they should not be assumed available in an older `main`
-checkout or installed binary. The standalone backend, controller, passive
-monitor and hardware-paced TX were previously merged into `main` in October.
+**Progress reviewed: 19 December 2026.** This overview covers development branch `dev-fpga-pa-control` through `24ec84c`, including the 16 December reciprocal test. Bench runs identify their own tested software revisions; the latest reciprocal runs used `ef9aee9`. The older `main` branch and pre-existing installed binaries do not automatically include these features. Rebuild the SDK and its clients together, and keep the SMI module matched to the running kernel.
 
 ## Start here
 
-- [Installation](https://github.com/Habraken/cariboulite/blob/main/installation.md): current installer behavior, boot configuration and checks.
-- [Additional setup and audio notes](https://github.com/Habraken/cariboulite/blob/main/ADDITIONAL-README.md): reported Pi Zero 2 W / 64-bit Trixie installation, audio routing and historical recipes.
-- [Radio backend and controller](https://github.com/Habraken/cariboulite/blob/main/docs/radio-control.md): independent C applications for RX and half-duplex NBFM TX.
-- [Passive monitor](https://github.com/Habraken/cariboulite/blob/main/docs/passive-monitor.md): optional Python status display in another terminal.
-- [Hardware-free checks](https://github.com/Habraken/cariboulite/blob/main/docs/testing.md): software regression entry points and prerequisites.
+- [RX and TX frequency calibration](https://github.com/Habraken/cariboulite/wiki/Frequency-calibration): EEPROM loading, automatic correction, supported paths and limitations.
+- [Recent validation](https://github.com/Habraken/cariboulite/wiki/Recent-validation): reconstructed-board status and December reciprocal measurements.
+- [Installation](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/installation.md) and [setup/audio notes](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/ADDITIONAL-README.md).
+- [Radio backend and controller](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/radio-control.md), [passive monitor](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/passive-monitor.md) and [hardware-free checks](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/testing.md).
+- [Board qualification and calibration runbook](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/board-qualification-and-calibration.md) and [device registry](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/device-calibration-registry.md).
 
-## Latest development progress
+## Latest achievements
+
+### Automatic board-specific RX and TX frequency calibration
+
+Full-board HiF tuning now supports separate RX and TX affine calibration records stored in the HAT EEPROM and tied to the board UUID. The SDK validates and loads the records at startup, applies the appropriate direction's correction inside its measured frequency bounds, and retunes when needed on a direction change. The loader only reads EEPROM; programming uses separate checked tools and a preserved backup.
+
+The original and reconstructions #1–#4 have recorded RX/TX EEPROM verification. Calibration on #3 and #4 remains provisional, and #1's post-reboot RF spots exceeded the session's frequency-error limits. Loading a record successfully establishes software/persistence behavior, not a guarantee of absolute RF accuracy. Temperature/aging-related drift remains under investigation.
+
+The correction runs in the SDK, so an updated CaribouLite Soapy module also applies it when used by SDR++ or `sdrpp --server`. Restart the radio application after an update or EEPROM change, ensure its process can read the bound EEPROM, and leave additional manual PPM correction at zero unless deliberately making a separately measured adjustment. At 430.100 MHz on HiF, the recorded RX and TX calibration ranges cover the test frequency.
+
+See the [calibration page](https://github.com/Habraken/cariboulite/wiki/Frequency-calibration) for scope, startup verification and evidence.
+
+### AM, SSB, CW and radio controls
+
+| Path | Current implementation and evidence |
+| --- | --- |
+| NBFM RX/TX | All eight native rates, microphone/tone TX, carrier/noise squelch and optional CTCSS or CDCSS/DCS. |
+| WBFM RX | Mono reception across native rates; stereo and RDS remain open. |
+| AM RX/TX | Narrow voice reception and microphone/tone transmission; software and conducted bench records include validation limits. |
+| USB/LSB RX/TX | Voice demodulation/modulation and route-aware IQ handling; software and bench checks exist, with quantitative RF image/spectrum qualification still limited. |
+| CW | Manual straight/cootie/paddle keying, practice sidetone, native CW TX and keyed audio over NBFM; physical operation demonstrated. Quantitative RF envelope/timing checks remain open. |
+
+The standalone backend starts RX and TX stopped, owns the hardware and audio pipelines, and exposes control/status sockets. The controller provides mode/frequency/rate controls, TX dynamics, matched receive gains, CW controls and USB headset PTT. H650e/Jabra call-button toggle and disconnect behavior have recorded validation. The passive monitor does not own or key the radio.
+
+Mode guides: [AM RX](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/am-voice-rx.md) · [AM TX and bench results](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/am-voice-tx-validation-2026-11-15.md) · [SSB RX](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/ssb-voice-rx.md) · [SSB TX](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/ssb-voice-tx.md) · [CW](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/cw.md).
+
+Control/DSP guides: [CTCSS](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/ctcss.md) · [CDCSS/DCS](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/cdcss.md) · [TX compressor/limiter](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/tx-voice-dynamics.md) · [RX audio levels](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/rx-audio-levels.md) · [USB HID PTT results](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/baselines/20261128-usb-hid-ptt/README.md). Some older mode documents retain historical status paragraphs; use their dated follow-up validation and the current source for the implemented state.
+
+### December conducted checks
+
+- **13 December:** original ↔ #4, 223 focused 2.4 GHz points per direction at 1 MS/s and 0 dBm requested power. All 446 points passed acquisition/transport verification. Exactly 2400 MHz showed a roughly 5.5 dB SINAD dip; adjacent ±100 kHz points measured about 23–25 dB. Not every sweep point produced a valid SINAD estimate.
+- **14 December:** original ↔ #4, 123 QO-100-segment points per direction. All 246 points had valid SINAD and no transport flags; SSB allocations measured roughly 23.4–25.5 dB SINAD using the NBFM test signal.
+- **16 December:** original on pi0a ↔ #3 on pi4f, 430.100 MHz through nominal 80 dB attenuation, 1 MS/s, 0 dBm requested, NBFM 1 kHz tone. Three repeats per direction passed: mean SINAD 25.25 dB into #3 and 24.83 dB into the original, with no transport errors recorded in the measurement windows. Both radios stopped cleanly.
+
+These are conducted functional/link tests. QO-100 allocation labels do not establish an over-satellite contact or USB/LSB/CW spectrum compliance. See [recent validation](https://github.com/Habraken/cariboulite/wiki/Recent-validation) for reports and board-specific exceptions.
+
+## Native-rate streaming baseline — November 2026
+
+The following retained results describe the earlier November streaming work and exact bench configurations, rather than a new December sensitivity measurement.
 
 ### Streaming continuity and audio playback
 
@@ -149,90 +181,12 @@ point, so these results do not establish absolute receiver sensitivity or a
 receiver SINAD ceiling. They validate the recorded configurations and runs,
 rather than unlimited uptime or all startup conditions.
 
-## Current applications and modes
+## Operating and qualification limits
 
-The backend owns the radio, SMI/SPI, DSP and audio devices. The controller uses
-a Unix-domain command socket for separate RX/TX frequencies and rates,
-NBFM/mono-WBFM receive selection, squelch, microphone/tone TX and FPGA programming
-or reset commands. Transmission requires an interactive controller to remain
-connected; normal stop restores RX when RX was running before TX.
-The passive monitor is optional and cannot key the transmitter.
+Use [the current controller guide](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/radio-control.md) for launch options and mode-specific controls. Start the diagnostic application from the repository root when using its explicit FPGA programming menu, so `firmware/top.bin` resolves correctly. Board #4 has a UUID-selected LED1-off FPGA variant; do not copy that board's identity or calibration to another device.
 
-RX starts stopped by default; use `--rx-start` to receive automatically.
-Launch options use `--rx-` and `--tx-` prefixes, including independent
-`--rx-deviation` and `--tx-deviation` settings. The controller displays compact
-Receive/Transmit sections. With both directions stopped, bare `frequency`,
-`mode` and `rate` commands update both where supported; `mode wbfm` changes
-RX while TX remains NBFM. Use `rx frequency`, `rx mode`, `rx rate`,
-`tx frequency` or `tx rate` for independent settings. The linked
-[controller guide](https://github.com/Habraken/cariboulite/blob/main/docs/radio-control.md)
-contains the current commands and launch examples.
+EEPROM correction covers only the supported low-converted HiF configuration and each record's measured range. It does not calibrate S1G, direct/bypass paths, RF output power, receiver sensitivity or future thermal drift. Reconstruction #3's RF09/S1G qualification failed; #5 still has an unresolved FPGA-communication fault in the recorded state. See the registry and runbook before treating a board as fully qualified.
 
-NBFM TX now selects the narrowest modem transmit filters: an 80 kHz analog
-cutoff and a digital cutoff of one eighth the sample rate. The passive
-monitor's TX bandwidth reports the cached analog-filter readback; it does
-not measure occupied signal bandwidth. Spectrum and achieved deviation
-remain unmeasured for this filter profile.
+Physical Soapy RX observations exist, but complete Soapy TX and GNU Radio workflows remain under validation. The native GNU Radio module provides a receive source. Raspberry Pi 5 is not supported by this SMI hardware path. Wider broadcast AM profiles, stereo/RDS, PSK, quantitative CW/SSB RF spectrum checks and broader qualification remain open; see [the roadmap](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/ROADMAP.md).
 
-The original diagnostic application remains available. Run it from the
-repository root so menu 3 can resolve `firmware/top.bin`:
-
-```sh
-./build/cariboulite_test_app 2>debug.log
-```
-
-Its FM entries are 11 (NBFM TX tone), 12 (NBFM RX), 13 (NBFM modem self-test)
-and 14 (modem monitor with TX/RX and digital interface-loopback controls).
-Menu 14 selects RF24/HiF, defaults to 430.100 MHz and 4 MS/s, and uses ALSA
-Loopback devices. Pressing `T` starts/toggles the configured TX source; it does
-not automatically select a tone. Stopped-only controls select NBFM/mono-WBFM
-and separate RX/TX frequencies.
-Older builds provide 1/2/4 MS/s; the latest development build adds the native
-divider keys described above.
-
-NBFM supports noise and carrier squelch. WBFM supports carrier squelch; stereo
-and RDS decoding are not implemented. CW listening, AM, SSB, PSK and the
-planned menu-15 transceiver remain future work. The digital FPGA loopback
-checks part of the sample path rather than an RF contact.
-
-## Earlier validation and remaining limits
-
-A fresh Pi Zero 2 W / 64-bit Raspberry Pi OS Trixie installation was reported
-on 14 October. The subsequent hardware-paced TX build passed microphone/tone
-transport trials at **1, 2 and 4 MS/s on both Pi Zero 2 W and Pi 4**, with
-kernel **`6.18.50+rpt-rpi-v8`**, and same-backend RX restoration at 1/4 MS/s.
-The user also reported successful modulation listening checks. See the
-[Pi Zero record](https://github.com/Habraken/cariboulite/blob/main/docs/pi-zero-tx-queue-test-2026-10-15.md),
-[Pi 4 record](https://github.com/Habraken/cariboulite/blob/main/docs/pi4-tx-validation-2026-10-15.md)
-and [TX design](https://github.com/Habraken/cariboulite/blob/main/docs/tx-hardware-paced-design.md).
-
-These October records identify exact tested configurations and used separately
-staged builds and temporary driver reloads. The November validation used
-matching rebuilt applications and an installed updated driver. Neither record
-establishes that an unrelated installation has been upgraded. The current TX pipeline requires its
-matching driver ABI and write-timing profile. Rebuild the SMI module against
-matching headers after a kernel change, and keep the userspace library,
-applications, driver and FPGA image consistent. Git checkout alone does not
-update installed binaries or the loaded firmware.
-
-Independent RF-clock accuracy and spectrum quality remain unqualified.
-Physical Soapy RX observations exist, while complete Soapy TX and GNU Radio
-workflows remain under validation. The native GNU Radio module supplies a
-receive source only. Raspberry Pi 5 is not supported by this SMI hardware path.
-
-## Further development
-
-Further development includes additional modes, configurable transceiver
-controls, runtime profiling, stereo/RDS decoding, FPGA antenna/PTT/PA sequencing,
-Ethernet audio/PTT and GNU Radio integration. These remain separate from the
-validated streaming and sample-rate improvements above.
-
-For DSP interfaces, filtering and evidence behind the overview, see:
-
-- [Audio/DSP interfaces](https://github.com/Habraken/cariboulite/blob/main/docs/audio-dsp-interfaces.md)
-- [NBFM channel filter](https://github.com/Habraken/cariboulite/blob/main/docs/nbfm-channel-filter.md)
-- [FM architecture and accepted extraction](https://github.com/Habraken/cariboulite/blob/main/docs/demodulator-architecture-research.md)
-- [FPGA tests and coverage limits](https://github.com/Habraken/cariboulite/blob/main/firmware/tests/README.md)
-
-Useful issue reports include the source revision, Pi model, OS/kernel, FPGA
-image, application/API path and steps to reproduce the issue.
+Useful issue reports include the source revision, board UUID, Pi model, OS/kernel, FPGA image, application/API path and reproduction steps. Large capture evidence has [checksum catalogs and restore instructions](https://github.com/Habraken/cariboulite/blob/dev-fpga-pa-control/docs/evidence/README.md).
