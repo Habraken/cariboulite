@@ -612,14 +612,16 @@ static int backend_start(backend_control_t *c)
     if (rx_pipeline_init(c->pipeline, c->sys, c->radio, &o->rx) != 0) goto fail;
     ++o->pipeline_generation;
     cw_session_receive(o->cw,true);
-    /* init's internal tune and start's SMI operation have unchecked results.
-     * Verify them here without changing the accepted shared implementation. */
+    /* Verify startup without resetting the stream decoder: start() has
+     * already enabled SMI and launched its reader. Reapplying even the same
+     * state clears rx_stream/rx_pending concurrently with that reader. */
     if (rx_pipeline_set_freq(c->pipeline, o->frequency) != 0
         || rx_pipeline_start(c->pipeline) != 0) goto fail;
     HW_LOCK();
     int state_rc = backend_modem_state(c, cariboulite_radio_state_cmd_rx);
-    int smi_rc = caribou_smi_set_driver_streaming_state(&c->sys->smi,
-        !strcmp(o->channel, "RF09") ? smi_stream_rx_channel_0 : smi_stream_rx_channel_1);
+    smi_stream_state_en expected = !strcmp(o->channel, "RF09")
+        ? smi_stream_rx_channel_0 : smi_stream_rx_channel_1;
+    int smi_rc = caribou_smi_get_driver_streaming_state(&c->sys->smi) == expected ? 0 : -1;
     HW_UNLOCK();
     if (state_rc || smi_rc) goto fail;
     double deadline = clock_seconds(CLOCK_MONOTONIC) + 0.5;
@@ -648,6 +650,9 @@ fail:
 static int backend_tx_idle(backend_control_t *c, bool abort)
 {
     if (c->options->dry_run) return 0;
+    /* STOP can reach this path after RX has resumed while TX allocations are
+     * retained. Join the decoder owner before any idle operation resets SMI. */
+    rx_pipeline_stop(c->pipeline);
     int pipeline_rc = 0;
     if (abort) pipeline_rc = tx_pipeline_abort(c->tx_pipeline);
     else {

@@ -81,6 +81,9 @@ CW status exposes source/read sample counts and playback drop/underrun/recovery
 counters. This corrects the captured
 [19 December playback-paced starvation](baselines/20261219-cw-playback-starvation/README.md).
 Irrecoverable playback errors still disarm keying.
+An RX-resume failure also disarms input without terminating the backend. The
+[19 December RX startup fix](baselines/20261219-rx-startup-decoder-race/README.md)
+removes stream-decoder resets after reader launch and before reader shutdown.
 
 Native CW reception selects a complex channel around the displayed RF carrier,
 then translates it to an audible beat note. Channel widths are 250, 500 and

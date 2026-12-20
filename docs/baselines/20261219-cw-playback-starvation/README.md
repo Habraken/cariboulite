@@ -83,6 +83,11 @@ observed at approximately 48,006 samples/s over a short idle observation
 visible. Sustained RF continuity and underrun counts during the user's retest
 remain to be confirmed.
 
+A subsequent [RX-resume fault](../20261219-rx-startup-decoder-race/README.md)
+left this process alive but disarmed CW. Its last TX session had zero driver
+underruns. A separate decoder-ownership fix was then applied; the source
+snapshots in this playback report retain the earlier correction stage.
+
 The live log is
 `/tmp/cariboulite-pa-implementation-20261219/results/backend-cw-clock-fixed-20261219.log`.
 The previous executable is preserved as `results/backend-before-cw-clock-fix`

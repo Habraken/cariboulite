@@ -87,16 +87,23 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st *radio,
 
 int caribou_smi_set_driver_streaming_state(caribou_smi_st *device, smi_stream_state_en state)
 {
-    (void)device;
+    /* The real setter resets decoder/pending bytes even for a no-op ioctl.
+     * It must never run concurrently with the live RX reader. */
+    assert(!mock_rx_pipeline || !mock_rx_pipeline->running);
     assert(state == smi_stream_idle || state == smi_stream_rx_channel_0
            || state == smi_stream_rx_channel_1 || state == smi_stream_tx_channel);
     if (fpga_test_active) {
         assert(state == smi_stream_idle);
         return fpga_record(fpga_program_readback_done ? FPGA_FINAL_SMI_IDLE : FPGA_SMI_IDLE);
     }
-    return state == smi_stream_tx_channel ? (tx_fail_stream ? -1 : 0)
+    int rc = state == smi_stream_tx_channel ? (tx_fail_stream ? -1 : 0)
         : state != smi_stream_idle && fail_stream ? -1 : 0;
+    if (!rc) device->state = state;
+    return rc;
 }
+
+smi_stream_state_en caribou_smi_get_driver_streaming_state(caribou_smi_st *device)
+{ return device->state; }
 
 static unsigned register_snapshot_calls;
 static bool register_snapshot_partial;
@@ -326,6 +333,9 @@ int rx_pipeline_start(rx_pipeline_t *pipeline)
 {
     if (fail_start) return -1;
     assert(pipeline->inited);
+    if (caribou_smi_set_driver_streaming_state(&pipeline->sys->smi,
+        pipeline->radio->type == cariboulite_channel_s1g
+            ? smi_stream_rx_channel_0 : smi_stream_rx_channel_1)) return -1;
     pipeline->running = true;
     modem_state = cariboulite_radio_state_cmd_rx;
     return 0;
@@ -486,6 +496,7 @@ static backend_control_t context(options_t *options, sys_st *sys,
     memset(sys, 0, sizeof(*sys));
     sys->board_info.numeric_product_id = system_type_cariboulite_full;
     memset(radio, 0, sizeof(*radio));
+    radio->type = cariboulite_channel_hif;
     radio->actual_rf_frequency = accepted_frequency + 7.8125;
     memset(pipeline, 0, sizeof(*pipeline));
     mock_rx_pipeline = pipeline;
