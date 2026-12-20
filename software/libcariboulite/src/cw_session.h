@@ -12,6 +12,7 @@ typedef struct {
     cw_key_type_t type;
     int error;
     uint64_t audio_samples,rf_samples;
+    uint64_t playback_dropped_frames,playback_underruns,playback_recoveries;
 } cw_status_t;
 /* Session owns the physical playback device. RX receives a virtual borrowed
  * sink, allowing immediate sidetone during RX, TX setup and practice. */

@@ -74,6 +74,14 @@ fixed 0.4 source amplitude. Existing RX volume/mute controls apply to sidetone.
 Practice mode sounds the same local keying and inhibits automatic RF TX.
 Manual PTT and independent TX source/mode changes are rejected while the CW input is armed, including in practice mode.
 
+CW generation uses an absolute monotonic sample clock. Playback runs in a
+separate thread with a bounded 20 ms pending queue; stale audio is dropped
+and counted if the device stalls, rather than delaying the RF envelope.
+CW status exposes source/read sample counts and playback drop/underrun/recovery
+counters. This corrects the captured
+[19 December playback-paced starvation](baselines/20261219-cw-playback-starvation/README.md).
+Irrecoverable playback errors still disarm keying.
+
 Native CW reception selects a complex channel around the displayed RF carrier,
 then translates it to an audible beat note. Channel widths are 250, 500 and
 1,000 Hz (full -3 dB width), default 500 Hz. Listening pitch defaults to 600 Hz,
@@ -134,6 +142,7 @@ release a held physical key. Disarm explicitly or stop the backend.
 ```sh
 python3 software/libcariboulite/tests/test_cw.py
 python3 software/libcariboulite/tests/test_cw_session.py
+python3 software/libcariboulite/tests/test_cw_playback_stall.py
 python3 software/libcariboulite/tests/test_cw_backend.py
 ```
 

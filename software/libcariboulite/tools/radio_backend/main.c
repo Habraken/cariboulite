@@ -2015,9 +2015,9 @@ static int make_snapshot(char *out, size_t capacity, const options_t *o,
         (double)dc->ratio,(double)dc->knee_db,(double)dc->attack_ms,(double)dc->release_ms,
         (double)dc->makeup_db,(double)dc->ceiling_db);
     cw_status_t cw=o->cw_status;
-    char cw_json[768];
-    snprintf(cw_json,sizeof(cw_json),"{\"available\":%s,\"enabled\":%s,\"connected\":%s,\"practice\":%s,\"busy\":%s,\"requested\":%s,\"key_type\":\"%s\",\"wpm\":%u,\"swap\":%s,\"contacts\":%u,\"hang_ms\":%u,\"ramp_ms\":%.3f,\"error\":%d,\"rx_bandwidth_hz\":%u,\"rx_pitch_hz\":%.3f}",
-        o->cw?"true":"false",cw.enabled?"true":"false",cw.connected?"true":"false",cw.practice?"true":"false",cw.busy?"true":"false",cw.requested?"true":"false",cw_key_type_name(cw.type),cw.wpm,cw.swap?"true":"false",cw.contacts,cw.hang_ms,(double)cw.ramp_ms,cw.error,o->rx.cw_bandwidth_hz?o->rx.cw_bandwidth_hz:500,(double)(o->rx.cw_pitch_hz?o->rx.cw_pitch_hz:600));
+    char cw_json[1024];
+    snprintf(cw_json,sizeof(cw_json),"{\"available\":%s,\"enabled\":%s,\"connected\":%s,\"practice\":%s,\"busy\":%s,\"requested\":%s,\"key_type\":\"%s\",\"wpm\":%u,\"swap\":%s,\"contacts\":%u,\"hang_ms\":%u,\"ramp_ms\":%.3f,\"error\":%d,\"audio_samples\":%" PRIu64 ",\"rf_samples\":%" PRIu64 ",\"playback_dropped_frames\":%" PRIu64 ",\"playback_underruns\":%" PRIu64 ",\"playback_recoveries\":%" PRIu64 ",\"rx_bandwidth_hz\":%u,\"rx_pitch_hz\":%.3f}",
+        o->cw?"true":"false",cw.enabled?"true":"false",cw.connected?"true":"false",cw.practice?"true":"false",cw.busy?"true":"false",cw.requested?"true":"false",cw_key_type_name(cw.type),cw.wpm,cw.swap?"true":"false",cw.contacts,cw.hang_ms,(double)cw.ramp_ms,cw.error,cw.audio_samples,cw.rf_samples,cw.playback_dropped_frames,cw.playback_underruns,cw.playback_recoveries,o->rx.cw_bandwidth_hz?o->rx.cw_bandwidth_hz:500,(double)(o->rx.cw_pitch_hz?o->rx.cw_pitch_hz:600));
     int result = snprintf(out, capacity,
         "{\"cw\":%s,\"version\":1,\"session\":\"%s\",\"sequence\":%" PRIu64 ","
         "\"monotonic_s\":%.9f,\"realtime_s\":%.6f,\"hardware_monotonic_s\":%.9f,"

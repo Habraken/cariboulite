@@ -20,13 +20,16 @@
 #define CW_RING 262144u /* >5 seconds; overflow disarms rather than losing edges */
 #define RX_RING 16384u
 #define BLOCK 240u
+#define PLAYBACK_BLOCKS 4u /* 20 ms; stale sidetone must not stall RF generation */
 struct cw_session {
     audio_sink_t virtual_sink;
     audio_sink_t* output;
-    pthread_t thread;
+    pthread_t thread,playback_thread;
     pthread_mutex_t mutex;
     pthread_cond_t changed;
-    bool created,exit,simulated,receiving;
+    bool created,playback_created,exit,simulated,receiving;
+    int16_t playback[PLAYBACK_BLOCKS][BLOCK];
+    unsigned playback_read,playback_write,playback_count;
     char* input;
     int fd;
     unsigned pending_contacts;
@@ -130,20 +133,50 @@ static void* audio_thread(void* arg)
         }
         s->status.audio_samples=s->write;
         s->status.busy=cw_keyer_busy(&s->keyer)||s->envelope.position>0||s->status.requested;
+        if(s->output){
+            if(s->playback_count==PLAYBACK_BLOCKS){
+                s->playback_read=(s->playback_read+1)%PLAYBACK_BLOCKS;
+                --s->playback_count;s->status.playback_dropped_frames+=BLOCK;
+            }
+            memcpy(s->playback[s->playback_write],pcm,sizeof(pcm));
+            s->playback_write=(s->playback_write+1)%PLAYBACK_BLOCKS;
+            ++s->playback_count;
+        }
         pthread_cond_broadcast(&s->changed);
         pthread_mutex_unlock(&s->mutex);
-        if(s->output){
-            size_t offset=0;
-            while(offset<BLOCK){
-                audio_sink_result_t result=audio_sink_write(s->output,pcm+offset,BLOCK-offset);
-                if(result.status==AUDIO_SINK_ERROR){pthread_mutex_lock(&s->mutex);disarm(s,result.error);s->exit=true;pthread_mutex_unlock(&s->mutex);return NULL;}
-                offset+=result.frames;
-                if(!result.frames){struct timespec delay={.tv_nsec=1000000};nanosleep(&delay,NULL);}
-            }
-        } else {
-            next.tv_nsec+=5000000;
-            if(next.tv_nsec>=1000000000){next.tv_nsec-=1000000000;++next.tv_sec;}
-            clock_nanosleep(CLOCK_MONOTONIC,TIMER_ABSTIME,&next,NULL);
+        /* CW/RF time is independent of ALSA's clock and recovery delays.
+         * Keep absolute deadlines so scheduler jitter does not accumulate. */
+        next.tv_nsec+=5000000;
+        if(next.tv_nsec>=1000000000){next.tv_nsec-=1000000000;++next.tv_sec;}
+        while(clock_nanosleep(CLOCK_MONOTONIC,TIMER_ABSTIME,&next,NULL)==EINTR){}
+    }
+    return NULL;
+}
+
+static void* playback_thread(void* arg)
+{
+    cw_session_t* s=arg;
+    struct sched_param priority={.sched_priority=46};
+    int rc=pthread_setschedparam(pthread_self(),SCHED_FIFO,&priority);
+    if(rc)fprintf(stderr,"[cw] playback FIFO/46 unavailable: %s\n",strerror(rc));
+    for(;;){
+        int16_t pcm[BLOCK];
+        pthread_mutex_lock(&s->mutex);
+        while(!s->exit&&!s->playback_count)pthread_cond_wait(&s->changed,&s->mutex);
+        if(s->exit){pthread_mutex_unlock(&s->mutex);break;}
+        memcpy(pcm,s->playback[s->playback_read],sizeof(pcm));
+        s->playback_read=(s->playback_read+1)%PLAYBACK_BLOCKS;--s->playback_count;
+        pthread_mutex_unlock(&s->mutex);
+        size_t offset=0;
+        while(offset<BLOCK){
+            audio_sink_result_t result=audio_sink_write(s->output,pcm+offset,BLOCK-offset);
+            pthread_mutex_lock(&s->mutex);
+            if(result.status==AUDIO_SINK_ERROR){disarm(s,result.error);s->exit=true;}
+            bool exiting=s->exit;
+            pthread_mutex_unlock(&s->mutex);
+            if(exiting)return NULL;
+            offset+=result.frames;
+            if(!result.frames){struct timespec delay={.tv_nsec=1000000};nanosleep(&delay,NULL);}
         }
     }
     return NULL;
@@ -161,6 +194,11 @@ cw_session_t* cw_session_create(const char* input,const char* playback,bool simu
     pthread_cond_init(&s->changed,&attr);pthread_condattr_destroy(&attr);
     if(!s->input)goto fail;
     if(!simulated){s->output=alsa_sink_open_low_latency(playback);if(!s->output)goto fail;}
+    if(s->output){
+        int error=pthread_create(&s->playback_thread,NULL,playback_thread,s);
+        if(error){errno=error;goto fail;}
+        s->playback_created=true;
+    }
     int thread_error=pthread_create(&s->thread,NULL,audio_thread,s);
     if(thread_error){errno=thread_error;goto fail;}
     s->created=true;return s;
@@ -172,6 +210,7 @@ void cw_session_destroy(cw_session_t* s)
     if(!s)return;
     pthread_mutex_lock(&s->mutex);s->exit=true;disarm(s,0);pthread_mutex_unlock(&s->mutex);
     if(s->created)pthread_join(s->thread,NULL);
+    if(s->playback_created)pthread_join(s->playback_thread,NULL);
     audio_sink_destroy(s->output);pthread_cond_destroy(&s->changed);pthread_mutex_destroy(&s->mutex);free(s->input);free(s);
 }
 int cw_session_enable(cw_session_t* s,bool enabled)
@@ -217,6 +256,11 @@ void cw_session_status(cw_session_t* s,cw_status_t* status)
 {
     *status=(cw_status_t){0};if(!s)return;
     pthread_mutex_lock(&s->mutex);*status=s->status;pthread_mutex_unlock(&s->mutex);
+    audio_sink_stats_t playback;
+    if(s->output&&audio_sink_get_stats(s->output,&playback)){
+        status->playback_underruns=playback.underruns;
+        status->playback_recoveries=playback.recovery_successes;
+    }
 }
 void cw_session_cancel(cw_session_t* s)
 { if(s){pthread_mutex_lock(&s->mutex);disarm(s,s->status.error);pthread_mutex_unlock(&s->mutex);} }

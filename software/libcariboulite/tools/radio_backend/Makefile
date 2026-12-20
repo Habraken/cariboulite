@@ -95,6 +95,7 @@ test: all $(OUT)/test_sinad $(OUT)/test_status_publisher $(OUT)/test_modem_snaps
 
 	python3 "$(ROOT)/software/libcariboulite/tests/test_cw.py"
 	python3 "$(ROOT)/software/libcariboulite/tests/test_cw_session.py"
+	python3 "$(ROOT)/software/libcariboulite/tests/test_cw_playback_stall.py"
 	python3 "$(ROOT)/software/libcariboulite/tests/test_cw_backend.py"
 	python3 "$(ROOT)/software/libcariboulite/tests/test_headset_ptt.py"
 	python3 "$(ROOT)/software/libcariboulite/tests/test_headset_decoder.py"

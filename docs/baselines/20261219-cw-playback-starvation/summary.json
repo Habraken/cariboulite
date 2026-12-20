@@ -1,0 +1,81 @@
+{
+  "states": {
+    "TX": 291,
+    "TX_STOPPING": 2,
+    "RX_STARTING": 2,
+    "RX": 9,
+    "TX_STARTING": 2
+  },
+  "tx_windows": [
+    {
+      "generation": 291,
+      "snapshots": 278,
+      "elapsed_s": 55.550940026994795,
+      "first_sequence": 48218,
+      "last_sequence": 48495,
+      "writer_samples_per_s": 768483.8452644534,
+      "completed_periods_delta": 1696,
+      "underrun_periods_delta": 1672
+    },
+    {
+      "generation": 292,
+      "snapshots": 12,
+      "elapsed_s": 2.2066169470199384,
+      "first_sequence": 48503,
+      "last_sequence": 48514,
+      "writer_samples_per_s": 994942.0550607974,
+      "completed_periods_delta": 67,
+      "underrun_periods_delta": 0
+    }
+  ],
+  "sidetone": {
+    "sample_rate_hz": 48000,
+    "frames": 2880000,
+    "duration_s": 60.0,
+    "analysis_first_s": 50,
+    "near_zero_threshold_counts": 2,
+    "short_near_zero_spans": 267,
+    "common_span_ms": [
+      [
+        5.104,
+        106
+      ],
+      [
+        1.083,
+        58
+      ],
+      [
+        2.0,
+        57
+      ],
+      [
+        3.083,
+        14
+      ],
+      [
+        2.083,
+        10
+      ],
+      [
+        9.083,
+        8
+      ],
+      [
+        6.083,
+        6
+      ],
+      [
+        7.083,
+        5
+      ],
+      [
+        8.083,
+        2
+      ],
+      [
+        4.083,
+        1
+      ]
+    ]
+  }
+}
