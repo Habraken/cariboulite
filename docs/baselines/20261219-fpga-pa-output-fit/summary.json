@@ -1,0 +1,278 @@
+{
+  "source_revision": "96a527047c265f278397072f00b455edb0be4a61",
+  "host": "pi4f-trixie",
+  "yosys": "0.60+64 d523c88c3",
+  "nextpnr": "0.9-49-g7bd1336f",
+  "runs": [
+    {
+      "variant": "baseline",
+      "seed": 16,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 176.86593627929688,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 73.64855194091797,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 79.44705200195312,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 194.09938049316406,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1056
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true,
+      "image_sha256": "f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50"
+    },
+    {
+      "variant": "pa-output",
+      "seed": 16,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 280.1905212402344,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 66.79134368896484,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 69.38180541992188,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 156.98587036132812,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true,
+      "image_sha256": "99d127941c978175fc74e639a9877c826cf8877a7ebf60aa83cf493d3102461e"
+    },
+    {
+      "variant": "pa-output",
+      "seed": 1,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 280.1905212402344,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 70.39279174804688,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 80.17960357666016,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 198.0982666015625,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true,
+      "image_sha256": "df09428044e24678123e8735690609865549b344754be2d071a18c4de6b6338c"
+    },
+    {
+      "variant": "pa-output",
+      "seed": 2,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 299.13250732421875,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 66.60449981689453,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 84.35971069335938,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 169.06170654296875,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true,
+      "image_sha256": "32a66fd964cc262fa9b50e1497a8decf26a684705f2467465bbff7ce59cae841"
+    },
+    {
+      "variant": "pa-output",
+      "seed": 3,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 221.2878875732422,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 74.39369201660156,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 85.02678680419922,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 159.59144592285156,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true,
+      "image_sha256": "9bf20c357f913d5032b24c09268653f9df00759f86e2506edae22f0f9080400b"
+    }
+  ]
+}

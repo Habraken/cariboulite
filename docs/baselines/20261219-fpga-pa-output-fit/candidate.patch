@@ -1,0 +1,56 @@
+--- a/firmware/io_ctrl.v
++++ b/firmware/io_ctrl.v
+@@ -17,7 +17,7 @@
+ 	input [3:0]         i_config,
+ 	output              o_led0,
+ 	output              o_led1,
+-	//output [3:0]        o_pmod,
++	output              o_pa_enable,
+ 
+ 	// Analog interfaces
+ 	output              o_mixer_fm,
+@@ -93,7 +93,7 @@
+     //=========================================================================
+     assign o_led0 = led0_state;
+     assign o_led1 = FORCE_LED1_OFF ? 1'b0 : led1_state;
+-    //assign o_pmod = pmod_state;
++    assign o_pa_enable = pmod_state[0];
+ 
+     // Analog interfaces
+     assign o_mixer_fm = 1'b0;
+@@ -113,6 +113,7 @@
+     always @(posedge i_sys_clk or negedge i_rst_b)
+     begin
+         if (i_rst_b == 1'b0) begin
++            pmod_state <= 4'b0000;
+             debug_mode <= debug_mode_none;
+             rf_mode <= rf_mode_low_power;
+             led0_state <= 1'b1; // Both user LEDs identify the gap-test firmware
+--- a/firmware/top.v
++++ b/firmware/top.v
+@@ -186,9 +186,15 @@
+       .D_IN_1()
+   );
+ 
++  wire w_pa_enable;
++  SB_IO #(.PIN_TYPE(6'b011001), .PULLUP(1'b0)) pa_enable_pad (
++      .PACKAGE_PIN(io_pmod_out[0]),
++      .D_OUT_0(w_pa_enable)
++  );
++
+   genvar pmod_pin;
+   generate
+-      for (pmod_pin = 0; pmod_pin < 4; pmod_pin = pmod_pin + 1) begin: reserved_pmod_pad
++      for (pmod_pin = 1; pmod_pin < 4; pmod_pin = pmod_pin + 1) begin: reserved_pmod_pad
+           SB_IO #(
+               .PIN_TYPE(6'b000001),
+               .PULLUP(1'b0)
+@@ -249,7 +255,7 @@
+       .i_config(i_config),
+       .o_led0  (o_led0),
+       .o_led1  (o_led1),
+-      // PMOD registers remain available for readback; pads are reserved above.
++      .o_pa_enable(w_pa_enable),
+ 
+       // Analog interfaces
+       .o_mixer_fm(), // SPI owns the mixer; reserved pad is not driven here.

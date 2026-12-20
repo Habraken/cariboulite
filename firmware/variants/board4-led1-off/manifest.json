@@ -7,19 +7,19 @@
   "led1_synthesized_constant": 0,
   "source_sha256": {
     "complex_fifo.v": "f036954a020dbe2c2cd758d8cf7c07efcfd3d2c1868fe5f314595bcde2ddf0c4",
-    "io_ctrl.v": "3fec0cfa34ce63c0cfe309af1f46c5146ebae1a53458aa0b718499d64cc89a42",
+    "io_ctrl.v": "f7d01cf8be651bdf1e499d0a6612e016bcb2c66edcbd41d7cc17a862e75d066b",
     "lvds_rx.v": "f0f3e7eed1eb20f8ebccb482a66b7d7c60e35814f48495fc2d393bc906032f9e",
     "lvds_tx.v": "396a557c8cd8d72b61c5b907593dc150341026d1b243689fbcb4369571860471",
     "smi_ctrl.v": "d1a99374e207cff1a7b1062fc83059c792bf8f8f37db609d58b7b63a686c09cb",
     "spi_if.v": "cde0ca1ef37f91c0ac2bfb98671ba913338beef672803d9a840abd53cdec7d51",
     "spi_slave.v": "43689f0580f3171d2356cb3adb11b0f6204489162c1e3067525c6d7f6f60ca18",
     "sys_ctrl.v": "4fd4389859ea0d43cb288cef87767e59751b8cef3f28bfb34e78bf36586117fb",
-    "top.v": "34c4af2b8fc3c47297cc5e4a195a47df67bb5271340628cb0886aea80a4be7d3",
+    "top.v": "48655f2cdf555ea9ae993ef0854631ca62d038cc76aef16966e7c231a663d1fa",
     "io.pcf": "cf1325997701b0c0d25dcaf4c79799f3b2105f72593c4c6fea97741dfb9358ac"
   },
   "tools": {
-    "yosys": "Yosys 0.37+90 (git sha1 16ff3e0a3, aarch64-apple-darwin21.4-clang++ 14.0.0-1ubuntu1.1 -fPIC -Os)",
-    "nextpnr-ice40": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.7-5-gb05cb862)"
+    "yosys": "Yosys 0.60+64 (git sha1 d523c88c3, g++ 14.2.0-19 -fPIC -O3)",
+    "nextpnr-ice40": "\"nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.9-49-g7bd1336f)"
   },
   "commands": [
     [
@@ -55,7 +55,7 @@
     ]
   ],
   "outputs": {
-    "cariboulite-board4-led1-off.bin": "cf82bc850bd78cb255c37e1bc6afe5bbb48ed88c2c087acf2012a3b5935fcaf0",
-    "cariboulite_fpga_firmware_board4.h": "5c7c4e2f7c1cd78475e57d8eee38e1868a7b4b4fc546cbb2384cf308c4d7d1d9"
+    "cariboulite-board4-led1-off.bin": "0c8988410683af95cb76f629d74c58f62dad8960b83489ab3fc4b8c7e9d2ce18",
+    "cariboulite_fpga_firmware_board4.h": "60edcadb034a84dbb3438c9c3c91ded6f700742bf38738b8d53618932053291a"
   }
 }

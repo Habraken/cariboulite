@@ -697,6 +697,31 @@ int caribou_fpga_get_io_ctrl_pmod_val (caribou_fpga_st* dev, uint8_t *val)
 }
 
 //--------------------------------------------------------------
+int caribou_fpga_set_pa_enable(caribou_fpga_st *dev, bool enable)
+{
+    CARIBOU_FPGA_CHECK_DEV(dev, "caribou_fpga_set_pa_enable");
+    if (dev->versions.io_ctrl_mod_ver < 2) return -1;
+    uint8_t value;
+    if (caribou_fpga_get_io_ctrl_pmod_val(dev, &value) < 0) return -1;
+    value = (value & 0x0e) | (enable ? 1 : 0);
+    if (caribou_fpga_set_io_ctrl_pmod_val(dev, value) < 0) return -1;
+    bool applied;
+    if (caribou_fpga_get_pa_enable(dev, &applied) < 0) return -1;
+    return applied == enable ? 0 : -1;
+}
+
+int caribou_fpga_get_pa_enable(caribou_fpga_st *dev, bool *enable)
+{
+    CARIBOU_FPGA_CHECK_DEV(dev, "caribou_fpga_get_pa_enable");
+    CARIBOU_FPGA_CHECK_PTR_NOT_NULL(enable, "caribou_fpga_get_pa_enable", "enable");
+    if (dev->versions.io_ctrl_mod_ver < 2) return -1;
+    uint8_t value;
+    if (caribou_fpga_get_io_ctrl_pmod_val(dev, &value) < 0) return -1;
+    *enable = (value & 1) != 0;
+    return 0;
+}
+
+//--------------------------------------------------------------
 int caribou_fpga_set_io_ctrl_rf_state (caribou_fpga_st* dev, caribou_fpga_rf_pin_st *pins)
 {
     CARIBOU_FPGA_CHECK_DEV(dev,"caribou_fpga_set_io_ctrl_rf_state");

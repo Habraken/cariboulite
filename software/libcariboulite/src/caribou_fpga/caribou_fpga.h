@@ -7,6 +7,7 @@ extern "C" {
 
 #include <stdio.h>
 #include <stdint.h>
+#include <stdbool.h>
 #include "caribou_fpga_regs.h"
 #include "io_utils/io_utils.h"
 #include "io_utils/io_utils_spi.h"
@@ -211,6 +212,12 @@ int caribou_fpga_get_io_ctrl_pmod_dir (caribou_fpga_st* dev, uint8_t *dir);
 
 int caribou_fpga_set_io_ctrl_pmod_val (caribou_fpga_st* dev, uint8_t val);
 int caribou_fpga_get_io_ctrl_pmod_val (caribou_fpga_st* dev, uint8_t *val);
+
+/* IO_CTRL v2 adds a dedicated active-high PA request on PMOD output bit 0.
+ * Readback reports the FPGA request, not physical PA/relay feedback.
+ * Older firmware is rejected. No watchdog or automatic timeout is provided. */
+int caribou_fpga_set_pa_enable(caribou_fpga_st *dev, bool enable);
+int caribou_fpga_get_pa_enable(caribou_fpga_st *dev, bool *enable);
 
 int caribou_fpga_set_io_ctrl_rf_state (caribou_fpga_st* dev, caribou_fpga_rf_pin_st *pins);
 int caribou_fpga_get_io_ctrl_rf_state (caribou_fpga_st* dev, caribou_fpga_rf_pin_st *pins);

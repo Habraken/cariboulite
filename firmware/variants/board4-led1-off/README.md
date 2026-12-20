@@ -3,8 +3,11 @@
 This variant forces LED1 low in the FPGA, including reset, idle, RX and TX.
 It belongs to board UUID `c2440a8d-3852-4c44-b96f-1b64a962e7dc`.
 Its SHA-256 is
+`0c8988410683af95cb76f629d74c58f62dad8960b83489ab3fc4b8c7e9d2ce18`.
+The 19 December rebuild includes the reset-low PA output and IO_CTRL version 2.
+It passes routed timing and retains the synthesized LED1-low check; physical
+revalidation is pending. The prior December RF qualification used
 `cf82bc850bd78cb255c37e1bc6afe5bbb48ed88c2c087acf2012a3b5935fcaf0`.
-This is byte-identical to the image used for #4's December qualification.
 `manifest.json` records source hashes, build commands, tools and output hashes;
 `timing.json` preserves the placement/routing timing report.
 

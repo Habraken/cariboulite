@@ -10,7 +10,18 @@ Historical diagrams may describe intended features; implementation differences
 are called out explicitly. Physical timing/electrical validation remains in
 [DOC-03 and DOC-04](../ROADMAP.md#documentation-validation-backlog).
 
-Current packaged image (2026-11-28) fixes TX serializer state recovery and SPI
+Current packaged image (2026-12-19) adds one active-high, reset-low external PA
+request on PMOD output 0 (FPGA B24). Its SHA-256 is
+`77af980d89bfdc001314458a5a2d4d78eba7ad747cb9ca12be90636e4221bb33`.
+IO_CTRL version is now 2. The external circuit owns relay/PA sequencing; the
+shared SDK TX lifecycle waits 25 ms after assertion before enabling TX and
+25 ms after release before resuming RX. There is no watchdog or feedback input.
+See the [implementation and oscilloscope procedure](../docs/baselines/20261219-fpga-pa-output-fit/implementation.md).
+The image is built and simulation/timing checked. Jan reported the output pulse
+test successful and confirmed on 20 December that the RTL works as intended.
+External-circuit and broader physical timing acceptance remain pending.
+
+The previous packaged image (2026-11-28) fixes TX serializer state recovery and SPI
 transaction framing. `top.bin` and both embedded firmware arrays have SHA-256:
 `f105b30d6d91012a0d6cea74fd668febc8e2b3563d26239863289096a032cb50`.
 The [startup investigation](../docs/baselines/20261128-pi4f-tx-startup-investigation/REPORT.md)
@@ -24,10 +35,11 @@ the two-byte SPI command format remain compatible. The SPI command and partial
 byte state now reset at chip-select release, and the TX FSM keeps binary
 encoding so the captured invalid one-hot state cannot trap FIFO consumption.
 
-The 2026-10-17 source cleanup, included in the current image, gives seven reserved SMI/mixer/PMOD pads
-have explicit input-only `SB_IO` cells with pull-ups disabled, and the duplicate
-TX FIFO backpressure assignment is removed. Their existing pin constraints are
-retained. It does not add PA control. The reserved ports retain their historical names (including `o_`
+The 2026-10-17 source cleanup originally configured seven reserved SMI/mixer/PMOD
+pads as explicit input-only `SB_IO` cells without pull-ups and removed duplicate
+TX FIFO backpressure assignment. Six pads retain that configuration; December's
+PA request uses the seventh. Existing pin constraints are retained. The reserved
+ports retain their historical names (including `o_`
 names) but are declared `inout` to connect the physical I/O cells.
 The [cleanup qualification](../docs/fpga-warning-cleanup-2026-10-17.md) passes
 three fresh CE2-serial builds; default serial fails placement for this source.
@@ -35,7 +47,8 @@ The subsequent [A3 comparison](../docs/fpga-a3-build-options-2026-10-17.md) reta
 CE2 serial with the original device selection and global promotion disabled;
 timing-driven ripup adds no measured gain. Seed and physical qualification
 remain part of the broader PA-development qualification; the startup repair
-does not qualify external PA hardware or add a sequencer.
+does not qualify external PA hardware. The December PA output is qualified
+separately as linked above.
 
 CaribouLite contains an FPGA device (ICE40 family) with 1280 LE. It has two designated roles:
 1. Step #1: Controlling and managing the RF front-end path, and other digital device control.
@@ -206,8 +219,8 @@ The IO_CTRL module is in charge of configuring and reading the Pin-IO resources 
 |PMODD7|PMODD6|PMODD5|PMODD4|PMODD3|PMODD2|PMODD1|PMODD0|
 
 * `PMODD[7:0]`: stored/read back by `io_ctrl.v`, but not connected to physical pin
-  direction control in `top.v`. Four PMOD inputs remain active inputs; four pads
-  named `io_pmod_out` are reserved for future external PA control and explicitly
+  direction control in `top.v`. Four PMOD inputs remain active inputs;
+  `io_pmod_out[0]` is the dedicated PA request output, and bits 3:1 remain
   input-only, with pull-ups disabled. This is not an implemented eight-pin
   bidirectional GPIO interface.
 
@@ -224,8 +237,9 @@ The IO_CTRL module is in charge of configuring and reading the Pin-IO resources 
 |PMOD7|PMOD6|PMOD5|PMOD4|PMOD3|PMOD2|PMOD1|PMOD0|
 
 * The implementation stores only bits 3–0 and returns zero in bits 7–4.
-  The IO controller does not drive the reserved PMOD pads in `top.v`; reads return
-  stored state, not sampled connector levels. The old configurable weak-pull-up
+  Bit 0 drives the active-high PA request; the complete register resets to zero.
+  Reads return stored state, not sampled connector levels or relay/PA feedback.
+  Bits 3:1 do not drive pads. The old configurable weak-pull-up
   claim is unsupported by this RTL. Pin mapping, electrical limits and intended
   PMOD functionality remain DOC-04.
 

@@ -45,9 +45,10 @@ iCE40 cell models:
 python3 firmware/tests/test_reserved_pads.py
 ```
 
-They check that the four future PA pads and reserved SMI/mixer pads remain high
-impedance during reset and control activity, accept external levels without
-contention, and retain input-only/no-pull-up parameters. They also exercise SPI
+They check that PMOD output 0 follows the SPI PA request and resets low, while
+the other three PMOD pads and reserved SMI/mixer pads remain high impedance,
+accept external levels without contention, and retain input-only/no-pull-up
+parameters. They also exercise SPI
 MISO release and the shared SMI FIFO request routing. These are simulation/model
 checks; physical connector levels and unconfigured-FPGA behavior need hardware
 qualification.

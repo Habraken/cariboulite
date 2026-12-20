@@ -37,7 +37,7 @@ initial begin
  read_check(8'h00,1);read_check(8'h06,0);read_check(8'h02,1);
  transaction(8'h86,3);read_check(8'h06,3);read_check(8'h00,1);
  read_check(8'h40,1);read_check(8'h21,0);
- transaction(8'ha1,8'h10);read_check(8'h21,8'h10);read_check(8'h20,1);
+ transaction(8'ha1,8'h10);read_check(8'h21,8'h10);read_check(8'h20,2);
  if(failures) $fatal(1,"Readback mismatches: %0d",failures);
  $display("PASS: fresh reads match addressed registers across modules");
 

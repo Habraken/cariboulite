@@ -17,7 +17,7 @@ module io_ctrl #(
 	input [3:0]         i_config,
 	output              o_led0,
 	output              o_led1,
-	//output [3:0]        o_pmod,
+	output              o_pa_enable,
 
 	// Analog interfaces
 	output              o_mixer_fm,
@@ -42,12 +42,12 @@ module io_ctrl #(
         ioc_mode            = 5'b00001,     // The functional mode-of-operation of the system.
         ioc_dig_pin         = 5'b00010,     // Digital pin control and read
         ioc_pmod_dir        = 5'b00011,     // PMOD connector bits IO pin direction
-        ioc_pmod_val        = 5'b00100,     // PMOD connector bits IO pin value
+        ioc_pmod_val        = 5'b00100,     // Bit 0: external PA request; bits 3:1: storage
         ioc_rf_pin          = 5'b00101;     // Setting up / reading out the pin values controlling the RF front-end path switches.
 
     // MODULE SPECIFIC PARAMS
     localparam
-        module_version  = 8'b00000001;
+        module_version  = 8'b00000010;      // v2: reset-low PA output on PMOD bit 0
 
     // Debug state definitions
     localparam
@@ -93,7 +93,7 @@ module io_ctrl #(
     //=========================================================================
     assign o_led0 = led0_state;
     assign o_led1 = FORCE_LED1_OFF ? 1'b0 : led1_state;
-    //assign o_pmod = pmod_state;
+    assign o_pa_enable = pmod_state[0];
 
     // Analog interfaces
     assign o_mixer_fm = 1'b0;
@@ -113,6 +113,7 @@ module io_ctrl #(
     always @(posedge i_sys_clk or negedge i_rst_b)
     begin
         if (i_rst_b == 1'b0) begin
+            pmod_state <= 4'b0000;
             debug_mode <= debug_mode_none;
             rf_mode <= rf_mode_low_power;
             led0_state <= 1'b1; // Both user LEDs identify the gap-test firmware

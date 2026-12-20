@@ -171,6 +171,8 @@ add_executable(caribou_programmer ${SOURCES_CARIBOU_PROGRAMMER})
 add_executable(fpgacomm ${SOURCES_FPGA_COMM})
 add_executable(cariboulite_test_app ${SOURCES_TEST_MAIN})
 add_executable(cariboulite_util ${SOURCES_MAIN})
+add_executable(cariboulite_pa_output_test tools/pa_output_test.c)
+target_link_libraries(cariboulite_pa_output_test PRIVATE cariboulite_shared)
 
 # Hardware-free DSP example: no ALSA, radio, FIFO or worker dependencies.
 add_executable(nbfm_memory_demo

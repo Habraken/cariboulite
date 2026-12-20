@@ -43,7 +43,7 @@ module top #(
     input [3:0] i_config,
     input i_button,
     //inout [7:0] io_pmod,
-    // Reserved for external PA control; currently input-only, without pull-ups.
+    // Bit 0: active-high external PA request. Bits 3:1: input-only/no pull-ups.
     inout [3:0] io_pmod_out,
     input [3:0] io_pmod_in,
     output o_led0,
@@ -157,8 +157,8 @@ module top #(
 
   // Keep reserved pads in the same input-only/no-pull-up mode as the frozen
   // reference. Omitting their ports/PCF entries would enable unused-pin pull-ups.
-  // These cells define pad configuration only; they do not implement PA or mixer
-  // control. Leave their input data disconnected, as in the reference build.
+  // These cells define reserved pad configuration only. PA request is mapped
+  // separately below; leave reserved input data disconnected.
   SB_IO #(
       .PIN_TYPE(6'b000001),
       .PULLUP(1'b0)
@@ -186,9 +186,16 @@ module top #(
       .D_IN_1()
   );
 
+  wire w_pa_enable;
+  // Dedicated output: PMOD direction storage cannot disable this pad.
+  SB_IO #(.PIN_TYPE(6'b011001), .PULLUP(1'b0)) pa_enable_pad (
+      .PACKAGE_PIN(io_pmod_out[0]),
+      .D_OUT_0(w_pa_enable)
+  );
+
   genvar pmod_pin;
   generate
-      for (pmod_pin = 0; pmod_pin < 4; pmod_pin = pmod_pin + 1) begin: reserved_pmod_pad
+      for (pmod_pin = 1; pmod_pin < 4; pmod_pin = pmod_pin + 1) begin: reserved_pmod_pad
           SB_IO #(
               .PIN_TYPE(6'b000001),
               .PULLUP(1'b0)
@@ -249,7 +256,7 @@ module top #(
       .i_config(i_config),
       .o_led0  (o_led0),
       .o_led1  (o_led1),
-      // PMOD registers remain available for readback; pads are reserved above.
+      .o_pa_enable(w_pa_enable),
 
       // Analog interfaces
       .o_mixer_fm(), // SPI owns the mixer; reserved pad is not driven here.

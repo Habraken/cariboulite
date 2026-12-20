@@ -44,6 +44,11 @@ int caribou_fpga_set_smi_channel(caribou_fpga_st *fpga, caribou_fpga_smi_channel
 int caribou_fpga_set_smi_ctrl_data_direction(caribou_fpga_st *fpga, uint8_t direction) { return 0; }
 void caribou_smi_invert_iq(caribou_smi_st *smi, bool invert) {}
 int caribou_smi_set_driver_streaming_state(caribou_smi_st *smi, smi_stream_state_en state) { return 0; }
+int caribou_fpga_set_pa_enable(caribou_fpga_st *fpga, bool enabled) { return 0; }
+int caribou_fpga_get_pa_enable(caribou_fpga_st *fpga, bool *enabled) { *enabled = false; return 0; }
+at86rf215_radio_state_cmd_en at86rf215_radio_get_state(at86rf215_st *modem,
+                                      at86rf215_rf_channel_en channel)
+{ return at86rf215_radio_state_cmd_trx_off; }
 
 int main(void)
 {

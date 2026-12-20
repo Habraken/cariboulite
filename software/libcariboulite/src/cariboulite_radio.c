@@ -10,6 +10,8 @@
 #include <unistd.h>
 #include <fcntl.h>
 #include <string.h>
+#include <errno.h>
+#include <time.h>
 #include <linux/random.h>
 #include <sys/ioctl.h>
 
@@ -1094,26 +1096,64 @@ int cariboulite_radio_get_frequency(cariboulite_radio_state_st* radio,
 }
 
 //=========================================================================
+/* External circuit sequences the relays and PA. These host delays are
+ * provisional bench settings, agreed for the first oscilloscope check. */
+#define EXTERNAL_PA_SETTLE_US 25000
+
+static int radio_pa_settle(void)
+{
+    struct timespec delay = {.tv_nsec = EXTERNAL_PA_SETTLE_US * 1000L};
+    while (nanosleep(&delay, &delay) < 0)
+        if (errno != EINTR) return -1;
+    return 0;
+}
+
+static int radio_release_external_pa(cariboulite_radio_state_st *radio)
+{
+    caribou_fpga_st *fpga = &radio->sys->fpga;
+    if (fpga->versions.io_ctrl_mod_ver < 2) return 0;
+    bool enabled = false;
+    int read_result = caribou_fpga_get_pa_enable(fpga, &enabled);
+    if (!read_result && !enabled) return 0;
+    /* Attempt a release even if reading the request failed. */
+    int off_result = at86rf215_radio_get_state(&radio->sys->modem, GET_MODEM_CH(radio->type))
+                    == at86rf215_radio_state_cmd_trx_off ? 0 : -1;
+    int result = caribou_fpga_set_pa_enable(fpga, false);
+    int settle_result = radio_pa_settle();
+    return read_result || off_result || result || settle_result ? -1 : 0;
+}
+
+static int radio_stop_for_transition(cariboulite_radio_state_st *radio)
+{
+    cariboulite_radio_set_modem_state(radio, cariboulite_radio_state_cmd_trx_off);
+    if (radio->lo_output && radio->type == cariboulite_channel_hif &&
+        radio->sys->board_info.numeric_product_id == system_type_cariboulite_full)
+        rffc507x_output_lo(&radio->sys->mixer, 0);
+    int stream_result = caribou_smi_set_driver_streaming_state(&radio->sys->smi, smi_stream_idle);
+    int pa_result = radio_release_external_pa(radio);
+    return stream_result || pa_result ? -1 : 0;
+}
+
 int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
                                         cariboulite_channel_dir_en dir,
                                         bool activate)
 {  
     int ret = 0;
     radio->channel_direction = dir;
-    radio->active = activate;
+    radio->active = false;
     
 	int cal_i, cal_q;
     ZF_LOGD("Activating channel %d, dir = %s, activate = %d", radio->type, radio->channel_direction==cariboulite_channel_dir_rx?"RX":"TX", activate);
 
     // then deactivate the modem's stream
-    cariboulite_radio_set_modem_state(radio, cariboulite_radio_state_cmd_trx_off);
-    ret = caribou_smi_set_driver_streaming_state(&radio->sys->smi, smi_stream_idle);
+    ret = radio_stop_for_transition(radio);
    
     // DEACTIVATION
     if (!activate) 
     {
         return ret;
     }
+    if (ret) return ret;
     
     /* Retune when activation needs a different correction from the last tune.
        Keep the nested set_frequency activation inactive to avoid recursion. */
@@ -1125,7 +1165,6 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
         double target = radio->requested_rf_frequency;
         radio->active = false;
         if (cariboulite_radio_set_frequency(radio, true, &target) < 0) return -1;
-        radio->active = activate;
     }
 
     // ACTIVATION STEPS
@@ -1215,6 +1254,12 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
 	//===========================================================
     else if (radio->channel_direction == cariboulite_channel_dir_tx)
     {
+        if (radio->sys->fpga.versions.io_ctrl_mod_ver >= 2 && !radio->tx_loopback_anabled)
+        {
+            if (caribou_fpga_set_pa_enable(&radio->sys->fpga, true) < 0)
+                goto activation_failed;
+            if (radio_pa_settle() < 0) goto activation_failed;
+        }
         at86rf215_radio_irq_st int_mask = {
         .wake_up_por = 1,
         .trx_ready = 1,
@@ -1294,9 +1339,10 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
             if (caribou_smi_set_driver_streaming_state(&radio->sys->smi, smi_stream_tx_channel) != 0)
             {
                 ZF_LOGD("Failed to configure modem with cmd_tx");
-                return -1;
+                goto activation_failed;
             }
-            caribou_fpga_set_smi_ctrl_data_direction (&radio->sys->fpga, 0);
+            if (caribou_fpga_set_smi_ctrl_data_direction (&radio->sys->fpga, 0) < 0)
+                goto activation_failed;
             
             if(!radio->tx_control_with_iq_if)
             {
@@ -1305,7 +1351,12 @@ int cariboulite_radio_activate_channel(cariboulite_radio_state_st* radio,
         }
     }
 
+    radio->active = true;
     return 0;
+
+activation_failed:
+    radio_stop_for_transition(radio);
+    return -1;
 }
 
 //=========================================================================

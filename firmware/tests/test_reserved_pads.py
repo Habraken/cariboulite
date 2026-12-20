@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check actual top-level pad isolation with the installed iCE40 simulation model.
+"""Check PA request control and actual top-level pad isolation with the installed iCE40 simulation model.
 
 This exercises digital direction/selection behavior, not board electrical limits
 or timing. It never synthesizes, programs hardware, or writes firmware artifacts.
@@ -51,7 +51,7 @@ module tb;
 
     // The standard SB_IO model does not model the PULLUP parameter electrically;
     // check the elaborated primitive parameters as well as observed pin behavior.
-    generate for(pin=0;pin<4;pin=pin+1) begin: check_pmod_parameters
+    generate for(pin=1;pin<4;pin=pin+1) begin: check_pmod_parameters
         initial begin
             if(dut.reserved_pmod_pad[pin].pad.PIN_TYPE !== 6'b000001 ||
                dut.reserved_pmod_pad[pin].pad.PULLUP !== 1'b0)
@@ -64,10 +64,10 @@ module tb;
         begin
             external_enable=0;
             #32;
-            if(reserved !== 7'bzzzzzzz)
+            if(reserved[6:1] !== 6'bzzzzzz)
                 $fatal(1,"reserved pads drive when externally released: %b",reserved);
             for(pattern=0;pattern<4;pattern=pattern+1) begin
-                external_enable=7'h7f;
+                external_enable=7'h7e;
                 case(pattern)
                     0: external_value=7'h00;
                     1: external_value=7'h7f;
@@ -75,14 +75,16 @@ module tb;
                     3: external_value=7'h2a;
                 endcase
                 #32;
-                if(reserved !== external_value)
+                if(reserved[6:1] !== external_value[6:1])
                     $fatal(1,"reserved pads conflict with external driver: wanted %b got %b",
                            external_value,reserved);
             end
             external_enable=0;
             #32;
-            if(reserved !== 7'bzzzzzzz)
+            if(reserved[6:1] !== 6'bzzzzzz)
                 $fatal(1,"reserved pads did not return to high impedance");
+            if(reserved[0] !== dut.io_ctrl_ins.pmod_state[0])
+                $fatal(1,"PA pad does not match request register");
             checks=checks+1;
         end
     endtask
@@ -124,7 +126,11 @@ module tb;
            dut.reserved_smi_write_req_pad.PIN_TYPE !== 6'b000001 ||
            dut.reserved_smi_write_req_pad.PULLUP !== 1'b0)
             $fatal(1,"reserved mixer/SMI pad is not input-only/no-pullup");
+        if(dut.pa_enable_pad.PIN_TYPE !== 6'b011001 ||
+           dut.pa_enable_pad.PULLUP !== 1'b0)
+            $fatal(1,"PA pad is not output-only/no-pullup");
         #80;
+        if(reserved[0] !== 1'b0) $fatal(1,"PA not low during reset");
         check_reserved;
         reset_n=1;
         #160;
@@ -163,6 +169,11 @@ module tb;
         pmod_inputs=4'hf;
         check_reserved;
 
+        spi_write(8'ha4,8'h00);
+        if(reserved[0] !== 1'b0) $fatal(1,"PA release failed");
+        spi_write(8'ha4,8'h01);
+        if(reserved[0] !== 1'b1) $fatal(1,"PA assertion failed");
+
         // Force only FIFO boundary conditions; exercise the real request logic,
         // SPI channel/direction controls and top-level shared request pin.
         for(channel=0;channel<2;channel=channel+1) begin
@@ -189,10 +200,11 @@ module tb;
         release dut.w_tx_fifo_full;
         release dut.w_rx_fifo_empty;
         reset_n=0; #80;
+        if(reserved[0] !== 1'b0) $fatal(1,"PA not cleared by reset");
         check_reserved;
         reset_n=1; #160;
         check_reserved;
-        $display("PASS: seven reserved pads remain input-only/high-Z across reset, SPI writes and both channels/directions; external drivers do not conflict; MISO selection and SMI backpressure preserved (%0d pad checks)",checks);
+        $display("PASS: PA pad follows SPI request and resets low; six remaining reserved pads remain input-only/high-Z across reset, SPI writes and both channels/directions; external drivers do not conflict; MISO selection and SMI backpressure preserved (%0d pad checks)",checks);
         $finish;
     end
     initial begin

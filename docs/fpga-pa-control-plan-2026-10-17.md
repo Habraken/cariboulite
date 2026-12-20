@@ -1,5 +1,20 @@
 # Step 2: FPGA build headroom and external-PA control
 
+The [19 December minimal implementation](baselines/20261219-fpga-pa-output-fit/implementation.md)
+adds the output, version-checked SDK API, shared TX lifecycle with agreed
+25 ms lead/release waits, and an RF-idle scope utility. Jan chose to omit the
+watchdog. Standard and LED1-off images are packaged. Jan reported the physical
+pulse test successful and supplied approximate RF lead/trailing measurements.
+On 20 December he confirmed that the RTL works as intended and approved the
+commit. External-circuit and broader physical qualification remain pending.
+
+**19 December 2026:** Jan's external circuit handles antenna-relay/PA switching
+delays. An isolated [single-output fit screen](baselines/20261219-fpga-pa-output-fit/README.md)
+passes synthesis, routing, every clock constraint and packing at seeds 16, 1,
+2 and 3 with 1050/1280 logic cells. This establishes fit for the basic
+SPI-controlled, reset-low request output. Watchdog/failure policy, host
+integration and physical qualification remain open; no candidate was programmed.
+
 Proposed execution plan, 2026-10-17. Step 1 is committed at `47887c1`, with user
 confirmation of NBFM TX/RX in both applications and working WBFM RX. This plan
 records A1 preparation, the A2 build matrix and completed A3 experiments. The CE2 cleanup

@@ -1,0 +1,297 @@
+{
+  "base_revision": "96a527047c265f278397072f00b455edb0be4a61",
+  "host": "pi4f-trixie",
+  "source_sha256": {
+    "firmware/top.v": "48655f2cdf555ea9ae993ef0854631ca62d038cc76aef16966e7c231a663d1fa",
+    "firmware/lvds_rx.v": "f0f3e7eed1eb20f8ebccb482a66b7d7c60e35814f48495fc2d393bc906032f9e",
+    "firmware/spi_slave.v": "43689f0580f3171d2356cb3adb11b0f6204489162c1e3067525c6d7f6f60ca18",
+    "firmware/smi_ctrl.v": "d1a99374e207cff1a7b1062fc83059c792bf8f8f37db609d58b7b63a686c09cb",
+    "firmware/sys_ctrl.v": "4fd4389859ea0d43cb288cef87767e59751b8cef3f28bfb34e78bf36586117fb",
+    "firmware/io_ctrl.v": "f7d01cf8be651bdf1e499d0a6612e016bcb2c66edcbd41d7cc17a862e75d066b",
+    "firmware/lvds_tx.v": "396a557c8cd8d72b61c5b907593dc150341026d1b243689fbcb4369571860471",
+    "firmware/spi_if.v": "cde0ca1ef37f91c0ac2bfb98671ba913338beef672803d9a840abd53cdec7d51",
+    "firmware/complex_fifo.v": "f036954a020dbe2c2cd758d8cf7c07efcfd3d2c1868fe5f314595bcde2ddf0c4",
+    "firmware/io.pcf": "cf1325997701b0c0d25dcaf4c79799f3b2105f72593c4c6fea97741dfb9358ac",
+    "software/libcariboulite/src/cariboulite_radio.c": "bbc055d21f0d0b6b1d4f468933ca19ba1a334d563df01fc21ad69eb54f023c1a",
+    "software/libcariboulite/src/caribou_fpga/caribou_fpga.c": "ecdaa8a9365ef8d1e4e01fdc6f623c3fe0b1ed29149fb22f44fe99c82715c695",
+    "software/libcariboulite/src/caribou_fpga/caribou_fpga.h": "e2e23f048ea7a23daed24741f068c1bec16e35c83de0f8d008d13e668b6224e3",
+    "software/libcariboulite/CMakeLists.txt": "2d2de5f0deb7fbb4ffc516cbca1bc50b741d19a50181bca9440ca865ae0449bd",
+    "software/libcariboulite/tools/pa_output_test.c": "38266ac4e5e2bff8bbdbfb47d81b0e967902e227178545ff6ace57502a1fcdd0",
+    "software/libcariboulite/tests/test_pa_output.py": "02e76bd8ab433f69a9eb6ffa0d2ad35f779142b74903098d626492eefa5dee13",
+    "software/libcariboulite/tests/test_radio_pa_lifecycle.c": "47165c474f1796cbee2d5644287da0ace01b119836b3cff79cd5bf27e4101c79",
+    "software/libcariboulite/tests/test_radio_pa_lifecycle.py": "dc8fc538b84f46c089d1796fb98af3dd1ffe9c2fe7348f76487c3f5b3ca32fb1",
+    "firmware/tests/test_reserved_pads.py": "06094df252f984af9dcc2dd632c27f2b4c5042ff2dc83080a41757cac251c399",
+    "firmware/tests/tb_spi_readback.v": "39e0a7eb6a88d6de3b004472750cc0f865163effb8679be68f157f52660e8dc1"
+  },
+  "runs": [
+    {
+      "variant": "standard",
+      "seed": 16,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 260.41668701171875,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 73.26007843017578,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 77.48934936523438,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 175.16201782226562,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true
+    },
+    {
+      "variant": "standard",
+      "seed": 1,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 257.06939697265625,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 81.94034576416016,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 81.8665542602539,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 174.30712890625,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true
+    },
+    {
+      "variant": "standard",
+      "seed": 2,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 272.2569885253906,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 74.85030364990234,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 74.56009674072266,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 187.37118530273438,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true
+    },
+    {
+      "variant": "standard",
+      "seed": 3,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 274.6498107910156,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 65.97176361083984,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 82.6241455078125,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 175.16201782226562,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1050
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true
+    },
+    {
+      "variant": "board4-led1-off",
+      "seed": 16,
+      "fmax": {
+        "i_glob_clock$SB_IO_IN": {
+          "achieved": 463.6068420410156,
+          "constraint": 125
+        },
+        "i_sck$SB_IO_IN": {
+          "achieved": 218.81837463378906,
+          "constraint": 5
+        },
+        "lvds_clock_buf": {
+          "achieved": 70.08690643310547,
+          "constraint": 64
+        },
+        "r_counter": {
+          "achieved": 83.93486785888672,
+          "constraint": 62.5
+        },
+        "smi_ctrl_ins.soe_and_reset": {
+          "achieved": 187.4765625,
+          "constraint": 16
+        }
+      },
+      "utilization": {
+        "ICESTORM_LC": {
+          "available": 1280,
+          "used": 1048
+        },
+        "ICESTORM_PLL": {
+          "available": 1,
+          "used": 0
+        },
+        "ICESTORM_RAM": {
+          "available": 16,
+          "used": 16
+        },
+        "SB_GB": {
+          "available": 8,
+          "used": 1
+        },
+        "SB_IO": {
+          "available": 112,
+          "used": 51
+        },
+        "SB_WARMBOOT": {
+          "available": 1,
+          "used": 0
+        }
+      },
+      "all_clocks_pass": true
+    }
+  ],
+  "packaged_images": {
+    "firmware/top.bin": "77af980d89bfdc001314458a5a2d4d78eba7ad747cb9ca12be90636e4221bb33",
+    "firmware/variants/board4-led1-off/cariboulite-board4-led1-off.bin": "0c8988410683af95cb76f629d74c58f62dad8960b83489ab3fc4b8c7e9d2ce18"
+  }
+}
