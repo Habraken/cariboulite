@@ -51,7 +51,8 @@ with tempfile.TemporaryDirectory(prefix='cariboulite installer ') as tmp:
     driver = root / 'driver'
     driver.mkdir()
     shutil.copy2(DRIVER / 'install.sh', driver / 'install.sh')
-    for name in ('bcm2835_smi.h', 'smi_stream_dev.h'):
+    for name in ('bcm2835_smi.h', 'smi_stream_dev.h', 'smi_stream_vermagic_check.sh',
+                 'smi_stream_vermagic_check.service'):
         (driver / name).write_text('header')
     (driver / 'udev').mkdir()
     (root / 'software/libcariboulite/src/caribou_smi/kernel').mkdir(parents=True)
@@ -62,7 +63,8 @@ with tempfile.TemporaryDirectory(prefix='cariboulite installer ') as tmp:
     blob.chmod(0o755)
     bin_dir = root / 'bin'
     bin_dir.mkdir()
-    for name in ('id', 'uname', 'dpkg-query', 'cmake', 'modinfo', 'find', 'xz', 'sudo'):
+    for name in ('id', 'uname', 'dpkg-query', 'cmake', 'modinfo', 'find', 'xz', 'sudo',
+                 'systemctl'):
         tool = bin_dir / name
         tool.write_text(STUB)
         tool.chmod(0o755)
@@ -85,6 +87,13 @@ with tempfile.TemporaryDirectory(prefix='cariboulite installer ') as tmp:
             copies = [call for call in writes if call[0] == 'cp']
             assert len(copies) == 1, copies
             assert copies[0][-1] == '/lib/modules/test-kernel/kernel/drivers/char/broadcom/'
+            installs = [call for call in writes if call[0] == 'install']
+            assert len(installs) == 2, installs
+            assert installs[0][1:3] == ['-m', '0755'], installs
+            assert installs[0][-1] == '/usr/local/sbin/smi_stream_vermagic_check'
+            assert installs[1][1:3] == ['-m', '0644']
+            assert installs[1][-1] == '/etc/systemd/system/'
+            assert ['systemctl', 'enable', 'smi_stream_vermagic_check.service'] in writes
             assert ['depmod', '-a', 'test-kernel'] in writes
             assert sum(call[0] == 'tee' for call in writes) == 6
             configure = next(call for call in calls if call[0] == 'cmake' and '-S' in call)

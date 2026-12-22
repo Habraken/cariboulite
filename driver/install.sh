@@ -2,6 +2,10 @@
 
 set -euo pipefail
 
+# User shells on Raspberry Pi OS omit the sbin directories; modinfo and other
+# kmod tools live there. Append without shadowing the caller's PATH.
+export PATH="${PATH:-}:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 KERNEL_RELEASE=$(uname -r)
 RED='\033[0;31m'
@@ -102,6 +106,14 @@ install() {
     sudo ./install.sh install
     cd "${ROOT_DIR}"
 
+    printf "\n[  9  ] ${GREEN}Adding boot-time vermagic check${NC}\n"
+    # install(1) sets explicit modes; cp would inherit the source file's mode,
+    # and a script without read permission for non-owners cannot be executed.
+    sudo install -m 0755 "${ROOT_DIR}/smi_stream_vermagic_check.sh" /usr/local/sbin/smi_stream_vermagic_check
+    sudo install -m 0644 "${ROOT_DIR}/smi_stream_vermagic_check.service" /etc/systemd/system/
+    sudo systemctl daemon-reload
+    sudo systemctl enable smi_stream_vermagic_check.service
+
     printf "${GREEN}Installation completed.${NC}\n"
 }
 
@@ -140,6 +152,12 @@ uninstall() {
 
     printf "\n[  6  ] ${GREEN}Removing UDEV rules${NC}\n"
     sudo "${ROOT_DIR}/udev/install.sh" uninstall
+
+    printf "\n[  7  ] ${GREEN}Removing boot-time vermagic check${NC}\n"
+    sudo systemctl disable smi_stream_vermagic_check.service
+    sudo rm -f /etc/systemd/system/smi_stream_vermagic_check.service
+    sudo rm -f /usr/local/sbin/smi_stream_vermagic_check
+    sudo systemctl daemon-reload
 
     printf "${GREEN}Uninstallation completed.${NC}\n"
 }

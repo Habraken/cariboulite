@@ -33,6 +33,9 @@ writes:
 - `/etc/modules-load.d/smi_stream_mod.conf`: load `smi_stream_dev` at boot.
 - `/etc/modprobe.d/smi_stream_mod_cariboulite.conf`: module parameters.
 - `/etc/udev/rules.d/40-cariboulite.rules`: device permissions.
+- `/usr/local/sbin/smi_stream_vermagic_check` and
+  `/etc/systemd/system/smi_stream_vermagic_check.service`: a boot-time vermagic
+  check (see below).
 
 Rebuild after a kernel change or a driver source change. The installer reuses
 `/lib/modules/$(uname -r)/build/Makefile` when available; otherwise it requests
@@ -52,6 +55,12 @@ Expect `smi_stream_dev` and `bcm2835_smi`; module sizes and device major numbers
 vary. These checks establish installation state, not successful sample streaming.
 
 ### Missing `/dev/smi` after a kernel update
+
+The installed `smi_stream_vermagic_check.service` performs this check at every
+boot and prints a warning to the console and journal when the installed module
+is missing or was built for a different kernel. It exits nonzero on a mismatch
+(boot continues) and stays silent on systems without the driver. DKMS or another
+automatic rebuild mechanism remains an open decision (DOC-02).
 
 If the backend reports `Cannot claim /dev/smi (No such file or directory)` and
 initialization error `-4` after reboot, check the running kernel and its driver:
@@ -133,6 +142,7 @@ Hardware-free regression checks run from the repository root:
 
 ```sh
 python3 driver/tests/test_install.py
+python3 driver/tests/test_vermagic_check.py
 python3 driver/tests/test_exclusive_open.py
 python3 driver/tests/test_stream_transitions.py
 python3 driver/tests/test_tx_demand.py

@@ -1,0 +1,12 @@
+[Unit]
+Description=CaribouLite smi_stream_dev vermagic check
+After=systemd-modules-load.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/smi_stream_vermagic_check
+StandardOutput=journal+console
+StandardError=journal+console
+
+[Install]
+WantedBy=multi-user.target
