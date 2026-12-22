@@ -67,12 +67,13 @@ Build both applications, then run the focused hardware-free checks:
 
 ```sh
 cmake --build build --target cariboulite_test_app -j2
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 python3 software/libcariboulite/tests/test_radio_profile.py
 python3 software/libcariboulite/tests/test_rx_lifecycle.py
 python3 software/libcariboulite/tests/test_tx_worker_parking.py
 python3 software/libcariboulite/tests/test_tx_hardware_pacing.py
-make -C software/libcariboulite/tools/radio_backend test
+ctest --test-dir build/radio-backend-cmake
 python3 software/libcariboulite/tests/test_passive_monitor.py
 ```
 

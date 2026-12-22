@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise the receiver command socket without touching radio hardware.
 
-Build first with make -C software/libcariboulite/tools/radio_backend.
+Build first with cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake followed by cmake --build build/radio-backend-cmake.
 All executable launches use --dry-run. Commands use isolated Unix seqpacket
 sockets; the existing passive monitor parses the backend's real snapshots.
 """

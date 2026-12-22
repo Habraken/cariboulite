@@ -43,7 +43,8 @@ demo publisher remains available for explicitly simulated data.
 Run from the repository root:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
 This creates `build/radio-backend/cariboulite_radio_backend`,
@@ -523,7 +524,8 @@ python3 software/libcariboulite/tests/test_passive_monitor.py
 Hardware-free backend checks (mock SPI, Unix sockets and the actual monitor):
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend test
+cmake --build build/radio-backend-cmake
+ctest --test-dir build/radio-backend-cmake
 ```
 
 The tests cover both radio register maps, partial SPI failures, exclusion of

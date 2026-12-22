@@ -103,10 +103,11 @@ an RF measurement.
 
 ## Start and control
 
-Build with the usual backend Makefile. For example, on the Pi:
+Build with the usual backend CMake build. For example, on the Pi:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 build/radio-backend/cariboulite_radio_backend \
   --cw-device /dev/input/by-id/REPLACE_WITH_KEY_INTERFACE-event-kbd \
   --rx-playback plughw:CARD=H650e,DEV=0 --rx-mode cw --tx-power -12
@@ -174,7 +175,8 @@ baseline with the selected defaults, while the quantitative RF/timing checks
 above remain open. See [practice/TX results](baselines/20261128-cw-practice/README.md)
 and [receive results](baselines/20261128-cw-receive/README.md).
 
-For a permanent build in a normal Pi checkout, use
-`make -C software/libcariboulite/tools/radio_backend`; the backend, controller
+For a permanent build in a normal Pi checkout, configure and build with
+`cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake`
+and `cmake --build build/radio-backend-cmake`; the backend, controller
 and monitor are under `build/radio-backend/`. Input arming and keyer/filter
 settings are still selected through the controller for each session.

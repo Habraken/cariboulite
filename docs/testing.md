@@ -13,7 +13,8 @@ Several pipeline/startup tests link to `build/libcariboulite.so` or launch
 applications before running their tests:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
 The complete suite also needs SoapySDR development headers/library for
@@ -37,7 +38,7 @@ and deprecated rounded-rate aliases. It does not exercise SDR++ or live streams.
 For the focused backend/controller suite:
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 make -C software/libcariboulite/tools/radio_backend test
+PYTHONDONTWRITEBYTECODE=1 ctest --test-dir build/radio-backend-cmake
 ```
 
 For all Python regression scripts in the library and driver, plus the firmware

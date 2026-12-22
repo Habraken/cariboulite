@@ -43,10 +43,11 @@ exist under [test](test/). Building successfully does not verify radio operation
 After building the main library, build the backend, controller and monitor:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
-Their executables are in `build/radio-backend/`. This is a separate Makefile
+Their executables are in `build/radio-backend/`. This is a separate CMake
 build; it is included by the top-level installer, but not by the library's
 CMake targets. The backend owns the radio and audio pipelines, the C controller
 uses a command socket, and the optional Python 3 monitor reads status.

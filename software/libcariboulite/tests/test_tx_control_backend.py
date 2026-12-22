@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise half-duplex TX control using only simulated backend sessions.
 
-Build first with make -C software/libcariboulite/tools/radio_backend.
+Build first with cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake followed by cmake --build build/radio-backend-cmake.
 Every backend launch includes --dry-run; these tests never key real hardware.
 """
 import importlib.util

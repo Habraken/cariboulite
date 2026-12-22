@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise the compiled radio backend and real monitor without radio hardware.
 
-Build first with make -C software/libcariboulite/tools/radio_backend.
+Build first with cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake followed by cmake --build build/radio-backend-cmake.
 Every backend launch uses --dry-run, including invalid-argument checks.
 All sockets and pseudo terminals are isolated test resources.
 """

@@ -79,7 +79,7 @@ readable by the monitor. No control-protocol fields or commands are changed.
 
 ## Validation
 
-`make -C software/libcariboulite/tools/radio_backend test` includes synthetic
+`ctest --test-dir build/radio-backend-cmake` includes synthetic
 estimator tests under the production fast-math flags: known harmonic distortion,
 gain invariance, pure tone, frequency offset, silence, noise-only input,
 non-finite input reset and initial window timing. Backend tests check live

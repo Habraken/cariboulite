@@ -27,7 +27,8 @@ Each direction can select one sub-audio system; both default to off.
 Run from the repository root:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
 This builds `build/radio-backend/cariboulite_radio_backend`,
@@ -810,10 +811,11 @@ stopped-to-started transition without creating a real pipeline.
 `fpga program` in dry-run simulates acceptance and completion without reading
 a firmware file or resetting/programming any device.
 
-Run the test target after building:
+Run the tests after building:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend test
+cmake --build build/radio-backend-cmake
+ctest --test-dir build/radio-backend-cmake
 python3 software/libcariboulite/tests/test_passive_monitor.py
 ```
 

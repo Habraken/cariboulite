@@ -140,7 +140,8 @@ cmake "$ROOT_DIR/software/libcariboulite/" || exit 1
 make || exit 1
 
 printf "${CYAN}5. Radio backend, controller and monitor...${NC}\n"
-make -C "$ROOT_DIR/software/libcariboulite/tools/radio_backend" || exit 1
+cmake -S "$ROOT_DIR/software/libcariboulite/tools/radio_backend" -B "$ROOT_DIR/build/radio-backend-cmake" || exit 1
+cmake --build "$ROOT_DIR/build/radio-backend-cmake" || exit 1
 
 sudo make install || exit 1
 sudo ldconfig || exit 1

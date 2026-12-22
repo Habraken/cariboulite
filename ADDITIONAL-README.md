@@ -1116,7 +1116,8 @@ The top-level installer builds these applications under `build/radio-backend/`:
 For a manual build, first build the main library, then run from the repository root:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
 Launch from the repository root using the paths in

@@ -13,7 +13,8 @@ when it is enabled. RX is unaffected.
 Build with the usual command:
 
 ```sh
-make -C software/libcariboulite/tools/radio_backend
+cmake -S software/libcariboulite/tools/radio_backend -B build/radio-backend-cmake
+cmake --build build/radio-backend-cmake
 ```
 
 For a Jabra microphone/speaker, launch with the voice defaults (the explicit
