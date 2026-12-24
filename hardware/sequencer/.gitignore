@@ -1,0 +1,5 @@
+# KiCad local state and automatic backups
+*.kicad_prl
+*.bak
+*-backups/
+~*.lck
